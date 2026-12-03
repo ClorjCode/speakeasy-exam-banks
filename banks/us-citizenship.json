@@ -1,0 +1,88 @@
+{
+  "exam": "us-citizenship",
+  "tier": "A",
+  "voice": "VOICE_A",
+  "title": "US Citizenship — Interview",
+  "lines": {
+    "cit.intro": "Good morning. This is a practice of your naturalization interview. I'll ask you questions about your application, a few civics questions, and I'll ask you to read a sentence aloud. Speak clearly, and answer as if this were the real interview. If you don't understand a question, it's fine to ask me to repeat it. Ready? Let's begin.",
+    "cit.civics.intro": "First, the civics test. I'll ask you some questions about American government and history. Give me one correct answer to each, out loud. You don't need to explain — just answer clearly.",
+    "cit.civics.001": "Question one. What is the supreme law of the land?",
+    "cit.civics.002": "Question two. What does the Constitution do?",
+    "cit.civics.003": "Question three. What do we call the first ten amendments to the Constitution?",
+    "cit.civics.004": "Question four. How many U.S. Senators are there?",
+    "cit.civics.005": "Question five. We elect a U.S. Senator for how many years?",
+    "cit.civics.006": "Question six. The House of Representatives has how many voting members?",
+    "cit.civics.007": "Question seven. How many justices are on the Supreme Court?",
+    "cit.civics.008": "Question eight. What is the highest court in the United States?",
+    "cit.civics.009": "Question nine. When do we celebrate Independence Day?",
+    "cit.civics.010": "Question ten. Who wrote the Declaration of Independence?",
+    "cit.n400.intro": "Now I'll ask you some questions about your application, Form N-400. Answer honestly and in a full sentence. Take your time.",
+    "cit.n400.001": "Please state your full legal name, and tell me your current home address.",
+    "cit.n400.002": "How long have you been a lawful permanent resident, and when did you become one?",
+    "cit.n400.003": "Since you became a permanent resident, how many trips have you taken outside the United States, and roughly how long was the longest one?",
+    "cit.n400.004": "Have you ever been arrested, cited, or detained by any law enforcement officer for any reason?",
+    "cit.n400.005": "Do you support the Constitution and form of government of the United States, and are you willing to take the full Oath of Allegiance?",
+    "cit.read.intro": "Now the reading test. I'll show you one sentence on your screen. Please read it aloud, clearly, from beginning to end.",
+    "cit.read.001": "Please read this sentence aloud.",
+    "cit.read.002": "Here is another sentence. Please read it aloud.",
+    "cit.speak.intro": "Finally, I'd like to check that we understand each other in ordinary conversation. Just answer each question in your own words.",
+    "cit.speak.001": "Can you tell me a little about why you want to become a United States citizen?",
+    "cit.speak.002": "What do you like most about living in the United States, and how long have you lived in your city?",
+    "sys.next": "Thank you. Let's move on.",
+    "sys.next2": "Good. Here's the next one.",
+    "sys.wrapup": "That's the end of your practice interview. I'm generating your feedback now — hold on a moment."
+  },
+  "parts": [
+    {
+      "id": "civics_questions",
+      "name": "Civics Questions",
+      "intro_line": "cit.civics.intro",
+      "prompts": [
+        { "id": "cit.civics.001", "say_line": "cit.civics.001", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.002", "say_line": "cit.civics.002", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.003", "say_line": "cit.civics.003", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.004", "say_line": "cit.civics.004", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.005", "say_line": "cit.civics.005", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.006", "say_line": "cit.civics.006", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.007", "say_line": "cit.civics.007", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.008", "say_line": "cit.civics.008", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.009", "say_line": "cit.civics.009", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] },
+        { "id": "cit.civics.010", "say_line": "cit.civics.010", "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 }, "followups": [] }
+      ]
+    },
+    {
+      "id": "n400_eligibility",
+      "name": "N-400 Eligibility Questions",
+      "intro_line": "cit.n400.intro",
+      "prompts": [
+        { "id": "cit.n400.001", "say_line": "cit.n400.001", "capture": { "max_seconds": 20, "end_on_silence_ms": 3000, "min_seconds": 4 }, "followups": [] },
+        { "id": "cit.n400.002", "say_line": "cit.n400.002", "capture": { "max_seconds": 20, "end_on_silence_ms": 3000, "min_seconds": 4 }, "followups": [] },
+        { "id": "cit.n400.003", "say_line": "cit.n400.003", "capture": { "max_seconds": 20, "end_on_silence_ms": 3000, "min_seconds": 4 }, "followups": [] },
+        { "id": "cit.n400.004", "say_line": "cit.n400.004", "capture": { "max_seconds": 20, "end_on_silence_ms": 3000, "min_seconds": 3 }, "followups": [] },
+        { "id": "cit.n400.005", "say_line": "cit.n400.005", "capture": { "max_seconds": 20, "end_on_silence_ms": 3000, "min_seconds": 3 }, "followups": [] }
+      ]
+    },
+    {
+      "id": "reading_test",
+      "name": "Reading Test",
+      "intro_line": "cit.read.intro",
+      "prompts": [
+        { "id": "cit.read.001", "say_line": "cit.read.001", "stimulus": { "type": "text", "ref": "Why do we vote?", "shown": true }, "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 1 }, "followups": [] },
+        { "id": "cit.read.002", "say_line": "cit.read.002", "stimulus": { "type": "text", "ref": "Citizens have the right to vote.", "shown": true }, "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 1 }, "followups": [] }
+      ]
+    },
+    {
+      "id": "speaking_understanding",
+      "name": "Speaking and Understanding",
+      "intro_line": "cit.speak.intro",
+      "prompts": [
+        { "id": "cit.speak.001", "say_line": "cit.speak.001", "capture": { "max_seconds": 20, "end_on_silence_ms": 3000, "min_seconds": 4 }, "followups": [] },
+        { "id": "cit.speak.002", "say_line": "cit.speak.002", "capture": { "max_seconds": 20, "end_on_silence_ms": 3000, "min_seconds": 4 }, "followups": [] }
+      ]
+    }
+  ],
+  "transitions": {
+    "next_lines": ["sys.next", "sys.next2"],
+    "wrapup_line": "sys.wrapup"
+  }
+}

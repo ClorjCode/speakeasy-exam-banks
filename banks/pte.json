@@ -1,0 +1,162 @@
+{
+  "exam": "pte",
+  "tier": "A",
+  "voice": "VOICE_A",
+  "title": "PTE Academic — Speaking",
+  "lines": {
+    "pte.intro": "Welcome to your PTE Academic speaking practice. I'll take you through the main speaking tasks one at a time — Read Aloud, Repeat Sentence, Describe Image, Re-tell Lecture, and Answer Short Question. Remember, this test is machine-scored and you record each answer only once, so there's no replay. Speak clearly, start promptly, and keep going to the end. Ready? Let's begin.",
+    "pte.ra.intro": "First, Read Aloud. A short text will appear on your screen. You'll have a little time to look at it, then read it aloud clearly and at a natural pace. Pause only at the punctuation.",
+    "pte.ra.001": "Read this text aloud. You have about forty seconds to read it, and a few seconds to look it over first. Begin when you're ready.",
+    "pte.ra.002": "Here is your next text. Read it aloud smoothly, grouping the words into natural phrases and finishing on a falling tone.",
+    "pte.ra.003": "One more to read aloud. Scan it first, then read every word in order at an even pace.",
+    "pte.rs.intro": "Next, Repeat Sentence. You'll hear a short sentence once. Listen carefully, then repeat it back as closely as you can — the same words and the same rhythm. Start speaking as soon as the sentence ends.",
+    "pte.rs.001": "Listen, then repeat: The library extends its opening hours during the examination period.",
+    "pte.rs.002": "Listen, then repeat: Most of the research data was collected over the summer months.",
+    "pte.rs.003": "Listen, then repeat: Students should submit their assignments before the end of next week.",
+    "pte.di.intro": "Now, Describe Image. An image will appear on your screen — a chart, graph or diagram. You'll have a short time to study it, then describe it for about forty seconds. Lead with the main feature, give two or three specific details, and finish with a short conclusion.",
+    "pte.di.001": "Look at the image on your screen and describe it in detail. You have about twenty-five seconds to study it, then forty seconds to speak. Begin after the tone.",
+    "pte.di.002": "Here is your next image. Describe what it shows — name the type, give the main trend, quote two or three figures, and close with what the data suggests overall.",
+    "pte.rl.intro": "Now, Re-tell Lecture. You'll hear a short lecture. Take quick notes as you listen, then re-tell the main idea and the supporting points in your own words. Speak for about forty seconds, and remember to paraphrase rather than repeat the speaker's exact wording.",
+    "pte.rl.001": "Listen to the lecture, take notes, then re-tell it in your own words after the tone. You'll have forty seconds to speak.",
+    "pte.rl.002": "Here is your next lecture. Capture the main idea and two or three points, then re-tell them in a logical order, paraphrasing the speaker.",
+    "pte.asq.intro": "Finally, Answer Short Question. You'll hear a short question about everyday general knowledge. Answer it in just one or two words, and start speaking straight away.",
+    "pte.asq.001": "Answer this question in one or two words: What do we call a doctor who treats problems with teeth?",
+    "pte.asq.002": "Answer in one or two words: How many days are there in a single week?",
+    "pte.asq.003": "Answer in one or two words: What instrument would you use to measure the temperature of a room?",
+    "sys.next": "Thank you. Let's move on.",
+    "sys.next2": "Good. Here's the next one.",
+    "sys.wrapup": "That's the end of your speaking practice. I'm generating your feedback now — hold on a moment."
+  },
+  "parts": [
+    {
+      "id": "read_aloud",
+      "name": "Read Aloud",
+      "intro_line": "pte.ra.intro",
+      "prompts": [
+        {
+          "id": "pte.ra.001",
+          "say_line": "pte.ra.001",
+          "stimulus": { "type": "text", "ref": "Although renewable energy has grown rapidly over the past decade, critics argue that storage technology has not kept pace, leaving some national grids vulnerable during periods of low wind and limited sunlight.", "shown": true },
+          "capture": { "max_seconds": 40, "end_on_silence_ms": 3000, "min_seconds": 8 },
+          "followups": []
+        },
+        {
+          "id": "pte.ra.002",
+          "say_line": "pte.ra.002",
+          "stimulus": { "type": "text", "ref": "The university's new research centre, which opens next autumn, will bring together scientists from three departments to study the long-term effects of climate change on coastal communities.", "shown": true },
+          "capture": { "max_seconds": 40, "end_on_silence_ms": 3000, "min_seconds": 8 },
+          "followups": []
+        },
+        {
+          "id": "pte.ra.003",
+          "say_line": "pte.ra.003",
+          "stimulus": { "type": "text", "ref": "Despite its small size, the museum attracts thousands of visitors each year, largely because of its remarkable collection of early scientific instruments and the detailed records that accompany them.", "shown": true },
+          "capture": { "max_seconds": 40, "end_on_silence_ms": 3000, "min_seconds": 8 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "repeat_sentence",
+      "name": "Repeat Sentence",
+      "intro_line": "pte.rs.intro",
+      "prompts": [
+        {
+          "id": "pte.rs.001",
+          "say_line": "pte.rs.001",
+          "stimulus": { "type": "text", "ref": "The library extends its opening hours during the examination period.", "shown": false },
+          "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 },
+          "followups": []
+        },
+        {
+          "id": "pte.rs.002",
+          "say_line": "pte.rs.002",
+          "stimulus": { "type": "text", "ref": "Most of the research data was collected over the summer months.", "shown": false },
+          "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 },
+          "followups": []
+        },
+        {
+          "id": "pte.rs.003",
+          "say_line": "pte.rs.003",
+          "stimulus": { "type": "text", "ref": "Students should submit their assignments before the end of next week.", "shown": false },
+          "capture": { "max_seconds": 15, "end_on_silence_ms": 2500, "min_seconds": 2 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "describe_image",
+      "name": "Describe Image",
+      "intro_line": "pte.di.intro",
+      "prompts": [
+        {
+          "id": "pte.di.001",
+          "say_line": "pte.di.001",
+          "stimulus": { "type": "image", "ref": "di/energy-bar-chart.png", "shown": true },
+          "capture": { "max_seconds": 40, "end_on_silence_ms": 3500, "min_seconds": 8 },
+          "followups": []
+        },
+        {
+          "id": "pte.di.002",
+          "say_line": "pte.di.002",
+          "stimulus": { "type": "image", "ref": "di/population-line-graph.png", "shown": true },
+          "capture": { "max_seconds": 40, "end_on_silence_ms": 3500, "min_seconds": 8 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "retell_lecture",
+      "name": "Re-tell Lecture",
+      "intro_line": "pte.rl.intro",
+      "prompts": [
+        {
+          "id": "pte.rl.001",
+          "say_line": "pte.rl.001",
+          "stimulus": { "type": "audio", "ref": "rl/coral-reefs.mp3", "shown": false },
+          "capture": { "max_seconds": 40, "end_on_silence_ms": 3500, "min_seconds": 8 },
+          "followups": []
+        },
+        {
+          "id": "pte.rl.002",
+          "say_line": "pte.rl.002",
+          "stimulus": { "type": "audio", "ref": "rl/urban-planning.mp3", "shown": false },
+          "capture": { "max_seconds": 40, "end_on_silence_ms": 3500, "min_seconds": 8 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "answer_short_question",
+      "name": "Answer Short Question",
+      "intro_line": "pte.asq.intro",
+      "prompts": [
+        {
+          "id": "pte.asq.001",
+          "say_line": "pte.asq.001",
+          "stimulus": { "type": "text", "ref": "What do we call a doctor who treats problems with teeth?", "shown": false },
+          "capture": { "max_seconds": 10, "end_on_silence_ms": 2000, "min_seconds": 1 },
+          "followups": []
+        },
+        {
+          "id": "pte.asq.002",
+          "say_line": "pte.asq.002",
+          "stimulus": { "type": "text", "ref": "How many days are there in a single week?", "shown": false },
+          "capture": { "max_seconds": 10, "end_on_silence_ms": 2000, "min_seconds": 1 },
+          "followups": []
+        },
+        {
+          "id": "pte.asq.003",
+          "say_line": "pte.asq.003",
+          "stimulus": { "type": "text", "ref": "What instrument would you use to measure the temperature of a room?", "shown": false },
+          "capture": { "max_seconds": 10, "end_on_silence_ms": 2000, "min_seconds": 1 },
+          "followups": []
+        }
+      ]
+    }
+  ],
+  "transitions": {
+    "next_lines": ["sys.next", "sys.next2"],
+    "wrapup_line": "sys.wrapup"
+  }
+}

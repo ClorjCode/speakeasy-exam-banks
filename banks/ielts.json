@@ -1,0 +1,201 @@
+{
+  "exam": "ielts",
+  "tier": "B",
+  "voice": "VOICE_A",
+  "title": "IELTS — Speaking",
+  "lines": {
+    "ielts.intro": "Hello, and welcome to your IELTS Speaking practice. My name is your examiner for today. This is a three-part speaking test. I'll ask you some questions, give you a topic to talk about on your own, and then we'll have a short discussion. Speak as naturally as you can, and try to give full answers. Let's begin.",
+
+    "ielts.p1.intro": "In this first part I'd like to ask you some questions about yourself and some familiar topics. Let's start with where you live.",
+    "ielts.p1.home": "Do you live in a house or a flat, and do you like living there?",
+    "ielts.p1.home.fuYes": "That's good to hear. What is it that you like most about it?",
+    "ielts.p1.home.fuNo": "I see. Why is that — is there something you'd change about it?",
+    "ielts.p1.home.fuShort": "Could you tell me a little more about your home?",
+    "ielts.p1.home.fuD": "And how long have you lived there?",
+
+    "ielts.p1.work": "Now let's talk about your daily life. Do you work, or are you a student?",
+    "ielts.p1.work.fuWork": "What do you enjoy most about your job?",
+    "ielts.p1.work.fuStudy": "What are you studying, and why did you choose it?",
+    "ielts.p1.work.fuShort": "Could you tell me a little more about how you spend your day?",
+    "ielts.p1.work.fuD": "And is that something you'd like to carry on with in the future?",
+
+    "ielts.p1.free": "Let's move on to free time. What do you usually do to relax when you're not busy?",
+    "ielts.p1.free.fuFamily": "Do you usually do that on your own, or with family and friends?",
+    "ielts.p1.free.fuShort": "Can you give me an example of what a typical day off looks like for you?",
+    "ielts.p1.free.fuAsk": "Let's keep the focus on you for now — tell me a bit more about how you like to unwind.",
+    "ielts.p1.free.fuD": "Has the way you spend your free time changed much over the years?",
+
+    "ielts.p1.hometown": "Finally in this part, I'd like to ask about your hometown. Where are you from, and what's it like there?",
+    "ielts.p1.hometown.fuFamily": "Is that where your family is from as well?",
+    "ielts.p1.hometown.fuShort": "Could you describe it in a little more detail for me?",
+    "ielts.p1.hometown.fuD": "And what do you like most about living there?",
+
+    "ielts.p2.intro": "Now I'm going to give you a topic, and I'd like you to talk about it for one to two minutes. Before you talk, you'll have one minute to think about what you're going to say, and you can make some notes if you wish. Here is your topic, and I'd like you to describe it.",
+    "ielts.p2.cue": "Your topic is on the card in front of you. You have one minute to prepare. After that, I'd like you to speak for up to two minutes. Don't worry if I stop you — I'll let you know when the time is up. Please begin when you're ready.",
+    "ielts.p2.round1": "Thank you. Do you think you'll have the chance to learn this skill in the near future?",
+    "ielts.p2.round2": "And is this a skill that's common among people where you live?",
+
+    "ielts.p3.intro": "Thank you. We've been talking about a skill you'd like to learn, and now I'd like to discuss one or two more general questions related to this. Let's think about learning and skills more broadly.",
+
+    "ielts.p3.whylearn": "Why do you think some people enjoy learning new skills throughout their whole lives?",
+    "ielts.p3.whylearn.fuShort": "Could you develop that a little further? Why might that be?",
+    "ielts.p3.whylearn.fuWork": "You mentioned work — do you think people mainly learn new skills for their careers, or for other reasons?",
+    "ielts.p3.whylearn.fuAsk": "I'd be interested to hear your own view on that, actually.",
+    "ielts.p3.whylearn.fuD": "Can you give me an example of what you mean?",
+
+    "ielts.p3.techlearn": "How has technology changed the way people learn new skills today?",
+    "ielts.p3.techlearn.fuShort": "In what way, exactly? Could you expand on that?",
+    "ielts.p3.techlearn.fuStudy": "You mentioned studying — do you think classroom learning is still as important as it used to be?",
+    "ielts.p3.techlearn.fuD": "And on the whole, do you think that change has been a positive one?",
+
+    "ielts.p3.schools": "Do you think schools should teach more practical skills rather than focusing mainly on academic subjects?",
+    "ielts.p3.schools.fuYes": "Why do you think practical skills matter so much?",
+    "ielts.p3.schools.fuNo": "Why should academic subjects keep the priority, in your view?",
+    "ielts.p3.schools.fuShort": "Could you give me a reason for that?",
+    "ielts.p3.schools.fuD": "Can you think of an example of a practical skill schools ought to teach?",
+
+    "ielts.p3.future": "How might the kinds of skills people need change in the future?",
+    "ielts.p3.future.fuShort": "Could you speculate a little more? What sort of things might change?",
+    "ielts.p3.future.fuWork": "You mentioned jobs — do you think some of them will disappear altogether?",
+    "ielts.p3.future.fuD": "And how do you think people should prepare for that?",
+
+    "sys.next": "Thank you. Let's move on.",
+    "sys.next2": "Good. Let's continue.",
+    "sys.wrapup": "Thank you, that's the end of the speaking test. I'm generating your feedback now — this will just take a moment."
+  },
+  "parts": [
+    {
+      "id": "part1",
+      "name": "Part 1 — Introduction and Interview",
+      "intro_line": "ielts.p1.intro",
+      "prompts": [
+        {
+          "id": "ielts.p1.home",
+          "say_line": "ielts.p1.home",
+          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "followups": [
+            { "id": "ielts.p1.home.fuYes", "say_line": "ielts.p1.home.fuYes", "when": { "intent": "said_yes", "keywords": ["yes", "like", "love", "do"] } },
+            { "id": "ielts.p1.home.fuNo", "say_line": "ielts.p1.home.fuNo", "when": { "intent": "said_no", "keywords": ["no", "not really", "don't"] } },
+            { "id": "ielts.p1.home.fuShort", "say_line": "ielts.p1.home.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p1.home.fuD", "say_line": "ielts.p1.home.fuD", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "ielts.p1.work",
+          "say_line": "ielts.p1.work",
+          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "followups": [
+            { "id": "ielts.p1.work.fuWork", "say_line": "ielts.p1.work.fuWork", "when": { "intent": "mentioned_work", "keywords": ["work", "job", "company", "office"] } },
+            { "id": "ielts.p1.work.fuStudy", "say_line": "ielts.p1.work.fuStudy", "when": { "intent": "mentioned_study", "keywords": ["study", "student", "university", "college", "school"] } },
+            { "id": "ielts.p1.work.fuShort", "say_line": "ielts.p1.work.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p1.work.fuD", "say_line": "ielts.p1.work.fuD", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "ielts.p1.free",
+          "say_line": "ielts.p1.free",
+          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "followups": [
+            { "id": "ielts.p1.free.fuFamily", "say_line": "ielts.p1.free.fuFamily", "when": { "intent": "mentioned_family", "keywords": ["family", "friends", "wife", "husband", "kids", "children"] } },
+            { "id": "ielts.p1.free.fuShort", "say_line": "ielts.p1.free.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p1.free.fuAsk", "say_line": "ielts.p1.free.fuAsk", "when": { "intent": "asked_question" } },
+            { "id": "ielts.p1.free.fuD", "say_line": "ielts.p1.free.fuD", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "ielts.p1.hometown",
+          "say_line": "ielts.p1.hometown",
+          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "followups": [
+            { "id": "ielts.p1.hometown.fuFamily", "say_line": "ielts.p1.hometown.fuFamily", "when": { "intent": "mentioned_family", "keywords": ["family", "parents", "grew up"] } },
+            { "id": "ielts.p1.hometown.fuShort", "say_line": "ielts.p1.hometown.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p1.hometown.fuD", "say_line": "ielts.p1.hometown.fuD", "when": { "intent": "default" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part2",
+      "name": "Part 2 — Long Turn (Cue Card)",
+      "intro_line": "ielts.p2.intro",
+      "prompts": [
+        {
+          "id": "ielts.p2.cue",
+          "say_line": "ielts.p2.cue",
+          "stimulus": {
+            "type": "text",
+            "ref": "Describe a skill you would like to learn.\n\nYou should say:\n– what the skill is\n– how you would learn it\n– how long you think it would take\n\nand explain why you would like to learn this skill.",
+            "shown": true
+          },
+          "capture": { "max_seconds": 120, "end_on_silence_ms": 4000, "min_seconds": 45 },
+          "followups": []
+        },
+        {
+          "id": "ielts.p2.round1",
+          "say_line": "ielts.p2.round1",
+          "capture": { "max_seconds": 20, "end_on_silence_ms": 2500, "min_seconds": 3 },
+          "followups": []
+        },
+        {
+          "id": "ielts.p2.round2",
+          "say_line": "ielts.p2.round2",
+          "capture": { "max_seconds": 20, "end_on_silence_ms": 2500, "min_seconds": 3 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "part3",
+      "name": "Part 3 — Two-Way Discussion",
+      "intro_line": "ielts.p3.intro",
+      "prompts": [
+        {
+          "id": "ielts.p3.whylearn",
+          "say_line": "ielts.p3.whylearn",
+          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "followups": [
+            { "id": "ielts.p3.whylearn.fuShort", "say_line": "ielts.p3.whylearn.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p3.whylearn.fuWork", "say_line": "ielts.p3.whylearn.fuWork", "when": { "intent": "mentioned_work", "keywords": ["work", "job", "career", "employ"] } },
+            { "id": "ielts.p3.whylearn.fuAsk", "say_line": "ielts.p3.whylearn.fuAsk", "when": { "intent": "asked_question" } },
+            { "id": "ielts.p3.whylearn.fuD", "say_line": "ielts.p3.whylearn.fuD", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "ielts.p3.techlearn",
+          "say_line": "ielts.p3.techlearn",
+          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "followups": [
+            { "id": "ielts.p3.techlearn.fuShort", "say_line": "ielts.p3.techlearn.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p3.techlearn.fuStudy", "say_line": "ielts.p3.techlearn.fuStudy", "when": { "intent": "mentioned_study", "keywords": ["study", "classroom", "school", "teacher", "university"] } },
+            { "id": "ielts.p3.techlearn.fuD", "say_line": "ielts.p3.techlearn.fuD", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "ielts.p3.schools",
+          "say_line": "ielts.p3.schools",
+          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "followups": [
+            { "id": "ielts.p3.schools.fuYes", "say_line": "ielts.p3.schools.fuYes", "when": { "intent": "said_yes", "keywords": ["yes", "agree", "should", "definitely"] } },
+            { "id": "ielts.p3.schools.fuNo", "say_line": "ielts.p3.schools.fuNo", "when": { "intent": "said_no", "keywords": ["no", "disagree", "shouldn't", "academic"] } },
+            { "id": "ielts.p3.schools.fuShort", "say_line": "ielts.p3.schools.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p3.schools.fuD", "say_line": "ielts.p3.schools.fuD", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "ielts.p3.future",
+          "say_line": "ielts.p3.future",
+          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "followups": [
+            { "id": "ielts.p3.future.fuShort", "say_line": "ielts.p3.future.fuShort", "when": { "intent": "too_short" } },
+            { "id": "ielts.p3.future.fuWork", "say_line": "ielts.p3.future.fuWork", "when": { "intent": "mentioned_work", "keywords": ["work", "job", "jobs", "automation", "robots"] } },
+            { "id": "ielts.p3.future.fuD", "say_line": "ielts.p3.future.fuD", "when": { "intent": "default" } }
+          ]
+        }
+      ]
+    }
+  ],
+  "transitions": {
+    "next_lines": ["sys.next", "sys.next2"],
+    "wrapup_line": "sys.wrapup"
+  }
+}

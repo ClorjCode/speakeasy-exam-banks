@@ -1,0 +1,164 @@
+{
+  "exam": "celpip",
+  "tier": "A",
+  "voice": "VOICE_A",
+  "title": "CELPIP — Speaking",
+  "lines": {
+    "celpip.intro": "Welcome to your CELPIP Speaking practice. There are eight tasks, delivered one at a time. For each one you'll get a short time to prepare, then a window to record your answer. Speak clearly into your microphone and begin as soon as the preparation time ends. There's no replay, so treat every task like the real test. Ready? Let's begin.",
+
+    "celpip.advice.intro": "Task one: giving advice. You'll be given a person with a problem. Give them one clear piece of advice and back it up with reasons.",
+    "celpip.advice.001": "A close friend has been offered a promotion that pays more but means much longer hours away from their young family. They've asked for your advice. You have thirty seconds to prepare and ninety seconds to speak. Give them clear advice and explain your reasons. Begin now.",
+    "celpip.advice.002": "Your younger cousin has just started university and is struggling to balance a part-time job with their studies. They've come to you for advice. Prepare for thirty seconds, then speak for ninety seconds. Tell them what you'd do and why.",
+
+    "celpip.experience.intro": "Task two: talking about a personal experience. Describe one specific experience from your own life, with a clear beginning, middle, and end.",
+    "celpip.experience.001": "Describe a time when you helped someone and it turned out to be more rewarding than you expected. Tell it as one specific event. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
+    "celpip.experience.002": "Talk about a memorable trip or outing you took with family or friends. Describe what happened and why it stayed with you. You have thirty seconds to prepare and sixty seconds to speak.",
+
+    "celpip.scene.intro": "Task three: describing a scene. Look at the picture on your screen and describe it in detail to someone who cannot see it.",
+    "celpip.scene.001": "Look at the picture on your screen. Describe what you see in as much detail as you can, so that a person who cannot see it could picture the scene. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
+
+    "celpip.predictions.intro": "Task four: making predictions. Look at the same scene and predict what will probably happen next.",
+    "celpip.predictions.001": "Look again at the picture on your screen. Instead of describing it, predict what you think will happen next, and explain why. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
+
+    "celpip.persuade.intro": "Task five: comparing and persuading. You'll see two options. Choose one and persuade the listener to agree with your choice.",
+    "celpip.persuade.001": "Your community centre can afford to build only one of two facilities: a public swimming pool or an outdoor sports field. First choose the one you think is better, then persuade the committee to go with your choice. You have sixty seconds to prepare and ninety seconds to speak. Begin now.",
+
+    "celpip.difficult.intro": "Task six: dealing with a difficult situation. You'll face an awkward situation with a choice of who to speak to. Pick one, match your tone, and work towards a solution.",
+    "celpip.difficult.001": "You ordered a special cake for an important family celebration, but when you collected it, the shop had made the wrong one. You can either speak to the shop manager to sort it out, or call your family to explain the problem. Choose one, and deal with the situation. You have sixty seconds to prepare and sixty seconds to speak. Begin now.",
+
+    "celpip.opinions.intro": "Task seven: expressing opinions. You'll be given a statement. Say whether you agree or disagree, and support your position fully.",
+    "celpip.opinions.001": "Some people believe that working from home is better for both employees and companies than working in an office. Do you agree or disagree? State your opinion and support it with developed reasons. You have thirty seconds to prepare and ninety seconds to speak. Begin now.",
+
+    "celpip.unusual.intro": "Task eight: describing an unusual situation. You'll see an unusual image. Describe what you can see, ask the questions you'd need answered, and speculate about it.",
+    "celpip.unusual.001": "Look at the unusual object in the picture on your screen. A friend has asked you to describe it over the phone. Describe what you can see, mention the questions you would want to ask about it, and guess what it might be or be used for. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
+
+    "sys.next": "Thank you. Let's move on.",
+    "sys.next2": "Good. Here's the next one.",
+    "sys.wrapup": "That's the end of your CELPIP Speaking practice. I'm generating your feedback now — hold on a moment."
+  },
+  "parts": [
+    {
+      "id": "giving_advice",
+      "name": "Giving Advice",
+      "intro_line": "celpip.advice.intro",
+      "prompts": [
+        {
+          "id": "celpip.advice.001",
+          "say_line": "celpip.advice.001",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": []
+        },
+        {
+          "id": "celpip.advice.002",
+          "say_line": "celpip.advice.002",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "personal_experience",
+      "name": "Talking about a Personal Experience",
+      "intro_line": "celpip.experience.intro",
+      "prompts": [
+        {
+          "id": "celpip.experience.001",
+          "say_line": "celpip.experience.001",
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        },
+        {
+          "id": "celpip.experience.002",
+          "say_line": "celpip.experience.002",
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "describing_a_scene",
+      "name": "Describing a Scene",
+      "intro_line": "celpip.scene.intro",
+      "prompts": [
+        {
+          "id": "celpip.scene.001",
+          "say_line": "celpip.scene.001",
+          "stimulus": { "type": "image", "ref": "scene/park.png", "shown": true },
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "making_predictions",
+      "name": "Making Predictions",
+      "intro_line": "celpip.predictions.intro",
+      "prompts": [
+        {
+          "id": "celpip.predictions.001",
+          "say_line": "celpip.predictions.001",
+          "stimulus": { "type": "image", "ref": "scene/park.png", "shown": true },
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "comparing_and_persuading",
+      "name": "Comparing and Persuading",
+      "intro_line": "celpip.persuade.intro",
+      "prompts": [
+        {
+          "id": "celpip.persuade.001",
+          "say_line": "celpip.persuade.001",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "difficult_situation",
+      "name": "Dealing with a Difficult Situation",
+      "intro_line": "celpip.difficult.intro",
+      "prompts": [
+        {
+          "id": "celpip.difficult.001",
+          "say_line": "celpip.difficult.001",
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "expressing_opinions",
+      "name": "Expressing Opinions",
+      "intro_line": "celpip.opinions.intro",
+      "prompts": [
+        {
+          "id": "celpip.opinions.001",
+          "say_line": "celpip.opinions.001",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 4000, "min_seconds": 20 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "unusual_situation",
+      "name": "Describing an Unusual Situation",
+      "intro_line": "celpip.unusual.intro",
+      "prompts": [
+        {
+          "id": "celpip.unusual.001",
+          "say_line": "celpip.unusual.001",
+          "stimulus": { "type": "image", "ref": "unusual/contraption.png", "shown": true },
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        }
+      ]
+    }
+  ],
+  "transitions": {
+    "next_lines": ["sys.next", "sys.next2"],
+    "wrapup_line": "sys.wrapup"
+  }
+}

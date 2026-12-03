@@ -1,0 +1,140 @@
+{
+  "exam": "oet",
+  "tier": "B",
+  "voice": "VOICE_A",
+  "title": "OET — Speaking (role-play)",
+  "lines": {
+    "oet.intro": "Welcome to your OET speaking practice. This is the role-play section, so there are two scenarios. In each one, you are the health professional and I'll play your patient. You'll have a role-play card on your screen with your setting and the tasks you need to cover — take a moment to read it before you start, and try to work all the tasks in naturally, as you would with a real patient. There's no restart, so treat each one like the real exam. Let's begin with the first card.",
+    "oet.rp1.intro": "Here is your first role-play. You are a nurse on a day-surgery unit, and I'll be your patient. I'm booked in for a camera test of my stomach later today, and I'm quite nervous about it. Read your role-play card on the screen now. When you're ready, open the conversation with me.",
+    "oet.rp1.s1": "Oh… hello. Look, I'll be honest with you — I'm really not happy about this camera test. I've been dreading it all week. Is it going to hurt?",
+    "oet.rp1.s1.yes": "Well, that's a bit of a relief to hear you say. But the thing I really can't stand is the thought of gagging on it — I've got a terrible gag reflex. What happens if I just can't cope once it's in?",
+    "oet.rp1.s1.short": "Sorry… I'm not sure that really answers it for me. Can you tell me a bit more about what actually happens? Nobody's sat down and explained any of it.",
+    "oet.rp1.s1.ask": "What's worrying me most? I suppose it's not knowing what it'll feel like — and whether I'll be awake for the whole thing. The letter they sent didn't really say.",
+    "oet.rp1.s1.def": "I just keep imagining the worst, if I'm honest with you. Can you talk me through what's actually going to happen to me, step by step?",
+    "oet.rp1.s2": "And will I be awake for it? My friend had one and said she was wide awake the whole time and it was awful. I don't think I could go through that.",
+    "oet.rp1.s2.yes": "Okay… so if I can have something to help me relax, that does make it sound more bearable. Would I actually remember any of it afterwards?",
+    "oet.rp1.s2.short": "Hmm. I still don't really understand what my options are there, sorry. Could you go over that part again, a bit more slowly for me?",
+    "oet.rp1.s2.ask": "You're asking what I'd prefer? Honestly, I'd rather be as out of it as possible. I just don't want to feel panicked halfway through with no way out.",
+    "oet.rp1.s2.def": "It's the feeling of not being in control that really gets to me. What can you actually offer me so I'm not just lying there terrified?",
+    "oet.rp1.s3": "I don't know… part of me just wants to cancel the whole thing and go home. Do I really have to have it done today?",
+    "oet.rp1.s3.yes": "Alright. If you'll stay with me, and we can stop if I need a break, then… okay. I think I could give it a go. Thank you for being patient with me.",
+    "oet.rp1.s3.no": "You're saying I shouldn't just cancel it? No… no, you're right, I don't want to wait weeks for another appointment on top of everything. I'm just scared, that's all.",
+    "oet.rp1.s3.short": "I'm still really not sure, to be honest. I think I need to understand why it matters that I have it done at all — can you explain that part to me?",
+    "oet.rp1.s3.def": "I suppose if you put it that way… What would actually happen if I just kept putting it off?",
+    "oet.rp2.intro": "Here is your second role-play. You are a clinician in a GP surgery, and I'll be your patient. My blood pressure has been running high, and last time you suggested I change a few things about my lifestyle. I haven't, and I'm honestly not that keen on the idea. Please read your role-play card, and begin whenever you're ready.",
+    "oet.rp2.s1": "Look, I know what you're going to say — I'm meant to be eating less salt and all that. But I feel absolutely fine in myself. I don't really see what all the fuss is about if there's nothing wrong with me.",
+    "oet.rp2.s1.yes": "Well, exactly — so why go turning my whole life upside down over it? My dad had high blood pressure for years and it never bothered him one bit.",
+    "oet.rp2.s1.short": "That's it? I was bracing myself for the usual lecture. Can you actually tell me why it matters, then, if I've got no symptoms and I feel fine?",
+    "oet.rp2.s1.ask": "What's stopping me? Time, mostly. I work long shifts, I grab whatever's quick, and by the time I get home I just want to put my feet up. Exercise is the last thing on my mind.",
+    "oet.rp2.s1.def": "I just think people make too much of these things these days. What's the worst that's really going to happen to me?",
+    "oet.rp2.s2": "Giving up my couple of drinks in the evening, though — that's my one bit of wind-down after a long day. I'm not sure I want to lose that, if I'm honest.",
+    "oet.rp2.s2.yes": "You agree it's a hard one to give up? At least you understand. So what would be realistic, then — because I'll tell you now, I'm not going completely teetotal.",
+    "oet.rp2.s2.no": "Oh — so you're not telling me to stop altogether? That's not as bad as I'd been dreading. What would just cutting down actually look like, in practice?",
+    "oet.rp2.s2.short": "Hmm, I'm not really following what it is you want me to do differently. Can you be a bit clearer about it for me?",
+    "oet.rp2.s2.def": "It just feels like you're asking me to give up everything I enjoy at once. Is there any middle ground here at all?",
+    "oet.rp2.s3": "Alright… I suppose I could try something. But I don't want to walk out of here with a great long list I'm never going to keep to. What's the one thing you'd most want me to do?",
+    "oet.rp2.s3.yes": "Okay. Cutting back on the salt and a short walk a few evenings a week — that I think I could actually manage. Shall we start with just those two?",
+    "oet.rp2.s3.short": "You'll have to spell it out for me a bit more than that — what exactly am I agreeing to here, and for how long?",
+    "oet.rp2.s3.family": "Funny you should mention that — my daughter's been on at me about all this too. Maybe if she came out walking with me I'd actually stick to it.",
+    "oet.rp2.s3.def": "Right. And when would you want to see me again to check how I'm getting on with it?",
+    "sys.next": "Thank you. Let's move on to the next card.",
+    "sys.next2": "Good. Here's your next role-play.",
+    "sys.wrapup": "That's the end of your speaking practice. I'm generating your feedback now — hold on just a moment."
+  },
+  "parts": [
+    {
+      "id": "roleplay_reassure",
+      "name": "Role-play 1 — Reassuring an anxious patient",
+      "intro_line": "oet.rp1.intro",
+      "prompts": [
+        {
+          "id": "oet.rp1.s1",
+          "say_line": "oet.rp1.s1",
+          "stimulus": {
+            "type": "text",
+            "ref": "SETTING: Day-surgery unit. YOUR ROLE: You are the nurse looking after a patient booked for a gastroscopy (a camera test of the stomach) later today. The patient is anxious and has not had the procedure explained to them. TASKS: (1) Find out what is worrying the patient about the test. (2) Explain simply what the test involves and what will happen. (3) Reassure the patient and address their specific fears (gagging, being awake, loss of control). (4) Negotiate and agree a plan so the patient feels able to go ahead today.",
+            "shown": true
+          },
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": [
+            { "id": "oet.rp1.s1.yes", "say_line": "oet.rp1.s1.yes", "when": { "intent": "said_yes" } },
+            { "id": "oet.rp1.s1.short", "say_line": "oet.rp1.s1.short", "when": { "intent": "too_short" } },
+            { "id": "oet.rp1.s1.ask", "say_line": "oet.rp1.s1.ask", "when": { "intent": "asked_question" } },
+            { "id": "oet.rp1.s1.def", "say_line": "oet.rp1.s1.def", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "oet.rp1.s2",
+          "say_line": "oet.rp1.s2",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": [
+            { "id": "oet.rp1.s2.yes", "say_line": "oet.rp1.s2.yes", "when": { "intent": "said_yes" } },
+            { "id": "oet.rp1.s2.short", "say_line": "oet.rp1.s2.short", "when": { "intent": "too_short" } },
+            { "id": "oet.rp1.s2.ask", "say_line": "oet.rp1.s2.ask", "when": { "intent": "asked_question" } },
+            { "id": "oet.rp1.s2.def", "say_line": "oet.rp1.s2.def", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "oet.rp1.s3",
+          "say_line": "oet.rp1.s3",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": [
+            { "id": "oet.rp1.s3.yes", "say_line": "oet.rp1.s3.yes", "when": { "intent": "said_yes" } },
+            { "id": "oet.rp1.s3.no", "say_line": "oet.rp1.s3.no", "when": { "intent": "said_no" } },
+            { "id": "oet.rp1.s3.short", "say_line": "oet.rp1.s3.short", "when": { "intent": "too_short" } },
+            { "id": "oet.rp1.s3.def", "say_line": "oet.rp1.s3.def", "when": { "intent": "default" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roleplay_negotiate",
+      "name": "Role-play 2 — Negotiating a lifestyle change",
+      "intro_line": "oet.rp2.intro",
+      "prompts": [
+        {
+          "id": "oet.rp2.s1",
+          "say_line": "oet.rp2.s1",
+          "stimulus": {
+            "type": "text",
+            "ref": "SETTING: A GP surgery. YOUR ROLE: You are the clinician seeing a patient whose recent checks show their blood pressure is persistently high. At the last visit you suggested some lifestyle changes (cutting back on salt and alcohol, and getting more active). The patient has made no changes and is reluctant. TASKS: (1) Find out why the patient has not been able to make the changes. (2) Explain, in plain terms, why high blood pressure matters even without symptoms. (3) Negotiate one or two realistic changes rather than pushing all of them at once. (4) Agree a plan and a follow-up the patient is genuinely willing to commit to.",
+            "shown": true
+          },
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": [
+            { "id": "oet.rp2.s1.yes", "say_line": "oet.rp2.s1.yes", "when": { "intent": "said_yes" } },
+            { "id": "oet.rp2.s1.short", "say_line": "oet.rp2.s1.short", "when": { "intent": "too_short" } },
+            { "id": "oet.rp2.s1.ask", "say_line": "oet.rp2.s1.ask", "when": { "intent": "asked_question" } },
+            { "id": "oet.rp2.s1.def", "say_line": "oet.rp2.s1.def", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "oet.rp2.s2",
+          "say_line": "oet.rp2.s2",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": [
+            { "id": "oet.rp2.s2.yes", "say_line": "oet.rp2.s2.yes", "when": { "intent": "said_yes" } },
+            { "id": "oet.rp2.s2.no", "say_line": "oet.rp2.s2.no", "when": { "intent": "said_no" } },
+            { "id": "oet.rp2.s2.short", "say_line": "oet.rp2.s2.short", "when": { "intent": "too_short" } },
+            { "id": "oet.rp2.s2.def", "say_line": "oet.rp2.s2.def", "when": { "intent": "default" } }
+          ]
+        },
+        {
+          "id": "oet.rp2.s3",
+          "say_line": "oet.rp2.s3",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": [
+            { "id": "oet.rp2.s3.yes", "say_line": "oet.rp2.s3.yes", "when": { "intent": "said_yes" } },
+            { "id": "oet.rp2.s3.short", "say_line": "oet.rp2.s3.short", "when": { "intent": "too_short" } },
+            { "id": "oet.rp2.s3.family", "say_line": "oet.rp2.s3.family", "when": { "intent": "mentioned_family" } },
+            { "id": "oet.rp2.s3.def", "say_line": "oet.rp2.s3.def", "when": { "intent": "default" } }
+          ]
+        }
+      ]
+    }
+  ],
+  "transitions": {
+    "next_lines": ["sys.next", "sys.next2"],
+    "wrapup_line": "sys.wrapup"
+  }
+}

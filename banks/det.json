@@ -1,0 +1,103 @@
+{
+  "exam": "det",
+  "tier": "A",
+  "voice": "VOICE_A",
+  "title": "Duolingo English Test — Speaking",
+  "lines": {
+    "det.intro": "Welcome to your Duolingo English Test speaking practice. I'll give you a few tasks, one at a time. Speak clearly into your microphone, and start as soon as I finish. There's no replay, so treat each one like the real test. Ready? Let's begin.",
+    "det.di.intro": "First, two picture tasks. You'll describe what you see in as much detail as you can.",
+    "det.di.001": "Describe the image on your screen in as much detail as you can. You have ninety seconds. Begin now.",
+    "det.di.002": "Here's another image. Describe everything you notice — the people, the place, what's happening, and any detail that stands out. You have ninety seconds.",
+    "det.rts.intro": "Next, read-then-speak. You'll see a question, read it, then speak your answer.",
+    "det.rts.001": "Read the question on your screen, then speak your answer for at least thirty seconds. You have twenty seconds to prepare and ninety seconds to speak.",
+    "det.rts.002": "Here's your next question. Take your preparation time, then give a full, organised answer with reasons and an example.",
+    "det.lts.intro": "Now listen-then-speak. I'll ask a question out loud; listen carefully, then answer.",
+    "det.lts.001": "Here is your question. Some people prefer to study alone, while others learn better in a group. Which do you prefer, and why? You'll have ninety seconds to answer.",
+    "det.lts.002": "Here is your next question. Describe a skill you would like to learn, explain why it interests you, and how you would go about learning it.",
+    "det.sample.intro": "Finally, the speaking sample. This is an open interview question — give the fullest answer you can.",
+    "det.sample.001": "Tell me about a place that is important to you. Describe it, and explain why it matters. Speak for up to ninety seconds.",
+    "sys.next": "Thank you. Let's move on.",
+    "sys.next2": "Good. Here's the next one.",
+    "sys.wrapup": "That's the end of your speaking practice. I'm generating your feedback now — hold on a moment."
+  },
+  "parts": [
+    {
+      "id": "describe_image",
+      "name": "Describe the Image",
+      "intro_line": "det.di.intro",
+      "prompts": [
+        {
+          "id": "det.di.001",
+          "say_line": "det.di.001",
+          "stimulus": { "type": "image", "ref": "di/boardroom.png", "shown": true },
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 8 },
+          "followups": []
+        },
+        {
+          "id": "det.di.002",
+          "say_line": "det.di.002",
+          "stimulus": { "type": "image", "ref": "di/market.png", "shown": true },
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 8 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "read_then_speak",
+      "name": "Read Then Speak",
+      "intro_line": "det.rts.intro",
+      "prompts": [
+        {
+          "id": "det.rts.001",
+          "say_line": "det.rts.001",
+          "stimulus": { "type": "text", "ref": "Talk about a teacher who influenced you. What did they do, and what effect did it have on you?", "shown": true },
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": []
+        },
+        {
+          "id": "det.rts.002",
+          "say_line": "det.rts.002",
+          "stimulus": { "type": "text", "ref": "Some cities are banning cars from their centres. Do you think this is a good idea? Give reasons and an example.", "shown": true },
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "listen_then_speak",
+      "name": "Listen Then Speak",
+      "intro_line": "det.lts.intro",
+      "prompts": [
+        {
+          "id": "det.lts.001",
+          "say_line": "det.lts.001",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": []
+        },
+        {
+          "id": "det.lts.002",
+          "say_line": "det.lts.002",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "speaking_sample",
+      "name": "Speaking Sample",
+      "intro_line": "det.sample.intro",
+      "prompts": [
+        {
+          "id": "det.sample.001",
+          "say_line": "det.sample.001",
+          "capture": { "max_seconds": 90, "end_on_silence_ms": 4000, "min_seconds": 20 },
+          "followups": []
+        }
+      ]
+    }
+  ],
+  "transitions": {
+    "next_lines": ["sys.next", "sys.next2"],
+    "wrapup_line": "sys.wrapup"
+  }
+}

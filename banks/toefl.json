@@ -1,0 +1,95 @@
+{
+  "exam": "toefl",
+  "tier": "A",
+  "voice": "VOICE_A",
+  "title": "TOEFL iBT — Speaking",
+  "lines": {
+    "toefl.intro": "Welcome to your TOEFL iBT speaking practice. There are four tasks. For the first, you'll give your own opinion. For the others, you'll read or listen to some material and then speak about it. Each task gives you a short time to prepare and then a fixed time to answer — speak clearly as soon as the preparation time ends. There's no replay, so treat each one like the real test. Ready? Let's begin.",
+    "toefl.t1.intro": "Task one is an independent speaking task. You'll hear a question, get fifteen seconds to prepare, then forty-five seconds to answer. State your opinion clearly and support it with reasons and examples.",
+    "toefl.t1.001": "Some students prefer to take courses that are considered easy so they can protect their grades. Others prefer to take challenging courses even if it means a lower grade. Which do you prefer, and why? You have fifteen seconds to prepare and forty-five seconds to speak. Begin preparing now.",
+    "toefl.t1.002": "Do you agree or disagree with the following statement? A good teacher should be strict rather than friendly. Use specific reasons and examples to support your answer. You have fifteen seconds to prepare and forty-five seconds to speak.",
+    "toefl.t2.intro": "Task two is an integrated task. You'll read a short campus announcement, then hear two students discussing it, and then answer a question. You'll have thirty seconds to prepare and sixty seconds to speak.",
+    "toefl.t2.001": "Now read the announcement on your screen. Take a few moments. ... Now listen to two students discussing the announcement. The woman says: \"Honestly, I don't think this change is a good idea. Yes, the current library hours are long, but plenty of us actually rely on studying late at night — that's when the building is quietest and I get the most done. Cutting the closing time back to ten o'clock takes that away. And the money they'd save on staffing? It's tiny compared to how much students use this place. If they really want to cut costs, they could dim the lights in the sections nobody uses instead of closing early on everyone.\" Now answer the question. The woman expresses her opinion about the proposal described in the announcement. State her opinion and explain the reasons she gives for holding it. You have thirty seconds to prepare and sixty seconds to speak.",
+    "toefl.t3.intro": "Task three is an integrated task. You'll read a short passage about an academic concept, then hear a professor discuss it with an example, and then answer a question. You'll have thirty seconds to prepare and sixty seconds to speak.",
+    "toefl.t3.001": "Now read the passage on your screen about the concept of the bystander effect. Take a few moments. ... Now listen to part of a lecture in a psychology class. The professor says: \"So, a good way to picture this is something that happened to a friend of mine. She was on a crowded train platform when a man near her suddenly dropped his bags and started looking really unwell — pale, unsteady. And here's the thing: the platform was packed, dozens of people, and almost nobody moved. Everyone sort of glanced at him and then looked away, assuming someone else would step in. My friend told me she hesitated too, at first, precisely because no one else was reacting. It was only when she finally knelt down to help that two or three others immediately came over as well. So the crowd that should have made help more likely actually made everyone slower to act.\" Now answer the question. Using the example from the lecture, explain the concept of the bystander effect. You have thirty seconds to prepare and sixty seconds to speak.",
+    "toefl.t4.intro": "Task four is an integrated task. You'll listen to part of a lecture and then answer a question about it. You'll have twenty seconds to prepare and sixty seconds to speak.",
+    "toefl.t4.001": "Now listen to part of a lecture in a biology class. The professor says: \"Today I want to talk about convergent evolution — that's when two species that aren't closely related independently develop very similar features, usually because they live in similar environments or face similar problems. Let me give you two examples. First, sharks and dolphins. A shark is a fish and a dolphin is a mammal — completely different branches of the tree of life — yet both evolved the same sleek, torpedo-shaped body, because that shape is what lets you move fast through water. Second, think about the eye. The camera-like eye of an octopus and the camera-like eye of a human evolved entirely separately, but they ended up with strikingly similar structures — a lens, a retina — because both solved the same problem of focusing light. Neither inherited the design from a common ancestor; each arrived at it on its own.\" Now answer the question. Using the two examples from the lecture, explain the concept of convergent evolution. You have twenty seconds to prepare and sixty seconds to speak.",
+    "sys.next": "Thank you. Let's move on.",
+    "sys.next2": "Good. Here's the next task.",
+    "sys.wrapup": "That's the end of your speaking practice. I'm generating your feedback now — hold on a moment."
+  },
+  "parts": [
+    {
+      "id": "task1_independent",
+      "name": "Task 1 — Independent",
+      "intro_line": "toefl.t1.intro",
+      "prompts": [
+        {
+          "id": "toefl.t1.001",
+          "say_line": "toefl.t1.001",
+          "capture": { "max_seconds": 45, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        },
+        {
+          "id": "toefl.t1.002",
+          "say_line": "toefl.t1.002",
+          "capture": { "max_seconds": 45, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "task2_integrated_campus",
+      "name": "Task 2 — Integrated (campus reading + conversation)",
+      "intro_line": "toefl.t2.intro",
+      "prompts": [
+        {
+          "id": "toefl.t2.001",
+          "say_line": "toefl.t2.001",
+          "stimulus": {
+            "type": "text",
+            "ref": "Announcement from the University Library\n\nStarting next semester, the main library will close at 10:00 p.m. instead of 1:00 a.m. The university has decided to shorten overnight hours in order to reduce staffing costs and lower energy use in the building. Students who need a late-night study space are encouraged to use the 24-hour study lounge in the Student Union, which will remain open as usual.",
+            "shown": true
+          },
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 25 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "task3_integrated_academic",
+      "name": "Task 3 — Integrated (academic reading + lecture)",
+      "intro_line": "toefl.t3.intro",
+      "prompts": [
+        {
+          "id": "toefl.t3.001",
+          "say_line": "toefl.t3.001",
+          "stimulus": {
+            "type": "text",
+            "ref": "The Bystander Effect\n\nThe bystander effect is a phenomenon studied in social psychology in which individuals are less likely to offer help to a person in need when other people are present. The more bystanders there are, the less likely any single one of them is to act. Researchers explain this partly through a diffusion of responsibility: when many people witness the same emergency, each assumes that someone else will take action, so no one does. As a result, a victim in a crowd may receive help more slowly than a victim with only one witness nearby.",
+            "shown": true
+          },
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 25 },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "task4_integrated_lecture",
+      "name": "Task 4 — Integrated (lecture)",
+      "intro_line": "toefl.t4.intro",
+      "prompts": [
+        {
+          "id": "toefl.t4.001",
+          "say_line": "toefl.t4.001",
+          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 25 },
+          "followups": []
+        }
+      ]
+    }
+  ],
+  "transitions": {
+    "next_lines": ["sys.next", "sys.next2"],
+    "wrapup_line": "sys.wrapup"
+  }
+}

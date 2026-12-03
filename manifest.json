@@ -1,0 +1,912 @@
+{
+  "celpip/celpip.intro": {
+    "sha": "80da0d3160f766400f2daff4c0fb9b63",
+    "chars": 337,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.advice.intro": {
+    "sha": "e0b96550b3b949c3b488d9831b23fbeb",
+    "chars": 130,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.advice.001": {
+    "sha": "37552210c141f7d35fb4df3623aa6641",
+    "chars": 271,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.advice.002": {
+    "sha": "1f3e2c331433bcf26fd4ceaa9ae7e098",
+    "chars": 236,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.experience.intro": {
+    "sha": "cf96f2331839cf0f081dfbaaab6d94bc",
+    "chars": 140,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.experience.001": {
+    "sha": "86176117dcb9d187d06bc0d3a58dd5a2",
+    "chars": 202,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.experience.002": {
+    "sha": "9f5c2eee61510fe9eb991c87a29fc6b7",
+    "chars": 184,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.scene.intro": {
+    "sha": "220b931eae9aff4fff8f8926ea4a774e",
+    "chars": 122,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.scene.001": {
+    "sha": "a8b8935f686138e46fd782fa5ffa86d4",
+    "chars": 221,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.predictions.intro": {
+    "sha": "c7436b69a628a4e9cf15a927d92279b7",
+    "chars": 97,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.predictions.001": {
+    "sha": "b0b05ba02a6e60fce58896369f283702",
+    "chars": 199,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.persuade.intro": {
+    "sha": "7378bbf861c4163ca0f9a9a7397ef2c8",
+    "chars": 124,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.persuade.001": {
+    "sha": "6e9295f21523b9d4a05aadfac68288dc",
+    "chars": 288,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.difficult.intro": {
+    "sha": "7d386a2477d373223635708aa5d6ce85",
+    "chars": 168,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.difficult.001": {
+    "sha": "74e7a0b173f88566649f044151f69ec6",
+    "chars": 338,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.opinions.intro": {
+    "sha": "c50f6c64aa98f2ebb79568381e5f8afd",
+    "chars": 129,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.opinions.001": {
+    "sha": "f9f6d8153ea8ca666e82434b6e2c30f9",
+    "chars": 271,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.unusual.intro": {
+    "sha": "0a7094526425ff0250700380cbe34f4d",
+    "chars": 163,
+    "voice": "VOICE_A"
+  },
+  "celpip/celpip.unusual.001": {
+    "sha": "fde047563491bc1ec98b46c9e2af96ab",
+    "chars": 309,
+    "voice": "VOICE_A"
+  },
+  "celpip/sys.next": {
+    "sha": "46411f43db83b2a52db89c7379a26540",
+    "chars": 25,
+    "voice": "VOICE_A"
+  },
+  "celpip/sys.next2": {
+    "sha": "e94eca4126aa5512855da6829929490f",
+    "chars": 26,
+    "voice": "VOICE_A"
+  },
+  "celpip/sys.wrapup": {
+    "sha": "5aec2e190a2e4d81112c92ed3b7bd21f",
+    "chars": 101,
+    "voice": "VOICE_A"
+  },
+  "det/det.intro": {
+    "sha": "6fc6940fd4368a4cd2d85c1db8c36ccb",
+    "chars": 242,
+    "voice": "VOICE_A"
+  },
+  "det/det.di.intro": {
+    "sha": "6a0757cc4d01d453fd2e2518761d5570",
+    "chars": 84,
+    "voice": "VOICE_A"
+  },
+  "det/det.di.001": {
+    "sha": "00e4e562b32ca7809dbcd338bc89fb88",
+    "chars": 99,
+    "voice": "VOICE_A"
+  },
+  "det/det.di.002": {
+    "sha": "2f65392d92844b3a502ea691adf0b93c",
+    "chars": 152,
+    "voice": "VOICE_A"
+  },
+  "det/det.rts.intro": {
+    "sha": "4d9e8ef9412f17199aa83af3eef96901",
+    "chars": 78,
+    "voice": "VOICE_A"
+  },
+  "det/det.rts.001": {
+    "sha": "084c0909d6ba2969b77610d2dfbbcb4c",
+    "chars": 149,
+    "voice": "VOICE_A"
+  },
+  "det/det.rts.002": {
+    "sha": "ff8a1379b36527eb51f4fb753902d7d8",
+    "chars": 118,
+    "voice": "VOICE_A"
+  },
+  "det/det.lts.intro": {
+    "sha": "8b1d52dbeef0966c9d715d54b073478b",
+    "chars": 83,
+    "voice": "VOICE_A"
+  },
+  "det/det.lts.001": {
+    "sha": "8dd4ccc5de61eb234e40949a52896d04",
+    "chars": 163,
+    "voice": "VOICE_A"
+  },
+  "det/det.lts.002": {
+    "sha": "7a68474af19680252b856511de35eb9b",
+    "chars": 139,
+    "voice": "VOICE_A"
+  },
+  "det/det.sample.intro": {
+    "sha": "80c4f006eea700ed8f1db6f520001bc5",
+    "chars": 99,
+    "voice": "VOICE_A"
+  },
+  "det/det.sample.001": {
+    "sha": "b416f93a832a39cd36255629a69d6ae6",
+    "chars": 120,
+    "voice": "VOICE_A"
+  },
+  "det/sys.next": {
+    "sha": "e36073b6f9e7bda8aab606de3d682852",
+    "chars": 25,
+    "voice": "VOICE_A"
+  },
+  "det/sys.next2": {
+    "sha": "570610281c708a2bbb85ab367636b234",
+    "chars": 26,
+    "voice": "VOICE_A"
+  },
+  "det/sys.wrapup": {
+    "sha": "4d4ce33ac95f86d0928b62ca52d4bc3c",
+    "chars": 94,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.intro": {
+    "sha": "06f180dc50a45964e698ce1b322f5959",
+    "chars": 310,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.intro": {
+    "sha": "1cf28de62c9b6cec984eb0c3bdd3e8a8",
+    "chars": 127,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.home": {
+    "sha": "f55f5aabd53191f446c79bf1b7643bbf",
+    "chars": 63,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.home.fuYes": {
+    "sha": "ef754e75668546baed8328b33224e45a",
+    "chars": 60,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.home.fuNo": {
+    "sha": "d866e2e209ea18218629ea72d47947f3",
+    "chars": 62,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.home.fuShort": {
+    "sha": "c67955f862603eabb51bdd0f7f21ed28",
+    "chars": 48,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.home.fuD": {
+    "sha": "0afa403c4c5a37a5709267e4f25fefa9",
+    "chars": 34,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.work": {
+    "sha": "d6515338fb49167d8246770224adb4f9",
+    "chars": 72,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.work.fuWork": {
+    "sha": "2a38a7b0139b36faefdcf6fc1b192786",
+    "chars": 38,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.work.fuStudy": {
+    "sha": "35ca17a60ac7f140bf333eeef1ec458b",
+    "chars": 49,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.work.fuShort": {
+    "sha": "6d12d636cd9288087c0fc369e39fbb34",
+    "chars": 61,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.work.fuD": {
+    "sha": "db5a825c04b9afbf0150df192344e430",
+    "chars": 64,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.free": {
+    "sha": "5d0173631cd0720ef95f964d7f25cbdc",
+    "chars": 81,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.free.fuFamily": {
+    "sha": "db39d3bc2855bbfb98da1cdc79f7f80b",
+    "chars": 63,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.free.fuShort": {
+    "sha": "0faa4136a8b4523a26fa4032e6d8e14e",
+    "chars": 72,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.free.fuAsk": {
+    "sha": "ed4e155b447c7617cabdc82948de1beb",
+    "chars": 86,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.free.fuD": {
+    "sha": "84d0d19bd34536c0851cbbc397ff1cda",
+    "chars": 65,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.hometown": {
+    "sha": "24ec6818df8945a7d998f8e8483a3ad2",
+    "chars": 104,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.hometown.fuFamily": {
+    "sha": "59852ff68abc5e7909577a4888689196",
+    "chars": 42,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.hometown.fuShort": {
+    "sha": "2121fbb850088753270075d6a798500d",
+    "chars": 53,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p1.hometown.fuD": {
+    "sha": "e91a266ab789e9db838d83eb0d544721",
+    "chars": 45,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p2.intro": {
+    "sha": "53b7a5eacd87a251037572545d53dd52",
+    "chars": 267,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p2.cue": {
+    "sha": "6ca6e52aa5aa224bf616659bc50efcaa",
+    "chars": 230,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p2.round1": {
+    "sha": "275d5373b885bb51d53fd7405a5e52d1",
+    "chars": 86,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p2.round2": {
+    "sha": "68c0df5b522f41b6708cec3b983d22c8",
+    "chars": 62,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.intro": {
+    "sha": "9e19e96e3238b8fe90c52d9d6188f8df",
+    "chars": 195,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.whylearn": {
+    "sha": "3feb7afeabd2820e918e0c008ed13c5c",
+    "chars": 84,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.whylearn.fuShort": {
+    "sha": "d0a7193b6ad7c68a1cda60795272aef8",
+    "chars": 59,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.whylearn.fuWork": {
+    "sha": "3794e77d9156d32aa2a4d74a1b793c12",
+    "chars": 105,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.whylearn.fuAsk": {
+    "sha": "7d1425bd9324a11f260e8d58fd71e3d8",
+    "chars": 58,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.whylearn.fuD": {
+    "sha": "2fc9356f133d15e3542e1324b4227338",
+    "chars": 44,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.techlearn": {
+    "sha": "26fecd4bef46827b4137de165995a791",
+    "chars": 65,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.techlearn.fuShort": {
+    "sha": "737aa4f110e3cf0bb3c191baf778bf21",
+    "chars": 47,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.techlearn.fuStudy": {
+    "sha": "416bba8aa408c9b0a4e346af30abd107",
+    "chars": 96,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.techlearn.fuD": {
+    "sha": "e30370f9463e59962eb66109860ffa39",
+    "chars": 67,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.schools": {
+    "sha": "4f3a7b2bf25dfbe1f47ce261a9423ce3",
+    "chars": 105,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.schools.fuYes": {
+    "sha": "7cb3505d5c52621aff365ee26917f314",
+    "chars": 49,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.schools.fuNo": {
+    "sha": "2a795594d3a0cb524a2bd0b641829b29",
+    "chars": 61,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.schools.fuShort": {
+    "sha": "103d8142e06fe7361265edb7b59aaf7d",
+    "chars": 36,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.schools.fuD": {
+    "sha": "93d88612be9e5a37e3335f801b8fbf9a",
+    "chars": 72,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.future": {
+    "sha": "9da9806babcc5393f7a495b3bbec4d3d",
+    "chars": 63,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.future.fuShort": {
+    "sha": "29cda4494535baba47b47914e48ae8c0",
+    "chars": 68,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.future.fuWork": {
+    "sha": "bbcd2cd69370e8b6d04e37145390aec1",
+    "chars": 73,
+    "voice": "VOICE_A"
+  },
+  "ielts/ielts.p3.future.fuD": {
+    "sha": "21c4bf9fa77641e602e05eb14f665a6c",
+    "chars": 52,
+    "voice": "VOICE_A"
+  },
+  "ielts/sys.next": {
+    "sha": "2166464ed1ab443f7fc3a245bff68f10",
+    "chars": 25,
+    "voice": "VOICE_A"
+  },
+  "ielts/sys.next2": {
+    "sha": "3e39521f901d7bee99fc927cfaf5d98f",
+    "chars": 21,
+    "voice": "VOICE_A"
+  },
+  "ielts/sys.wrapup": {
+    "sha": "1d4de22e6cc512fca1ca918bc1bb53b2",
+    "chars": 112,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.intro": {
+    "sha": "a6fbcd69a127556ebdd60084e1589446",
+    "chars": 478,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.intro": {
+    "sha": "3f44ca2518cd55afd75df4de162ba379",
+    "chars": 279,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s1": {
+    "sha": "70897d7f8dd01d69d7c050855734500b",
+    "chars": 140,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s1.yes": {
+    "sha": "1006ffb6708ea835c258854cc32e72e6",
+    "chars": 196,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s1.short": {
+    "sha": "bf88eb292a3b0c04e0e08dd1ea4e1754",
+    "chars": 149,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s1.ask": {
+    "sha": "5b1cd0aed29ffd67e6b9286140449a2b",
+    "chars": 161,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s1.def": {
+    "sha": "955138552d808e79978a388929558512",
+    "chars": 133,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s2": {
+    "sha": "a5bb5a50c9131c8624d5ee9dcb47adae",
+    "chars": 145,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s2.yes": {
+    "sha": "28f82ce87cc50f8cf51b7e2ad46e8835",
+    "chars": 137,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s2.short": {
+    "sha": "92204eb9e8d284005deb4c50f6b8d571",
+    "chars": 131,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s2.ask": {
+    "sha": "e1ee50734178bb4ee6cfa061d060f6ba",
+    "chars": 148,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s2.def": {
+    "sha": "17be5e88c4fa483fc826b96c4b493e59",
+    "chars": 134,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s3": {
+    "sha": "4c043ae4ed0a0b81b12e3af58dc17c6b",
+    "chars": 114,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s3.yes": {
+    "sha": "70cc4f4bfb53748620fe4cab815fe574",
+    "chars": 146,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s3.no": {
+    "sha": "50be28b3a865147be3f47d0b127f11e7",
+    "chars": 165,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s3.short": {
+    "sha": "c7a9e5874e63b314110914b173cffc5e",
+    "chars": 146,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp1.s3.def": {
+    "sha": "2856bb9a79e0b47158ac236f82699e57",
+    "chars": 91,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.intro": {
+    "sha": "7e01f0d727b100a96c073254b98df3b2",
+    "chars": 325,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s1": {
+    "sha": "4918642e0d7f0c4b356c6e4adfc13ac1",
+    "chars": 204,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s1.yes": {
+    "sha": "5d85fe0e01dd6f48d098f4b23f1b8efe",
+    "chars": 144,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s1.short": {
+    "sha": "bac9972195491be2e58182b3ec6a0e40",
+    "chars": 142,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s1.ask": {
+    "sha": "01ac17023ab29680f722a5f00c35f52a",
+    "chars": 175,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s1.def": {
+    "sha": "7c8a3ea410d429ec0293b566612de30d",
+    "chars": 115,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s2": {
+    "sha": "ab546b278e7f2dd374756891b83b5977",
+    "chars": 152,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s2.yes": {
+    "sha": "b0ec1dd4b4956d3bf183013b92d11a27",
+    "chars": 159,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s2.no": {
+    "sha": "ccb25795388f6b03b79265a802d2b4ab",
+    "chars": 151,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s2.short": {
+    "sha": "32ad41b081a3a552aff49711084b65a7",
+    "chars": 113,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s2.def": {
+    "sha": "e5adb0e45dd04def864273ec31c37ce9",
+    "chars": 114,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s3": {
+    "sha": "4f5621096e9a280255304da22d22fc38",
+    "chars": 176,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s3.yes": {
+    "sha": "c713bebf78be27f54dc8c2053ca83246",
+    "chars": 145,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s3.short": {
+    "sha": "1d04e5ed07ab0fe5424a82ce4f4f6a18",
+    "chars": 111,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s3.family": {
+    "sha": "ca96ccef0f5a2b63bbf452032e9d0a39",
+    "chars": 143,
+    "voice": "VOICE_A"
+  },
+  "oet/oet.rp2.s3.def": {
+    "sha": "28a91c57ec958972787e64f190f5fd2c",
+    "chars": 83,
+    "voice": "VOICE_A"
+  },
+  "oet/sys.next": {
+    "sha": "aae50f2255189cc23ac1cdf524d44c9b",
+    "chars": 42,
+    "voice": "VOICE_A"
+  },
+  "oet/sys.next2": {
+    "sha": "ab0026cc83fd1b72acaa3e9928973d1c",
+    "chars": 33,
+    "voice": "VOICE_A"
+  },
+  "oet/sys.wrapup": {
+    "sha": "53d3792ccc2ced85f16724541d035aa2",
+    "chars": 99,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.intro": {
+    "sha": "c70f6d42f1bb1ec706d0c552226f4d3b",
+    "chars": 374,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.ra.intro": {
+    "sha": "cb5e1fd59a52d19f13718396f81223f6",
+    "chars": 181,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.ra.001": {
+    "sha": "7b7fe6609665332d15d8fb788dcc293c",
+    "chars": 128,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.ra.002": {
+    "sha": "0abdd7afce918a917452b88bbf7c4526",
+    "chars": 120,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.ra.003": {
+    "sha": "fb9f48bcc221051efc256dba46053f95",
+    "chars": 85,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.rs.intro": {
+    "sha": "653cf2d74ba34111bf3e0c5d4dc1d257",
+    "chars": 200,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.rs.001": {
+    "sha": "6879cbf928494bdb3e9ee4ffe04b00f8",
+    "chars": 89,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.rs.002": {
+    "sha": "bbb547e256180d93243b00c7a8f748b9",
+    "chars": 84,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.rs.003": {
+    "sha": "de02f9637100b7fdf716fe5373dae486",
+    "chars": 90,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.di.intro": {
+    "sha": "44e22878f9439dbfd87e45dafcd1777b",
+    "chars": 265,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.di.001": {
+    "sha": "bb8ad9a7721e843343c655d2abe64a5e",
+    "chars": 158,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.di.002": {
+    "sha": "8770582b1a1e63c6edafb4a6b5a793ae",
+    "chars": 160,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.rl.intro": {
+    "sha": "590478398aae872f943487bf8bada146",
+    "chars": 260,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.rl.001": {
+    "sha": "506b43e1c08ad8f73d8b67f65dcede21",
+    "chars": 120,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.rl.002": {
+    "sha": "5223b7087f023fa9f836aa358cb56983",
+    "chars": 137,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.asq.intro": {
+    "sha": "f5e4f91ef46392bb09638079bdb06181",
+    "chars": 164,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.asq.001": {
+    "sha": "e7a55831e76993d485f298bc6110c744",
+    "chars": 98,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.asq.002": {
+    "sha": "c266d50ff3c97fe9f03414c9580e53a4",
+    "chars": 69,
+    "voice": "VOICE_A"
+  },
+  "pte/pte.asq.003": {
+    "sha": "41681e8352bded6d02ccbfa5ad4eff37",
+    "chars": 95,
+    "voice": "VOICE_A"
+  },
+  "pte/sys.next": {
+    "sha": "000f1f33df60fd8dc0cc72acdb430d30",
+    "chars": 25,
+    "voice": "VOICE_A"
+  },
+  "pte/sys.next2": {
+    "sha": "8f93dea06d7ad0d7b24ca8b65295a42b",
+    "chars": 26,
+    "voice": "VOICE_A"
+  },
+  "pte/sys.wrapup": {
+    "sha": "22ecc6d83e6e5d5363598392643ad6d1",
+    "chars": 94,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.intro": {
+    "sha": "e29961bddc12a7bbe50c91949c5738b5",
+    "chars": 398,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t1.intro": {
+    "sha": "7c84bbb378ddc54a876db90ec12bc58a",
+    "chars": 201,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t1.001": {
+    "sha": "1200dde8584104b46cf3b72e9f27b5bc",
+    "chars": 289,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t1.002": {
+    "sha": "7568b2748c5cde2e2a7e3a6f52216cd7",
+    "chars": 235,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t2.intro": {
+    "sha": "394a7734dc550b81d693787bba149d8c",
+    "chars": 204,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t2.001": {
+    "sha": "afcf523b5c923a35b54938980aab6fac",
+    "chars": 874,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t3.intro": {
+    "sha": "8b7f93f91dd805899e53a036277e305c",
+    "chars": 232,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t3.001": {
+    "sha": "5a20f123446bed0234bb15db67db21bf",
+    "chars": 1027,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t4.intro": {
+    "sha": "28c0460af864fb55f85d8e97d7eb091d",
+    "chars": 170,
+    "voice": "VOICE_A"
+  },
+  "toefl/toefl.t4.001": {
+    "sha": "47ccb9572856dfadfa02bf7a614f9155",
+    "chars": 1082,
+    "voice": "VOICE_A"
+  },
+  "toefl/sys.next": {
+    "sha": "0a6e782d4f3ae1861f0308f7214aa862",
+    "chars": 25,
+    "voice": "VOICE_A"
+  },
+  "toefl/sys.next2": {
+    "sha": "555f8f7724d2d67e158420a83857c353",
+    "chars": 27,
+    "voice": "VOICE_A"
+  },
+  "toefl/sys.wrapup": {
+    "sha": "c8618f8e473b679081aeee0c6a4c78d3",
+    "chars": 94,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.intro": {
+    "sha": "74b40e0297ad19897e6a74f41a76cd6a",
+    "chars": 332,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.intro": {
+    "sha": "bd5addc5d74f0dec9dd51fbbf0b5c9c1",
+    "chars": 185,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.001": {
+    "sha": "f47db59a8bf67ef2d4ab4c60d3cf489e",
+    "chars": 50,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.002": {
+    "sha": "439dcb9048f4c4b8f5c90f89504d0a30",
+    "chars": 44,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.003": {
+    "sha": "8e129a1d93eff77343e61f764a6abe2f",
+    "chars": 77,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.004": {
+    "sha": "b67450eb2b7f5ca65131faf7d58a2ae8",
+    "chars": 48,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.005": {
+    "sha": "3c8b71800b749a1effbdb1a5f66fd971",
+    "chars": 58,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.006": {
+    "sha": "1984210cde9ca42efe04eac1d73ddd35",
+    "chars": 71,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.007": {
+    "sha": "7b9c32bdeee20cae06b3c5e703d46f37",
+    "chars": 59,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.008": {
+    "sha": "a03c2408626c32c6a238c18a8fafec9d",
+    "chars": 63,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.009": {
+    "sha": "4a4974b07e630d21cc9121e0323097c1",
+    "chars": 53,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.civics.010": {
+    "sha": "461e1fd14e8e165e4098d279d1bda159",
+    "chars": 56,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.n400.intro": {
+    "sha": "13d1019967c06edc5eba25507071b621",
+    "chars": 123,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.n400.001": {
+    "sha": "8d9a2c115a9a26cd992715a7a8cd8e6d",
+    "chars": 73,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.n400.002": {
+    "sha": "167e188545cc8814ff737e28e1aed366",
+    "chars": 80,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.n400.003": {
+    "sha": "f2d0ed2780d71fe677e93bac7cea4607",
+    "chars": 137,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.n400.004": {
+    "sha": "987e372ad204dc054ffdc0281a86048c",
+    "chars": 94,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.n400.005": {
+    "sha": "ca1883c1c37e2a059644b7d22141a366",
+    "chars": 133,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.read.intro": {
+    "sha": "c733ff67d970940b15cbd3525777e8c5",
+    "chars": 118,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.read.001": {
+    "sha": "1674326554e29eca9626a7175f4f5598",
+    "chars": 32,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.read.002": {
+    "sha": "fdbfa3f2049a8444e592b5ca4b2a3883",
+    "chars": 47,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.speak.intro": {
+    "sha": "50cdd6a204dcf7f6d25bab1b9f2d2692",
+    "chars": 127,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.speak.001": {
+    "sha": "e37a6bbd88870cdfd05963db00bcc9ff",
+    "chars": 78,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/cit.speak.002": {
+    "sha": "ed65485b1d433e47076857bb6eeed65a",
+    "chars": 98,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/sys.next": {
+    "sha": "e1549fa605fc1e6d6aa381b5d1c1681c",
+    "chars": 25,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/sys.next2": {
+    "sha": "6748d0df3a4cc89f95ecf03baa82553c",
+    "chars": 26,
+    "voice": "VOICE_A"
+  },
+  "us-citizenship/sys.wrapup": {
+    "sha": "ffc1db617c6680fa3c41a8393a93eea6",
+    "chars": 95,
+    "voice": "VOICE_A"
+  }
+}
