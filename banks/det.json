@@ -21,579 +21,278 @@
     "sys.wrapup": "That's the end of your speaking practice. I'm generating your feedback now — hold on a moment.",
     "det.read_aloud.intro": "First, read a sentence aloud, clearly and at a natural pace.",
     "det.interactive_speaking.intro": "Next, a short conversation. Answer each question naturally.",
-    "det.web.det-set-1.1": "Read this sentence aloud: 'The committee agreed to postpone the decision until more data became available.'",
-    "det.web.det-set-1.2": "Describe this scene aloud for about 90 seconds: a group of friends having a picnic in a park on a sunny afternoon.",
-    "det.web.det-set-1.3": "Some people prefer to study alone; others prefer studying in a group. Which do you prefer, and why? Give reasons and examples.",
-    "det.web.det-set-1.4": "What is one change you would make to improve your home town, and why?",
-    "det.web.det-set-1.5": "Tell me about a skill you would like to learn, and why it interests you.",
-    "det.web.det-set-2.1": "Read this sentence aloud: 'Researchers found that short, regular breaks improved concentration more than a single long one.'",
-    "det.web.det-set-2.2": "Describe this scene aloud for about 90 seconds: a busy outdoor food market with stalls, shoppers and street performers.",
-    "det.web.det-set-2.3": "Some people think it is better to save money; others think it is better to spend on experiences. What do you think, and why?",
-    "det.web.det-set-2.4": "What is a hobby you would recommend to someone your age, and why?",
-    "det.web.det-set-2.5": "Tell me about a place you would like to visit one day, and what you would do there.",
-    "det.web.det-set-3.1": "Read this sentence aloud: 'Electric vehicles are becoming more affordable as battery costs continue to fall.'",
-    "det.web.det-set-3.2": "Describe this scene aloud for about 90 seconds: a family cooking a meal together in a kitchen.",
-    "det.web.det-set-3.3": "Some people prefer living in a big city; others prefer a small town. Which do you prefer, and why? Give reasons and examples.",
-    "det.web.det-set-3.4": "What is one invention you could not live without, and why?",
-    "det.web.det-set-3.5": "Tell me about a person you admire, and what makes them special.",
-    "det.web.det-set-4.1": "Read this sentence aloud: 'The museum extended its opening hours to cope with the growing number of visitors.'",
-    "det.web.det-set-4.2": "Describe this scene aloud for about 90 seconds: students working together in a university library.",
-    "det.web.det-set-4.3": "Is it better to be an expert in one subject or to know a little about many things? What do you think, and why?",
-    "det.web.det-set-4.4": "What is a tradition in your country that you would like to share with others, and why?",
-    "det.web.det-set-4.5": "Tell me about a goal you are working towards and how you plan to reach it.",
-    "det.web.det-set-5.1": "Read this sentence aloud: 'Despite the heavy rain, the organisers decided to continue with the outdoor event.'",
-    "det.web.det-set-5.2": "Describe this scene aloud for about 90 seconds: commuters waiting on a platform as a train arrives.",
-    "det.web.det-set-5.3": "Some people prefer to plan their holidays in detail; others prefer to decide as they go. Which do you prefer, and why?",
-    "det.web.det-set-5.4": "What is one thing schools could do to better prepare students for the future, and why?",
-    "det.web.det-set-5.5": "Tell me about a memorable meal you have had, and what made it special.",
-    "det.web.det-set-6.1": "Read this sentence aloud: 'The new policy encourages employees to cycle to work by providing secure parking.'",
-    "det.web.det-set-6.2": "Describe this scene aloud for about 90 seconds: people exercising in a park in the early morning.",
-    "det.web.det-set-6.3": "Is it better for children to grow up in the countryside or in a city? What do you think, and why?",
-    "det.web.det-set-6.4": "What is a book, film or show you would recommend, and why?",
-    "det.web.det-set-6.5": "Tell me about a time you overcame a challenge, and what you learned.",
-    "det.web.det-set-7.1": "Read this sentence aloud: 'Although the bridge was completed ahead of schedule, engineers insisted on several weeks of additional safety inspections.'",
-    "det.web.det-set-7.2": "Describe this scene aloud for about 90 seconds: a crowded hospital waiting room where a nurse is calling out a name, an elderly man is reading a newspaper, a mother is comforting a crying toddler, and a receptionist is answering the phone behind a glass screen.",
-    "det.web.det-set-7.3": "Some people believe that university education should be free for every student, while others think students should pay at least part of the cost. Which view do you agree with, and why? Support your answer with reasons and examples.",
-    "det.web.det-set-7.4": "Think about the way people in your country greet each other. How has this changed over the past twenty years, and what do you think caused the change?",
-    "det.web.det-set-7.5": "Tell me about a time you had to learn something difficult very quickly. What was it, how did you approach it, and how did it turn out?",
-    "det.web.det-set-7.6": "Many young people now expect to change careers several times during their working lives. Talk about why this is happening, whether it is a positive trend, and what employers and governments should do in response.",
-    "det.web.det-set-8.1": "Read this sentence aloud: 'The archaeologists carefully catalogued every fragment of pottery before transporting the collection to the national museum.'",
-    "det.web.det-set-8.2": "Describe this scene aloud for about 90 seconds: a construction site on a city street where workers in orange vests and helmets are operating a crane, a supervisor is studying plans on a tablet, pedestrians are walking past a temporary fence, and a delivery truck is unloading steel beams.",
-    "det.web.det-set-8.3": "Some companies allow employees to work entirely from home, while others require them to be in the office every day. Which arrangement do you think produces better results, and why? Give specific reasons and examples.",
-    "det.web.det-set-8.4": "If you could have a conversation with any historical figure, who would you choose, and what would you most want to ask them?",
-    "det.web.det-set-8.5": "Tell me about a piece of advice someone once gave you that turned out to be valuable. Who gave it to you, and how did it affect your decisions?",
-    "det.web.det-set-8.6": "Talk about how social media has changed the way people form and maintain friendships. Do you think these changes have made relationships stronger or weaker overall? Explain your view with examples.",
-    "det.web.det-set-9.1": "Read this sentence aloud: 'Unexpectedly high demand for the limited edition sneakers caused the retailer's website to crash within minutes.'",
-    "det.web.det-set-9.2": "Describe this scene aloud for about 90 seconds: a hotel reception area where a family with large suitcases is checking in, a businessman is arguing politely with the concierge, a porter is pushing a luggage trolley, and two tourists are studying a city map on a sofa.",
-    "det.web.det-set-9.3": "Some people think tourists should try to adapt to local customs completely when they travel abroad, while others believe visitors should be free to behave as they do at home. What is your opinion? Explain with reasons and examples.",
-    "det.web.det-set-9.4": "What qualities make someone a good leader, and can these qualities be learned or are people born with them?",
-    "det.web.det-set-9.5": "Tell me about a journey you took that did not go according to plan. What went wrong, and how did you deal with it?",
-    "det.web.det-set-9.6": "Mass tourism brings money to many cities but also causes overcrowding, rising rents and damage to historic sites. Talk about the advantages and disadvantages of tourism for local communities and suggest how cities could manage it better.",
-    "det.web.det-set-10.1": "Read this sentence aloud: 'Volunteers spent the entire weekend removing plastic waste from the riverbank and recording the types of litter found.'",
-    "det.web.det-set-10.2": "Describe this scene aloud for about 90 seconds: a recycling centre where residents are sorting glass, paper and plastic into large colour-coded containers, a worker in gloves is directing a car to a parking space, a child is helping his father carry boxes, and a forklift is moving a pallet of compressed cardboard.",
-    "det.web.det-set-10.3": "Some people believe that individuals can make a real difference to environmental problems through their own choices, while others think only governments and large companies can solve them. Which view do you hold, and why?",
-    "det.web.det-set-10.4": "Describe a habit you have that you would like to change. Why is it hard to change, and what steps could you take?",
-    "det.web.det-set-10.5": "Tell me about a time you changed your opinion about something important. What made you reconsider your original view?",
-    "det.web.det-set-10.6": "Talk about whether wealthy countries should be responsible for helping poorer countries deal with the effects of climate change. Give reasons for your position and consider the arguments on the other side.",
-    "det.web.det-set-11.1": "Read this sentence aloud: 'The pharmaceutical company announced that its new treatment had shown promising results in early clinical trials.'",
-    "det.web.det-set-11.2": "Describe this scene aloud for about 90 seconds: a small neighbourhood gym where a personal trainer is guiding a middle-aged woman through a weightlifting exercise, two teenagers are running on treadmills, a man is stretching on a yoga mat, and a receptionist is handing out water bottles at the front desk.",
-    "det.web.det-set-11.3": "Some people say that governments should tax unhealthy foods such as sugary drinks and fast food to improve public health. Do you agree or disagree with this idea? Give reasons and examples to support your answer.",
-    "det.web.det-set-11.4": "How important is it to you to have a regular daily routine? Explain how your routine, or lack of one, affects your life.",
-    "det.web.det-set-11.5": "Tell me about a period in your life when you felt particularly stressed. What caused the stress, and what helped you get through it?",
-    "det.web.det-set-11.6": "Talk about why rates of anxiety and loneliness seem to be increasing among young adults in many countries. What do you think are the main causes, and what could families, schools or communities do to help?",
-    "det.web.det-set-12.1": "Read this sentence aloud: 'Economists warned that the sudden rise in interest rates could make it considerably harder for first-time buyers.'",
-    "det.web.det-set-12.2": "Describe this scene aloud for about 90 seconds: a bank branch where a customer is speaking to an adviser at a desk covered in documents, an elderly couple are queuing at a counter, a security guard is standing near the entrance, and a young man is using a cash machine while looking at his phone.",
-    "det.web.det-set-12.3": "Some parents give their children a regular allowance to teach them how to manage money, while others believe children should earn money by doing chores. Which approach do you think is more effective, and why?",
-    "det.web.det-set-12.4": "What is the most valuable thing you own that has little or no financial value? Explain why it matters so much to you.",
-    "det.web.det-set-12.5": "Tell me about a time you saved up for something you really wanted. How long did it take, and was it worth the wait?",
-    "det.web.det-set-12.6": "Many people now pay for almost everything with cards or mobile phones rather than cash. Talk about the benefits and risks of a cashless society and whether you think it would be a good thing for your country.",
-    "det.web.det-set-13.1": "Read this sentence aloud: 'Despite repeated warnings from scientists, the coastal town continued to approve new housing developments near the shoreline.'",
-    "det.web.det-set-13.2": "Describe this scene aloud for about 90 seconds: a rooftop garden in the middle of a big city where several people are planting vegetables in raised beds, a woman is watering tomato plants, a group of office workers are eating lunch on benches, and tall skyscrapers are visible in the background.",
-    "det.web.det-set-13.3": "Some people believe that cities should ban private cars from their centres entirely, while others think this would harm businesses and residents. What is your position on this issue? Explain with reasons and examples.",
-    "det.web.det-set-13.4": "What does the word 'home' mean to you? Is it a place, a group of people, or something else?",
-    "det.web.det-set-13.5": "Tell me about a neighbourhood or area you know well that has changed a lot over time. What changed, and how do you feel about those changes?",
-    "det.web.det-set-13.6": "Talk about the housing problems that young people face in many large cities today. Explain why housing has become so expensive and what you think governments or local authorities should do about it.",
-    "det.web.det-set-14.1": "Read this sentence aloud: 'The orchestra rehearsed the complicated symphony for months before performing it to a sold-out audience in Vienna.'",
-    "det.web.det-set-14.2": "Describe this scene aloud for about 90 seconds: an outdoor music festival where a band is performing on a brightly lit stage, a crowd is dancing and holding up phones, volunteers are handing out bottles of water, and a couple is sitting on a blanket near a food truck at the edge of the field.",
-    "det.web.det-set-14.3": "Some people think that schools should spend more time teaching music and art, while others believe that subjects like mathematics and science are more important. Which view do you agree with, and why?",
-    "det.web.det-set-14.4": "Is there a song, piece of music or artwork that reminds you of a particular time in your life? Describe it and explain the memory connected to it.",
-    "det.web.det-set-14.5": "Tell me about a cultural event or celebration you attended that left a strong impression on you. What happened, and why do you still remember it?",
-    "det.web.det-set-14.6": "Talk about whether governments should use public money to support artists, museums and theatres. Explain the arguments for and against this, and give your own opinion.",
-    "det.web.det-set-15.1": "Read this sentence aloud: 'Because the software update contained a serious security flaw, millions of users were advised to restart their devices immediately.'",
-    "det.web.det-set-15.2": "Describe this scene aloud for about 90 seconds: an open-plan technology office where a team is gathered around a large screen during a video call, a developer wearing headphones is typing on two monitors, someone is writing diagrams on a whiteboard, and a dog is sleeping under one of the desks.",
-    "det.web.det-set-15.3": "Some people believe that artificial intelligence will create more jobs than it destroys, while others think it will lead to widespread unemployment. Which view do you find more convincing, and why?",
-    "det.web.det-set-15.4": "How much time do you spend using your phone each day, and do you think this amount is healthy? Explain your answer.",
-    "det.web.det-set-15.5": "Tell me about a piece of technology that has made your life significantly easier or more difficult. How did it change the way you do things?",
-    "det.web.det-set-15.6": "Talk about whether children under the age of thirteen should be allowed to own smartphones. Discuss the possible benefits and harms, and explain what rules, if any, you think parents and schools should set.",
-    "det.web.det-set-16.1": "Read this sentence aloud: 'The professor encouraged her students to question established theories rather than simply memorising facts for examinations.'",
-    "det.web.det-set-16.2": "Describe this scene aloud for about 90 seconds: a primary school classroom where a teacher is kneeling beside a pupil who is struggling with a worksheet, several children are building a model volcano at a table, a boy is raising his hand eagerly, and colourful posters cover the walls.",
-    "det.web.det-set-16.3": "Some people think that homework is essential for helping students learn, while others argue that it causes unnecessary stress and should be abolished. What is your opinion? Give reasons and examples.",
-    "det.web.det-set-16.4": "Who was the teacher who had the greatest influence on you, and what exactly did they do that made such a difference?",
-    "det.web.det-set-16.5": "Tell me about a subject or topic you found boring at first but later came to enjoy. What changed your attitude towards it?",
-    "det.web.det-set-16.6": "Some people argue that exams and grades are the fairest way to judge students, while others believe they measure only a narrow range of abilities. Talk about the strengths and weaknesses of exam-based education and suggest how it could be improved.",
-    "det.web.det-set-17.1": "Read this sentence aloud: 'Shoppers queued outside the bakery before sunrise, hoping to buy the famous pastries before they sold out.'",
-    "det.web.det-set-17.2": "Describe this scene aloud for about 90 seconds: a busy restaurant kitchen during dinner service where a head chef is shouting orders, two cooks are flipping food in pans over high flames, a waiter is collecting plates from a counter, and a young assistant is chopping vegetables at great speed.",
-    "det.web.det-set-17.3": "Some people prefer to cook their own meals at home, while others prefer eating out or ordering takeaway food. Which do you prefer, and why? Support your answer with specific reasons and examples.",
-    "det.web.det-set-17.4": "How have the eating habits of people in your country changed compared with your grandparents' generation? Do you think these changes are positive?",
-    "det.web.det-set-17.5": "Tell me about a time you cooked or prepared something for other people. How did it go, and what did you learn from the experience?",
-    "det.web.det-set-17.6": "Talk about the problem of food waste in modern societies. Explain why so much food is wasted, who is responsible, and what practical steps could reduce the amount that is thrown away.",
-    "det.web.det-set-18.1": "Read this sentence aloud: 'The negotiations between the two companies collapsed after neither side was willing to compromise on the final price.'",
-    "det.web.det-set-18.2": "Describe this scene aloud for about 90 seconds: a job fair inside a large exhibition hall where recruiters are standing behind company stands, a nervous graduate is handing over a CV, a group of students are reading brochures, and a man in a suit is giving a presentation to a small audience.",
-    "det.web.det-set-18.3": "Some people believe that it is better to stay with one employer for many years, while others think changing jobs regularly is the best way to advance a career. Which view do you agree with, and why?",
-    "det.web.det-set-18.4": "What would your ideal job look like? Describe the kind of work, the environment and the people you would work with.",
-    "det.web.det-set-18.5": "Tell me about a time you worked as part of a team that faced a serious problem. What was your role, and how did the team solve it?",
-    "det.web.det-set-18.6": "Talk about whether a four-day working week would be good for employees, businesses and the economy. Consider the possible benefits and drawbacks, and explain your own view.",
-    "det.web.det-set-19.1": "Read this sentence aloud: 'Several rare species of migratory birds were spotted in the wetlands for the first time in over a decade.'",
-    "det.web.det-set-19.2": "Describe this scene aloud for about 90 seconds: a mountain hiking trail where a group of walkers with backpacks is resting near a waterfall, a guide is pointing at a distant peak, a woman is taking photographs, and a man is helping a child cross a narrow wooden bridge.",
-    "det.web.det-set-19.3": "Some people think that zoos play an important role in protecting endangered animals, while others believe that keeping animals in captivity is wrong. What is your opinion? Give reasons and examples.",
-    "det.web.det-set-19.4": "Describe a natural place you have visited that you found truly impressive. What made it so memorable?",
-    "det.web.det-set-19.5": "Tell me about an outdoor activity you have tried for the first time. What was it like, and would you do it again?",
-    "det.web.det-set-19.6": "Talk about how the destruction of forests and natural habitats affects both wildlife and people. Explain the main causes and suggest what governments, businesses and individuals could do to protect these areas.",
-    "det.web.det-set-20.1": "Read this sentence aloud: 'The documentary revealed how a small fishing village transformed itself into one of Europe's most popular holiday destinations.'",
-    "det.web.det-set-20.2": "Describe this scene aloud for about 90 seconds: a city library reading room where an elderly woman is helping a teenager use a computer, a student is asleep on a pile of books, a librarian is pushing a trolley between tall shelves, and a group of children is listening to a storyteller in the corner.",
-    "det.web.det-set-20.3": "Some people believe that printed books will eventually disappear because of e-books and audiobooks, while others think printed books will always survive. Which view do you agree with, and why?",
-    "det.web.det-set-20.4": "Is it more important to be honest or to be kind? Explain your view and describe a situation where the two might come into conflict.",
-    "det.web.det-set-20.5": "Tell me about a book, article or podcast that changed the way you think about a particular topic. What did you learn from it?",
-    "det.web.det-set-20.6": "Talk about whether people today have too much access to information. Explain how this affects the way people learn, make decisions and form opinions, and suggest how individuals can deal with information overload.",
-    "det.web.det-set-21.1": "Read this sentence aloud: 'The city council reluctantly agreed to increase public transport fares after months of heated debate with residents.'",
-    "det.web.det-set-21.2": "Describe this scene aloud for about 90 seconds: a crowded bus station at rush hour where commuters are queuing at different platforms, a driver is checking tickets, a student is running to catch a departing bus, a street vendor is selling coffee, and an electronic board is showing several delays.",
-    "det.web.det-set-21.3": "Some people think that public transport should be completely free for everyone, paid for by taxes, while others believe passengers should pay for what they use. Which approach do you think is better, and why?",
-    "det.web.det-set-21.4": "If you had to describe your personality to a stranger using only three words, which words would you choose, and why?",
-    "det.web.det-set-21.5": "Tell me about a time you had to rely on the kindness of a stranger. What happened, and how did it make you feel?",
-    "det.web.det-set-21.6": "Talk about how the way people travel to work and school is likely to change over the next twenty years. Consider technology, the environment and city planning, and explain which changes you would welcome most.",
-    "det.web.det-set-22.1": "Read this sentence aloud: 'Her remarkable ability to explain complicated scientific ideas in simple language made the lecture extremely popular.'",
-    "det.web.det-set-22.2": "Describe this scene aloud for about 90 seconds: a science laboratory at a university where researchers in white coats are examining samples under microscopes, one scientist is recording data on a laptop, a student is carefully pouring liquid into test tubes, and a professor is explaining something at a whiteboard.",
-    "det.web.det-set-22.3": "Some people believe that governments should invest heavily in space exploration, while others think the money should be spent on solving problems on Earth. Which view do you agree with, and why?",
-    "det.web.det-set-22.4": "What is a question about the world that you have always wondered about? Why does it interest you?",
-    "det.web.det-set-22.5": "Tell me about a mistake you made that taught you an important lesson. What happened, and how has it changed your behaviour since then?",
-    "det.web.det-set-22.6": "Talk about the role of scientific research in society. Should scientists be allowed to investigate anything they choose, or should there be limits on certain kinds of research? Explain your reasoning with examples.",
-    "det.web.det-set-23.1": "Read this sentence aloud: 'Thousands of fans gathered in the main square to celebrate the national team's unexpected victory in the final.'",
-    "det.web.det-set-23.2": "Describe this scene aloud for about 90 seconds: a local football match on a Sunday morning where children in matching shirts are chasing the ball, parents are cheering from the sideline, a referee is blowing a whistle, and a coach is giving instructions to substitutes sitting on a bench.",
-    "det.web.det-set-23.3": "Some people believe that professional athletes are paid far too much money, while others think their high salaries are fully justified. What is your opinion? Give reasons and examples to support your view.",
-    "det.web.det-set-23.4": "Do you think competition brings out the best or the worst in people? Explain your answer with examples from your own experience.",
-    "det.web.det-set-23.5": "Tell me about a sport or game you played when you were younger. What did you enjoy about it, and what did it teach you?",
-    "det.web.det-set-23.6": "Talk about whether hosting major international sporting events, such as the Olympics, benefits the host country. Discuss the economic, social and environmental effects, and give your own conclusion.",
-    "det.web.det-set-24.1": "Read this sentence aloud: 'Although the apartment was small and noisy, its location near the university made it highly desirable among students.'",
-    "det.web.det-set-24.2": "Describe this scene aloud for about 90 seconds: a moving day scene outside an apartment building where two friends are carrying a sofa through the doorway, a woman is directing them while holding a list, boxes are stacked on the pavement, and a curious neighbour is watching from a balcony.",
-    "det.web.det-set-24.3": "Some young adults choose to live with their parents for as long as possible, while others prefer to move out as soon as they can. Which choice do you think is wiser, and why?",
-    "det.web.det-set-24.4": "How do you usually make important decisions? Do you rely more on careful analysis or on your instincts, and why?",
-    "det.web.det-set-24.5": "Tell me about a time you had to share a living space with other people. What were the advantages and challenges of living that way?",
-    "det.web.det-set-24.6": "Talk about how family structures and roles have changed in your country over recent decades. Explain what has caused these changes and whether you think they have been good for children and parents.",
-    "det.web.det-set-25.1": "Read this sentence aloud: 'The volunteers translated the emergency instructions into eleven languages so that every resident could understand them clearly.'",
-    "det.web.det-set-25.2": "Describe this scene aloud for about 90 seconds: a community centre where volunteers are serving hot meals to a long queue of people, an older man is playing chess with a teenager, a woman is sorting donated clothes into piles, and a noticeboard is covered in leaflets about local events.",
-    "det.web.det-set-25.3": "Some people believe that secondary school students should be required to do volunteer work in their communities, while others think it should remain optional. What is your view, and why?",
-    "det.web.det-set-25.4": "What is one thing that you believe everyone in society owes to the people around them? Explain your answer.",
-    "det.web.det-set-25.5": "Tell me about a time you helped someone, or someone helped you, in a way that made a real difference. What happened?",
-    "det.web.det-set-25.6": "Talk about the growing gap between rich and poor people in many countries. Explain why you think inequality is increasing and what governments, businesses or individuals could do to reduce it.",
-    "det.web.det-set-26.1": "Read this sentence aloud: 'Learning a second language as an adult requires patience, regular practice and a willingness to make embarrassing mistakes.'",
-    "det.web.det-set-26.2": "Describe this scene aloud for about 90 seconds: an airport departure hall where travellers are queuing at check-in desks, a family is weighing an overfilled suitcase, a pilot and cabin crew are walking past with their bags, and a young man is sleeping across several seats near the window.",
-    "det.web.det-set-26.3": "Some people think that learning a foreign language is becoming less necessary because translation apps are so advanced. Do you agree or disagree? Give reasons and examples to support your answer.",
-    "det.web.det-set-26.4": "Think about a culture different from your own. What is one custom or value from that culture that you particularly admire, and why?",
-    "det.web.det-set-26.5": "Tell me about a time you experienced a misunderstanding because of a language or cultural difference. What happened, and how was it resolved?",
-    "det.web.det-set-26.6": "Talk about the advantages and disadvantages of studying abroad for a degree. Consider academic, personal and financial factors, and explain whether you would recommend it to a friend.",
-    "det.web.det-set-27.1": "Read this sentence aloud: 'The startup's founders admitted that their first product failed because they had never asked customers what they wanted.'",
-    "det.web.det-set-27.2": "Describe this scene aloud for about 90 seconds: a weekend craft market in an old warehouse where a potter is demonstrating how to shape a bowl, customers are examining handmade jewellery, a man is paying for a painting with his phone, and a toddler is pulling at her mother's sleeve near a cake stall.",
-    "det.web.det-set-27.3": "Some people prefer to buy products from small local businesses even when they are more expensive, while others always choose the cheapest option. Which approach do you follow, and why?",
-    "det.web.det-set-27.4": "If you started your own business, what would it be, and what do you think would be the biggest challenge in making it successful?",
-    "det.web.det-set-27.5": "Tell me about a time you were disappointed with a product or service you paid for. What happened, and what did you do about it?",
-    "det.web.det-set-27.6": "Talk about how online shopping has affected traditional high streets and town centres. Explain the effects on businesses, workers and communities, and suggest what could be done to keep town centres lively.",
-    "det.web.det-set-28.1": "Read this sentence aloud: 'Medical researchers believe that regular sleep may be just as important for long-term health as diet and exercise.'",
-    "det.web.det-set-28.2": "Describe this scene aloud for about 90 seconds: a pharmacy where a pharmacist is explaining instructions to an elderly customer, a young mother with a pushchair is choosing cold medicine from a shelf, an assistant is restocking vitamins, and a man is waiting impatiently while checking his watch.",
-    "det.web.det-set-28.3": "Some people believe that doctors should spend more time teaching patients how to prevent illness rather than simply treating it. Do you agree or disagree? Give reasons and examples.",
-    "det.web.det-set-28.4": "What do you think makes a person truly happy? Is happiness something people can choose, or does it depend on circumstances?",
-    "det.web.det-set-28.5": "Tell me about a time you made a deliberate change to improve your health or wellbeing. What did you change, and what were the results?",
-    "det.web.det-set-28.6": "Talk about whether healthcare should be provided free by the government for everyone or paid for privately by individuals. Discuss the advantages and disadvantages of each system and give your own opinion.",
-    "det.web.det-set-29.1": "Read this sentence aloud: 'The ancient manuscript, discovered in a monastery library, contained detailed observations of the stars made centuries ago.'",
-    "det.web.det-set-29.2": "Describe this scene aloud for about 90 seconds: a wedding reception in a large garden where guests are sitting at long decorated tables, a speaker is giving a toast into a microphone, a photographer is directing a group photo, and children are running between the tables with balloons.",
-    "det.web.det-set-29.3": "Some people believe that traditional ceremonies such as weddings have become far too expensive and should be simplified. What is your opinion? Give reasons and examples to support your view.",
-    "det.web.det-set-29.4": "How important are family traditions to you, and which one would you most like to continue in the future?",
-    "det.web.det-set-29.5": "Tell me about an important celebration in your family or community. How was it prepared, and what role did you play?",
-    "det.web.det-set-29.6": "Talk about whether globalisation is causing local cultures and traditions to disappear. Give examples, explain whether you think this is a serious problem, and suggest how cultural heritage could be protected.",
-    "det.web.det-set-30.1": "Read this sentence aloud: 'Following the storm, emergency crews worked through the night to restore electricity to thousands of isolated homes.'",
-    "det.web.det-set-30.2": "Describe this scene aloud for about 90 seconds: a busy street after a sudden rainstorm where pedestrians are sheltering under shop awnings, a cyclist is splashing through a puddle, a taxi driver is helping a passenger into the car, and a shopkeeper is sweeping water away from his doorway.",
-    "det.web.det-set-30.3": "Some people believe that cities should invest heavily in protecting themselves against extreme weather, even if it means raising taxes. Do you agree or disagree with this view? Explain with reasons and examples.",
-    "det.web.det-set-30.4": "What is something you have achieved that other people may not know about? Why are you proud of it?",
-    "det.web.det-set-30.5": "Tell me about a situation where you had to stay calm during an emergency or unexpected crisis. What happened, and how did you react?",
-    "det.web.det-set-30.6": "Talk about how well prepared you think your society is for future challenges such as pandemics, natural disasters or energy shortages. Explain what weaknesses exist and what should be done to improve preparedness."
+    "det.web.det-set-1.1": "Describe this scene aloud for about 90 seconds: a group of friends having a picnic in a park on a sunny afternoon.",
+    "det.web.det-set-1.2": "Some people prefer to study alone; others prefer studying in a group. Which do you prefer, and why? Give reasons and examples.",
+    "det.web.det-set-1.3": "Let's talk about learning new skills. Is there a skill you would really like to learn in the next few years? What is it, and why does it appeal to you?",
+    "det.web.det-set-1.4": "What has stopped you from learning it so far, and how realistic is it to overcome that?",
+    "det.web.det-set-1.5": "Would you rather learn it from a teacher in person or teach yourself using online resources? Why?",
+    "det.web.det-set-2.1": "Describe this scene aloud for about 90 seconds: a busy outdoor food market with stalls, shoppers and street performers.",
+    "det.web.det-set-2.2": "Some people think it is better to save money; others think it is better to spend on experiences. What do you think, and why?",
+    "det.web.det-set-2.3": "I'd like to talk about travel. Tell me about a place you would love to visit one day. What draws you to it?",
+    "det.web.det-set-2.4": "How would you prepare for a trip like that, and what would you research before you went?",
+    "det.web.det-set-2.5": "Would you prefer to travel there alone, with friends, or with family? Explain your choice.",
+    "det.web.det-set-3.1": "Describe this scene aloud for about 90 seconds: a family cooking a meal together in a kitchen.",
+    "det.web.det-set-3.2": "Some people prefer living in a big city; others prefer a small town. Which do you prefer, and why? Give reasons and examples.",
+    "det.web.det-set-3.3": "Let's talk about people we admire. Tell me about someone you admire, either someone you know or a public figure. What makes them special?",
+    "det.web.det-set-3.4": "How did you first come to know about this person, and has your opinion of them changed over time?",
+    "det.web.det-set-3.5": "Which of their qualities would you most like to develop in yourself, and how might you do that?",
+    "det.web.det-set-4.1": "Describe this scene aloud for about 90 seconds: students working together in a university library.",
+    "det.web.det-set-4.2": "Is it better to be an expert in one subject or to know a little about many things? What do you think, and why?",
+    "det.web.det-set-4.3": "I'd like to talk about personal goals. Tell me about a goal you are currently working towards. Why does it matter to you?",
+    "det.web.det-set-4.4": "What steps have you already taken, and which step has been the hardest so far?",
+    "det.web.det-set-4.5": "How do you stay motivated on days when you feel you are not making progress?",
+    "det.web.det-set-5.1": "Describe this scene aloud for about 90 seconds: commuters waiting on a platform as a train arrives.",
+    "det.web.det-set-5.2": "Some people prefer to plan their holidays in detail; others prefer to decide as they go. Which do you prefer, and why?",
+    "det.web.det-set-5.3": "Let's talk about food. Tell me about a memorable meal you have had. What made it so special?",
+    "det.web.det-set-5.4": "How important is the company and the setting, compared with the food itself, in making a meal memorable?",
+    "det.web.det-set-5.5": "Is there a dish from your culture that you think visitors should try? How would you describe it to someone who has never eaten it?",
+    "det.web.det-set-6.1": "Describe this scene aloud for about 90 seconds: people exercising in a park in the early morning.",
+    "det.web.det-set-6.2": "Is it better for children to grow up in the countryside or in a city? What do you think, and why?",
+    "det.web.det-set-6.3": "I'd like to talk about challenges. Tell me about a difficult challenge you have faced and how you dealt with it.",
+    "det.web.det-set-6.4": "What was the most difficult part of that situation, and why?",
+    "det.web.det-set-6.5": "Did anyone help or support you? How important was that support in the end?",
+    "det.web.det-set-7.1": "Describe this scene aloud for about 90 seconds: a crowded hospital waiting room where a nurse is calling out a name, an elderly man is reading a newspaper, a mother is comforting a crying toddler, and a receptionist is answering the phone behind a glass screen.",
+    "det.web.det-set-7.2": "Some people believe that university education should be free for every student, while others think students should pay at least part of the cost. Which view do you agree with, and why? Support your answer with reasons and examples.",
+    "det.web.det-set-7.3": "Let's talk about learning under pressure. Tell me about a time you had to learn something difficult very quickly. What was it?",
+    "det.web.det-set-7.4": "How did you approach it, and what methods did you find most effective?",
+    "det.web.det-set-7.5": "What was the most frustrating part of the process, and how did you cope with it?",
+    "det.web.det-set-7.6": "Do you think information learned quickly stays in the memory as well as information learned slowly? Why?",
+    "det.web.det-set-8.1": "Describe this scene aloud for about 90 seconds: a construction site on a city street where workers in orange vests and helmets are operating a crane, a supervisor is studying plans on a tablet, pedestrians are walking past a temporary fence, and a delivery truck is unloading steel beams.",
+    "det.web.det-set-8.2": "Some companies allow employees to work entirely from home, while others require them to be in the office every day. Which arrangement do you think produces better results, and why? Give specific reasons and examples.",
+    "det.web.det-set-8.3": "I'd like to talk about advice. Tell me about a piece of advice someone once gave you that turned out to be valuable. Who gave it to you?",
+    "det.web.det-set-8.4": "Why do you think you listened to that advice, when people often ignore the advice they are given?",
+    "det.web.det-set-8.5": "Have you ever passed this advice on to someone else? How did they react?",
+    "det.web.det-set-8.6": "Can you think of a time when you received advice that was well-meant but wrong? What happened?",
+    "det.web.det-set-9.1": "Describe this scene aloud for about 90 seconds: a hotel reception area where a family with large suitcases is checking in, a businessman is arguing politely with the concierge, a porter is pushing a luggage trolley, and two tourists are studying a city map on a sofa.",
+    "det.web.det-set-9.2": "Some people think tourists should try to adapt to local customs completely when they travel abroad, while others believe visitors should be free to behave as they do at home. What is your opinion? Explain with reasons and examples.",
+    "det.web.det-set-9.3": "Let's talk about travel experiences. Tell me about a journey you took that did not go according to plan. What went wrong?",
+    "det.web.det-set-9.4": "How did you deal with the situation at the time, and how did you feel?",
+    "det.web.det-set-9.5": "Was there anything you could have done beforehand to prevent the problem?",
+    "det.web.det-set-9.6": "Do you think things going wrong can sometimes make a trip more memorable? Why?",
+    "det.web.det-set-10.1": "Describe this scene aloud for about 90 seconds: a recycling centre where residents are sorting glass, paper and plastic into large colour-coded containers, a worker in gloves is directing a car to a parking space, a child is helping his father carry boxes, and a forklift is moving a pallet of compressed cardboard.",
+    "det.web.det-set-10.2": "Some people believe that individuals can make a real difference to environmental problems through their own choices, while others think only governments and large companies can solve them. Which view do you hold, and why?",
+    "det.web.det-set-10.3": "I'd like to talk about changing our minds. Tell me about a time you changed your opinion about something important. What was it?",
+    "det.web.det-set-10.4": "What finally made you reconsider your original view?",
+    "det.web.det-set-10.5": "How did the people around you react when you changed your mind?",
+    "det.web.det-set-10.6": "Do you find it easier to change your mind about practical matters or about personal beliefs? Why?",
+    "det.web.det-set-11.1": "Describe this scene aloud for about 90 seconds: a small neighbourhood gym where a personal trainer is guiding a middle-aged woman through a weightlifting exercise, two teenagers are running on treadmills, a man is stretching on a yoga mat, and a receptionist is handing out water bottles at the front desk.",
+    "det.web.det-set-11.2": "Some people say that governments should tax unhealthy foods such as sugary drinks and fast food to improve public health. Do you agree or disagree with this idea? Give reasons and examples to support your answer.",
+    "det.web.det-set-11.3": "Let's talk about stress. Tell me about a period in your life when you felt particularly stressed. What caused it?",
+    "det.web.det-set-11.4": "How did that stress affect your daily life, for example your sleep, your work or your relationships?",
+    "det.web.det-set-11.5": "What helped you get through it, and did anything you tried make it worse?",
+    "det.web.det-set-11.6": "Do you think a certain amount of stress can actually be useful? Explain.",
+    "det.web.det-set-12.1": "Describe this scene aloud for about 90 seconds: a bank branch where a customer is speaking to an adviser at a desk covered in documents, an elderly couple are queuing at a counter, a security guard is standing near the entrance, and a young man is using a cash machine while looking at his phone.",
+    "det.web.det-set-12.2": "Some parents give their children a regular allowance to teach them how to manage money, while others believe children should earn money by doing chores. Which approach do you think is more effective, and why?",
+    "det.web.det-set-12.3": "I'd like to talk about money and saving. Tell me about a time you saved up for something you really wanted. What was it?",
+    "det.web.det-set-12.4": "How long did it take, and what did you have to give up to reach your target?",
+    "det.web.det-set-12.5": "When you finally bought it, was it worth the wait? Why or why not?",
+    "det.web.det-set-12.6": "Who taught you the most about managing money, and what was the most useful lesson?",
+    "det.web.det-set-13.1": "Describe this scene aloud for about 90 seconds: a rooftop garden in the middle of a big city where several people are planting vegetables in raised beds, a woman is watering tomato plants, a group of office workers are eating lunch on benches, and tall skyscrapers are visible in the background.",
+    "det.web.det-set-13.2": "Some people believe that cities should ban private cars from their centres entirely, while others think this would harm businesses and residents. What is your position on this issue? Explain with reasons and examples.",
+    "det.web.det-set-13.3": "Let's talk about places that change. Tell me about a neighbourhood or area you know well that has changed a lot over time. What changed?",
+    "det.web.det-set-13.4": "How do you feel about those changes? Are there things you miss?",
+    "det.web.det-set-13.5": "Who do you think has benefited most from the changes, and has anyone lost out?",
+    "det.web.det-set-13.6": "What would make you feel that a new neighbourhood had become 'home'?",
+    "det.web.det-set-14.1": "Describe this scene aloud for about 90 seconds: an outdoor music festival where a band is performing on a brightly lit stage, a crowd is dancing and holding up phones, volunteers are handing out bottles of water, and a couple is sitting on a blanket near a food truck at the edge of the field.",
+    "det.web.det-set-14.2": "Some people think that schools should spend more time teaching music and art, while others believe that subjects like mathematics and science are more important. Which view do you agree with, and why?",
+    "det.web.det-set-14.3": "I'd like to talk about culture and celebrations. Tell me about a cultural event or celebration you attended that left a strong impression on you.",
+    "det.web.det-set-14.4": "What was the atmosphere like, and what moment do you remember most clearly?",
+    "det.web.det-set-14.5": "Did you go with other people? How did that affect your experience of the event?",
+    "det.web.det-set-14.6": "Are events like this as important to younger people as they are to older generations? Why?",
+    "det.web.det-set-15.1": "Describe this scene aloud for about 90 seconds: an open-plan technology office where a team is gathered around a large screen during a video call, a developer wearing headphones is typing on two monitors, someone is writing diagrams on a whiteboard, and a dog is sleeping under one of the desks.",
+    "det.web.det-set-15.2": "Some people believe that artificial intelligence will create more jobs than it destroys, while others think it will lead to widespread unemployment. Which view do you find more convincing, and why?",
+    "det.web.det-set-15.3": "Let's talk about technology in daily life. Tell me about a piece of technology that has made your life significantly easier or more difficult.",
+    "det.web.det-set-15.4": "How did it change the way you do things day to day?",
+    "det.web.det-set-15.5": "Have you ever tried to reduce the time you spend on your phone or other devices? What happened?",
+    "det.web.det-set-15.6": "What would you find hardest about spending a whole week without the internet?",
+    "det.web.det-set-16.1": "Describe this scene aloud for about 90 seconds: a primary school classroom where a teacher is kneeling beside a pupil who is struggling with a worksheet, several children are building a model volcano at a table, a boy is raising his hand eagerly, and colourful posters cover the walls.",
+    "det.web.det-set-16.2": "Some people think that homework is essential for helping students learn, while others argue that it causes unnecessary stress and should be abolished. What is your opinion? Give reasons and examples.",
+    "det.web.det-set-16.3": "I'd like to talk about education. Tell me about a subject you found boring at first but later came to enjoy. What changed your attitude?",
+    "det.web.det-set-16.4": "How much did the teacher influence how you felt about that subject?",
+    "det.web.det-set-16.5": "What is the best way for you personally to learn something new: reading, listening, or doing? Why?",
+    "det.web.det-set-16.6": "Is there a subject you think is missing from schools today that should be taught? Explain.",
+    "det.web.det-set-17.1": "Describe this scene aloud for about 90 seconds: a busy restaurant kitchen during dinner service where a head chef is shouting orders, two cooks are flipping food in pans over high flames, a waiter is collecting plates from a counter, and a young assistant is chopping vegetables at great speed.",
+    "det.web.det-set-17.2": "Some people prefer to cook their own meals at home, while others prefer eating out or ordering takeaway food. Which do you prefer, and why? Support your answer with specific reasons and examples.",
+    "det.web.det-set-17.3": "Let's talk about cooking. Tell me about a time you cooked or prepared food for other people. How did it go?",
+    "det.web.det-set-17.4": "What was the most difficult part of preparing it, and did anything go wrong?",
+    "det.web.det-set-17.5": "How did the people you were cooking for react?",
+    "det.web.det-set-17.6": "Do you think it is important for everyone to know how to cook? Why?",
+    "det.web.det-set-18.1": "Describe this scene aloud for about 90 seconds: a job fair inside a large exhibition hall where recruiters are standing behind company stands, a nervous graduate is handing over a CV, a group of students are reading brochures, and a man in a suit is giving a presentation to a small audience.",
+    "det.web.det-set-18.2": "Some people believe that it is better to stay with one employer for many years, while others think changing jobs regularly is the best way to advance a career. Which view do you agree with, and why?",
+    "det.web.det-set-18.3": "I'd like to talk about teamwork. Tell me about a time you worked in a team that faced a serious problem. What was the problem?",
+    "det.web.det-set-18.4": "What was your role in the team, and was it a role you chose or one you were given?",
+    "det.web.det-set-18.5": "How did the team eventually solve the problem, or did it fail to?",
+    "det.web.det-set-18.6": "What do you think is the most common reason that teams fail?",
+    "det.web.det-set-19.1": "Describe this scene aloud for about 90 seconds: a mountain hiking trail where a group of walkers with backpacks is resting near a waterfall, a guide is pointing at a distant peak, a woman is taking photographs, and a man is helping a child cross a narrow wooden bridge.",
+    "det.web.det-set-19.2": "Some people think that zoos play an important role in protecting endangered animals, while others believe that keeping animals in captivity is wrong. What is your opinion? Give reasons and examples.",
+    "det.web.det-set-19.3": "Let's talk about the outdoors. Tell me about an outdoor activity you tried for the first time. What was it like?",
+    "det.web.det-set-19.4": "How did you feel before you started, and did that change once you were doing it?",
+    "det.web.det-set-19.5": "Would you do it again? What would you do differently next time?",
+    "det.web.det-set-19.6": "Why do you think some people prefer to spend their free time indoors?",
+    "det.web.det-set-20.1": "Describe this scene aloud for about 90 seconds: a city library reading room where an elderly woman is helping a teenager use a computer, a student is asleep on a pile of books, a librarian is pushing a trolley between tall shelves, and a group of children is listening to a storyteller in the corner.",
+    "det.web.det-set-20.2": "Some people believe that printed books will eventually disappear because of e-books and audiobooks, while others think printed books will always survive. Which view do you agree with, and why?",
+    "det.web.det-set-20.3": "I'd like to talk about ideas and influences. Tell me about a book, article or podcast that changed the way you think about a topic.",
+    "det.web.det-set-20.4": "What exactly was it that changed your thinking?",
+    "det.web.det-set-20.5": "Did you discuss it with anyone else? Did they agree with you?",
+    "det.web.det-set-20.6": "How do you usually decide whether a source of information can be trusted?",
+    "det.web.det-set-21.1": "Describe this scene aloud for about 90 seconds: a crowded bus station at rush hour where commuters are queuing at different platforms, a driver is checking tickets, a student is running to catch a departing bus, a street vendor is selling coffee, and an electronic board is showing several delays.",
+    "det.web.det-set-21.2": "Some people think that public transport should be completely free for everyone, paid for by taxes, while others believe passengers should pay for what they use. Which approach do you think is better, and why?",
+    "det.web.det-set-21.3": "Let's talk about kindness. Tell me about a time you had to rely on the kindness of a stranger. What happened?",
+    "det.web.det-set-21.4": "How did that experience make you feel, both at the time and afterwards?",
+    "det.web.det-set-21.5": "Have you ever helped a stranger in a similar way? What made you decide to help?",
+    "det.web.det-set-21.6": "Do you think people are more willing to help strangers in small towns or in big cities? Why?",
+    "det.web.det-set-22.1": "Describe this scene aloud for about 90 seconds: a science laboratory at a university where researchers in white coats are examining samples under microscopes, one scientist is recording data on a laptop, a student is carefully pouring liquid into test tubes, and a professor is explaining something at a whiteboard.",
+    "det.web.det-set-22.2": "Some people believe that governments should invest heavily in space exploration, while others think the money should be spent on solving problems on Earth. Which view do you agree with, and why?",
+    "det.web.det-set-22.3": "I'd like to talk about mistakes. Tell me about a mistake you made that taught you an important lesson. What happened?",
+    "det.web.det-set-22.4": "How did you feel immediately afterwards, and how did you deal with the consequences?",
+    "det.web.det-set-22.5": "How has that experience changed the way you behave now?",
+    "det.web.det-set-22.6": "Why do you think some people find it hard to admit their mistakes?",
+    "det.web.det-set-23.1": "Describe this scene aloud for about 90 seconds: a local football match on a Sunday morning where children in matching shirts are chasing the ball, parents are cheering from the sideline, a referee is blowing a whistle, and a coach is giving instructions to substitutes sitting on a bench.",
+    "det.web.det-set-23.2": "Some people believe that professional athletes are paid far too much money, while others think their high salaries are fully justified. What is your opinion? Give reasons and examples to support your view.",
+    "det.web.det-set-23.3": "Let's talk about sport and games. Tell me about a sport or game you played when you were younger. What did you enjoy about it?",
+    "det.web.det-set-23.4": "What did it teach you, apart from the skills of the game itself?",
+    "det.web.det-set-23.5": "Do you still play it, or any other sport? Why or why not?",
+    "det.web.det-set-23.6": "Is it important for children to experience losing as well as winning? Why?",
+    "det.web.det-set-24.1": "Describe this scene aloud for about 90 seconds: a moving day scene outside an apartment building where two friends are carrying a sofa through the doorway, a woman is directing them while holding a list, boxes are stacked on the pavement, and a curious neighbour is watching from a balcony.",
+    "det.web.det-set-24.2": "Some young adults choose to live with their parents for as long as possible, while others prefer to move out as soon as they can. Which choice do you think is wiser, and why?",
+    "det.web.det-set-24.3": "I'd like to talk about living arrangements. Tell me about a time you shared a living space with other people. Who were they?",
+    "det.web.det-set-24.4": "What were the biggest advantages of living that way?",
+    "det.web.det-set-24.5": "What were the main challenges, and how did you deal with disagreements?",
+    "det.web.det-set-24.6": "What rules do you think are essential when people share a home?",
+    "det.web.det-set-25.1": "Describe this scene aloud for about 90 seconds: a community centre where volunteers are serving hot meals to a long queue of people, an older man is playing chess with a teenager, a woman is sorting donated clothes into piles, and a noticeboard is covered in leaflets about local events.",
+    "det.web.det-set-25.2": "Some people believe that secondary school students should be required to do volunteer work in their communities, while others think it should remain optional. What is your view, and why?",
+    "det.web.det-set-25.3": "Let's talk about helping others. Tell me about a time you helped someone, or someone helped you, in a way that made a real difference.",
+    "det.web.det-set-25.4": "Why do you think that help mattered so much at that particular moment?",
+    "det.web.det-set-25.5": "Have you ever done any volunteering, or would you consider it? Why?",
+    "det.web.det-set-25.6": "Is it better to give money to a charity or to give your time? Explain.",
+    "det.web.det-set-26.1": "Describe this scene aloud for about 90 seconds: an airport departure hall where travellers are queuing at check-in desks, a family is weighing an overfilled suitcase, a pilot and cabin crew are walking past with their bags, and a young man is sleeping across several seats near the window.",
+    "det.web.det-set-26.2": "Some people think that learning a foreign language is becoming less necessary because translation apps are so advanced. Do you agree or disagree? Give reasons and examples to support your answer.",
+    "det.web.det-set-26.3": "I'd like to talk about language and culture. Tell me about a time you experienced a misunderstanding because of a language or cultural difference.",
+    "det.web.det-set-26.4": "How was the misunderstanding resolved, and how did you feel about it afterwards?",
+    "det.web.det-set-26.5": "What did the experience teach you about communicating with people from other backgrounds?",
+    "det.web.det-set-26.6": "What is the hardest thing about learning another language, in your experience?",
+    "det.web.det-set-27.1": "Describe this scene aloud for about 90 seconds: a weekend craft market in an old warehouse where a potter is demonstrating how to shape a bowl, customers are examining handmade jewellery, a man is paying for a painting with his phone, and a toddler is pulling at her mother's sleeve near a cake stall.",
+    "det.web.det-set-27.2": "Some people prefer to buy products from small local businesses even when they are more expensive, while others always choose the cheapest option. Which approach do you follow, and why?",
+    "det.web.det-set-27.3": "Let's talk about shopping and customer service. Tell me about a time you were disappointed with a product or service you paid for. What happened?",
+    "det.web.det-set-27.4": "What did you do about it, and were you satisfied with the result?",
+    "det.web.det-set-27.5": "Do you think people in your country complain too much or too little about poor service? Why?",
+    "det.web.det-set-27.6": "How much do you trust online reviews when deciding what to buy?",
+    "det.web.det-set-28.1": "Describe this scene aloud for about 90 seconds: a pharmacy where a pharmacist is explaining instructions to an elderly customer, a young mother with a pushchair is choosing cold medicine from a shelf, an assistant is restocking vitamins, and a man is waiting impatiently while checking his watch.",
+    "det.web.det-set-28.2": "Some people believe that doctors should spend more time teaching patients how to prevent illness rather than simply treating it. Do you agree or disagree? Give reasons and examples.",
+    "det.web.det-set-28.3": "I'd like to talk about health and wellbeing. Tell me about a time you made a deliberate change to improve your health. What did you change?",
+    "det.web.det-set-28.4": "What were the results, and how long did it take before you noticed them?",
+    "det.web.det-set-28.5": "What was the most difficult part of keeping to that change?",
+    "det.web.det-set-28.6": "Where do you usually get information about health, and how do you know if it is reliable?",
+    "det.web.det-set-29.1": "Describe this scene aloud for about 90 seconds: a wedding reception in a large garden where guests are sitting at long decorated tables, a speaker is giving a toast into a microphone, a photographer is directing a group photo, and children are running between the tables with balloons.",
+    "det.web.det-set-29.2": "Some people believe that traditional ceremonies such as weddings have become far too expensive and should be simplified. What is your opinion? Give reasons and examples to support your view.",
+    "det.web.det-set-29.3": "Let's talk about family and community celebrations. Tell me about an important celebration in your family or community.",
+    "det.web.det-set-29.4": "How is it usually prepared, and what role do you play in it?",
+    "det.web.det-set-29.5": "Which part of the celebration means the most to you, and why?",
+    "det.web.det-set-29.6": "Has the way this celebration is held changed in recent years? How?",
+    "det.web.det-set-30.1": "Describe this scene aloud for about 90 seconds: a busy street after a sudden rainstorm where pedestrians are sheltering under shop awnings, a cyclist is splashing through a puddle, a taxi driver is helping a passenger into the car, and a shopkeeper is sweeping water away from his doorway.",
+    "det.web.det-set-30.2": "Some people believe that cities should invest heavily in protecting themselves against extreme weather, even if it means raising taxes. Do you agree or disagree with this view? Explain with reasons and examples.",
+    "det.web.det-set-30.3": "I'd like to talk about dealing with emergencies. Tell me about a situation where you had to stay calm during an emergency or unexpected crisis.",
+    "det.web.det-set-30.4": "How did you react at the time, and what did you do first?",
+    "det.web.det-set-30.5": "Looking back, is there anything you would do differently?",
+    "det.web.det-set-30.6": "Why do you think some people stay calm in a crisis while others panic?",
+    "det.web.det-set-1.6": "How do you think you would measure whether you were actually making progress?",
+    "det.web.det-set-1.7": "Some people say adults learn new skills more slowly than children. From your experience, is that true?",
+    "det.web.det-set-1.8": "Should employers pay for their staff to learn skills that are not directly related to their job? Why or why not?",
+    "det.web.det-set-1.9": "Many people now learn new skills through free online videos and courses instead of formal programmes. Talk about whether formal qualifications are becoming less important, what employers should value when hiring, and what might be lost if fewer people study in traditional institutions.",
+    "det.web.det-set-2.6": "What do you think could disappoint you about the place once you actually arrived?",
+    "det.web.det-set-2.7": "How has social media changed the way people choose where to travel?",
+    "det.web.det-set-2.8": "Some people argue that travelling abroad is the best form of education. To what extent do you agree?",
+    "det.web.det-set-2.9": "Some governments spend billions on space exploration while their citizens face problems such as poverty and poor healthcare. Talk about whether this spending can be justified, considering scientific, economic and ethical arguments, and give your own conclusion.",
+    "det.web.det-set-3.6": "Do you think it is important for young people to have role models? Why?",
+    "det.web.det-set-3.7": "Are the people young people admire today different from those your parents' generation admired?",
+    "det.web.det-set-3.8": "Should we judge public figures on their private behaviour or only on their achievements? Explain your view.",
+    "det.web.det-set-3.9": "Social media influencers now have more reach than many politicians or teachers. Talk about whether influencers have a responsibility to act as role models, how they shape young people's values and choices, and whether their content should be more closely regulated.",
+    "det.web.det-set-4.6": "Is it better to tell other people about your goals or to keep them private? Why?",
+    "det.web.det-set-4.7": "What would you do if you realised halfway through that the goal was no longer right for you?",
+    "det.web.det-set-4.8": "Some people believe setting very ambitious goals leads to disappointment. Do you agree, or is it worth aiming high?",
+    "det.web.det-set-4.9": "Some people believe success depends mainly on hard work, while others argue that luck, family background and connections matter more. Talk about which factors you think matter most, giving examples, and explain what society could do to make opportunities fairer.",
+    "det.web.det-set-5.6": "How have your own eating habits changed since you were a child?",
+    "det.web.det-set-5.7": "Do you think people today spend less time eating together than in the past? What are the consequences?",
+    "det.web.det-set-5.8": "Should schools be responsible for teaching children about healthy eating, or is that the job of parents? Explain.",
+    "det.web.det-set-5.9": "In many countries the population is getting older as people live longer and have fewer children. Talk about how an ageing population affects work, healthcare and family life, and suggest what governments and individuals should do to prepare.",
+    "det.web.det-set-6.6": "Looking back, would you do anything differently if you faced the same challenge today?",
+    "det.web.det-set-6.7": "How would you advise a friend who was facing a similar situation?",
+    "det.web.det-set-6.8": "Some people say that difficult experiences make us stronger. Do you agree, or can they sometimes do lasting harm?",
+    "det.web.det-set-6.9": "Some parents and schools try hard to protect young people from failure, while others believe failing is an essential part of growing up. Talk about the role failure plays in learning and success, and explain how adults should respond when young people fail.",
+    "det.web.det-set-7.7": "How could schools or workplaces better support people who need to learn new things fast?",
+    "det.web.det-set-7.8": "With technology changing so quickly, do you think the ability to learn quickly is now more important than existing knowledge? Explain.",
+    "det.web.det-set-7.9": "Many young people now expect to change careers several times during their working lives. Talk about why this is happening, whether it is a positive trend, and what employers and governments should do in response.",
+    "det.web.det-set-8.7": "Do young people today rely more on friends, family or the internet for advice? Is that a good thing?",
+    "det.web.det-set-8.8": "Is it ever better to let someone make their own mistakes rather than give them advice? Explain your view.",
+    "det.web.det-set-8.9": "Talk about how social media has changed the way people form and maintain friendships. Do you think these changes have made relationships stronger or weaker overall? Explain your view with examples.",
+    "det.web.det-set-9.7": "How would you advise a friend who was about to travel somewhere unfamiliar for the first time?",
+    "det.web.det-set-9.8": "Should transport companies have to compensate passengers more generously for delays and cancellations? Explain your view.",
+    "det.web.det-set-9.9": "Mass tourism brings money to many cities but also causes overcrowding, rising rents and damage to historic sites. Talk about the advantages and disadvantages of tourism for local communities and suggest how cities could manage it better.",
+    "det.web.det-set-10.7": "Why do you think many people find it so difficult to admit they were wrong?",
+    "det.web.det-set-10.8": "Is changing your mind a sign of weakness or strength in a leader such as a politician? Explain your view.",
+    "det.web.det-set-10.9": "Talk about whether wealthy countries should be responsible for helping poorer countries deal with the effects of climate change. Give reasons for your position and consider the arguments on the other side.",
+    "det.web.det-set-11.7": "How would you advise a friend who was feeling overwhelmed before an important deadline?",
+    "det.web.det-set-11.8": "Do you think young people today experience more pressure than previous generations did, or do they simply talk about it more?",
+    "det.web.det-set-11.9": "Talk about why rates of anxiety and loneliness seem to be increasing among young adults in many countries. What do you think are the main causes, and what could families, schools or communities do to help?",
+    "det.web.det-set-12.7": "Do you think it has become harder for young people to save money than it was in the past? Why?",
+    "det.web.det-set-12.8": "Should personal finance be a compulsory subject in schools? What would you include in it?",
+    "det.web.det-set-12.9": "Many people now pay for almost everything with cards or mobile phones rather than cash. Talk about the benefits and risks of a cashless society and whether you think it would be a good thing for your country.",
+    "det.web.det-set-13.7": "How much say should local residents have when big developments are planned in their area?",
+    "det.web.det-set-13.8": "In the future, do you think more people will want to live in cities or move away from them? Explain why.",
+    "det.web.det-set-13.9": "Talk about the housing problems that young people face in many large cities today. Explain why housing has become so expensive and what you think governments or local authorities should do about it.",
+    "det.web.det-set-14.7": "How has the internet changed the way people experience music, art or cultural events?",
+    "det.web.det-set-14.8": "Should large cultural events be free for everyone, even if that means taxpayers pay for them? Explain your view.",
+    "det.web.det-set-14.9": "Talk about whether governments should use public money to support artists, museums and theatres. Explain the arguments for and against this, and give your own opinion.",
+    "det.web.det-set-15.7": "Do you think older people are being left behind as more services move online? What should be done?",
+    "det.web.det-set-15.8": "Should technology companies be held responsible for how addictive their products are? Explain your view.",
+    "det.web.det-set-15.9": "Talk about whether children under the age of thirteen should be allowed to own smartphones. Discuss the possible benefits and harms, and explain what rules, if any, you think parents and schools should set.",
+    "det.web.det-set-16.7": "How would you advise a student who has completely lost interest in a subject they must pass?",
+    "det.web.det-set-16.8": "Do you think online learning will ever fully replace classroom teaching? Why or why not?",
+    "det.web.det-set-16.9": "Some people argue that exams and grades are the fairest way to judge students, while others believe they measure only a narrow range of abilities. Talk about the strengths and weaknesses of exam-based education and suggest how it could be improved.",
+    "det.web.det-set-17.7": "How have food delivery apps changed the way people in your area eat?",
+    "det.web.det-set-17.8": "Some people say cooking at home is becoming a luxury rather than a necessity. Do you agree? Explain.",
+    "det.web.det-set-17.9": "Talk about the problem of food waste in modern societies. Explain why so much food is wasted, who is responsible, and what practical steps could reduce the amount that is thrown away.",
+    "det.web.det-set-18.7": "How would you deal with a team member who was not doing their fair share of the work?",
+    "det.web.det-set-18.8": "Do you think people work better in teams or individually? Does it depend on the task? Explain.",
+    "det.web.det-set-18.9": "Talk about whether a four-day working week would be good for employees, businesses and the economy. Consider the possible benefits and drawbacks, and explain your own view.",
+    "det.web.det-set-19.7": "How could cities encourage people to spend more time in nature?",
+    "det.web.det-set-19.8": "Should access to the countryside and national parks be limited to protect the environment? Explain your view.",
+    "det.web.det-set-19.9": "Talk about how the destruction of forests and natural habitats affects both wildlife and people. Explain the main causes and suggest what governments, businesses and individuals could do to protect these areas.",
+    "det.web.det-set-20.7": "Do you think people read less deeply now than they did in the past? Why?",
+    "det.web.det-set-20.8": "Should schools teach students how to judge the reliability of information online? How could that be done?",
+    "det.web.det-set-20.9": "Talk about whether people today have too much access to information. Explain how this affects the way people learn, make decisions and form opinions, and suggest how individuals can deal with information overload.",
+    "det.web.det-set-21.7": "Why do you think some people hesitate to help others in public, even when help is clearly needed?",
+    "det.web.det-set-21.8": "Can kindness be taught, or is it mainly part of someone's personality? Explain your view.",
+    "det.web.det-set-21.9": "Talk about how the way people travel to work and school is likely to change over the next twenty years. Consider technology, the environment and city planning, and explain which changes you would welcome most.",
+    "det.web.det-set-22.7": "How would you advise a friend who keeps repeating the same mistake?",
+    "det.web.det-set-22.8": "Should schools and workplaces do more to treat mistakes as learning opportunities rather than failures? Explain.",
+    "det.web.det-set-22.9": "Talk about the role of scientific research in society. Should scientists be allowed to investigate anything they choose, or should there be limits on certain kinds of research? Explain your reasoning with examples.",
+    "det.web.det-set-23.7": "Why do you think so many people stop doing sport as they get older?",
+    "det.web.det-set-23.8": "Should schools focus more on competitive sport or on general fitness for everyone? Explain your view.",
+    "det.web.det-set-23.9": "Talk about whether hosting major international sporting events, such as the Olympics, benefits the host country. Discuss the economic, social and environmental effects, and give your own conclusion.",
+    "det.web.det-set-24.7": "How would you advise someone who is about to move in with people they do not know?",
+    "det.web.det-set-24.8": "Do you think more adults will choose to share homes in the future rather than live alone? Why?",
+    "det.web.det-set-24.9": "Talk about how family structures and roles have changed in your country over recent decades. Explain what has caused these changes and whether you think they have been good for children and parents.",
+    "det.web.det-set-25.7": "Do you think people should be expected to help their community, or should it always be a free choice?",
+    "det.web.det-set-25.8": "Should volunteering be a compulsory part of school education? What would be the benefits and drawbacks?",
+    "det.web.det-set-25.9": "Talk about the growing gap between rich and poor people in many countries. Explain why you think inequality is increasing and what governments, businesses or individuals could do to reduce it.",
+    "det.web.det-set-26.7": "Do you think translation technology will make learning languages unnecessary? Why or why not?",
+    "det.web.det-set-26.8": "How can schools help young people become more comfortable with cultures different from their own?",
+    "det.web.det-set-26.9": "Talk about the advantages and disadvantages of studying abroad for a degree. Consider academic, personal and financial factors, and explain whether you would recommend it to a friend.",
+    "det.web.det-set-27.7": "What makes customer service truly excellent, in your opinion?",
+    "det.web.det-set-27.8": "Should companies be legally required to make products that last longer and can be repaired? Explain your view.",
+    "det.web.det-set-27.9": "Talk about how online shopping has affected traditional high streets and town centres. Explain the effects on businesses, workers and communities, and suggest what could be done to keep town centres lively.",
+    "det.web.det-set-28.7": "How would you encourage a friend who wanted to be healthier but kept giving up?",
+    "det.web.det-set-28.8": "Should governments try to influence people's personal health choices, or is that an individual responsibility? Explain.",
+    "det.web.det-set-28.9": "Talk about whether healthcare should be provided free by the government for everyone or paid for privately by individuals. Discuss the advantages and disadvantages of each system and give your own opinion.",
+    "det.web.det-set-29.7": "Is it important to keep traditions exactly as they were, or should they change with the times?",
+    "det.web.det-set-29.8": "Do you think celebrations have become too commercial? Explain your view with examples.",
+    "det.web.det-set-29.9": "Talk about whether globalisation is causing local cultures and traditions to disappear. Give examples, explain whether you think this is a serious problem, and suggest how cultural heritage could be protected.",
+    "det.web.det-set-30.7": "What basic emergency skills do you think everyone should learn, and why?",
+    "det.web.det-set-30.8": "Should first-aid training be compulsory for all adults, for example before getting a driving licence? Explain your view.",
+    "det.web.det-set-30.9": "Talk about how well prepared you think your society is for future challenges such as pandemics, natural disasters or energy shortages. Explain what weaknesses exist and what should be done to improve preparedness."
   },
   "parts": [
-    {
-      "id": "read_aloud",
-      "name": "Read Aloud",
-      "prompts": [
-        {
-          "id": "det.web.det-set-1.1",
-          "say_line": "det.web.det-set-1.1",
-          "set": "det-set-1",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-2.1",
-          "say_line": "det.web.det-set-2.1",
-          "set": "det-set-2",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-3.1",
-          "say_line": "det.web.det-set-3.1",
-          "set": "det-set-3",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-4.1",
-          "say_line": "det.web.det-set-4.1",
-          "set": "det-set-4",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-5.1",
-          "say_line": "det.web.det-set-5.1",
-          "set": "det-set-5",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-6.1",
-          "say_line": "det.web.det-set-6.1",
-          "set": "det-set-6",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-7.1",
-          "say_line": "det.web.det-set-7.1",
-          "set": "det-set-7",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-8.1",
-          "say_line": "det.web.det-set-8.1",
-          "set": "det-set-8",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-9.1",
-          "say_line": "det.web.det-set-9.1",
-          "set": "det-set-9",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-10.1",
-          "say_line": "det.web.det-set-10.1",
-          "set": "det-set-10",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-11.1",
-          "say_line": "det.web.det-set-11.1",
-          "set": "det-set-11",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-12.1",
-          "say_line": "det.web.det-set-12.1",
-          "set": "det-set-12",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-13.1",
-          "say_line": "det.web.det-set-13.1",
-          "set": "det-set-13",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-14.1",
-          "say_line": "det.web.det-set-14.1",
-          "set": "det-set-14",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-15.1",
-          "say_line": "det.web.det-set-15.1",
-          "set": "det-set-15",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-16.1",
-          "say_line": "det.web.det-set-16.1",
-          "set": "det-set-16",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-17.1",
-          "say_line": "det.web.det-set-17.1",
-          "set": "det-set-17",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-18.1",
-          "say_line": "det.web.det-set-18.1",
-          "set": "det-set-18",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-19.1",
-          "say_line": "det.web.det-set-19.1",
-          "set": "det-set-19",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-20.1",
-          "say_line": "det.web.det-set-20.1",
-          "set": "det-set-20",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-21.1",
-          "say_line": "det.web.det-set-21.1",
-          "set": "det-set-21",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-22.1",
-          "say_line": "det.web.det-set-22.1",
-          "set": "det-set-22",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-23.1",
-          "say_line": "det.web.det-set-23.1",
-          "set": "det-set-23",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-24.1",
-          "say_line": "det.web.det-set-24.1",
-          "set": "det-set-24",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-25.1",
-          "say_line": "det.web.det-set-25.1",
-          "set": "det-set-25",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-26.1",
-          "say_line": "det.web.det-set-26.1",
-          "set": "det-set-26",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-27.1",
-          "say_line": "det.web.det-set-27.1",
-          "set": "det-set-27",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-28.1",
-          "say_line": "det.web.det-set-28.1",
-          "set": "det-set-28",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-29.1",
-          "say_line": "det.web.det-set-29.1",
-          "set": "det-set-29",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-30.1",
-          "say_line": "det.web.det-set-30.1",
-          "set": "det-set-30",
-          "web": true,
-          "capture": {
-            "max_seconds": 20,
-            "end_on_silence_ms": 3000,
-            "min_seconds": 3,
-            "prep_seconds": 0
-          },
-          "followups": []
-        }
-      ],
-      "intro_line": "det.read_aloud.intro"
-    },
     {
       "id": "describe_image",
       "name": "Describe the Image",
@@ -612,8 +311,7 @@
             "end_on_silence_ms": 3500,
             "min_seconds": 8
           },
-          "followups": [],
-          "set": "det-classic"
+          "followups": []
         },
         {
           "id": "det.di.002",
@@ -628,8 +326,434 @@
             "end_on_silence_ms": 3500,
             "min_seconds": 8
           },
-          "followups": [],
-          "set": "det-classic"
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-1.1",
+          "say_line": "det.web.det-set-1.1",
+          "set": "det-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-2.1",
+          "say_line": "det.web.det-set-2.1",
+          "set": "det-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-3.1",
+          "say_line": "det.web.det-set-3.1",
+          "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-4.1",
+          "say_line": "det.web.det-set-4.1",
+          "set": "det-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-5.1",
+          "say_line": "det.web.det-set-5.1",
+          "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-6.1",
+          "say_line": "det.web.det-set-6.1",
+          "set": "det-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-7.1",
+          "say_line": "det.web.det-set-7.1",
+          "set": "det-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-8.1",
+          "say_line": "det.web.det-set-8.1",
+          "set": "det-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-9.1",
+          "say_line": "det.web.det-set-9.1",
+          "set": "det-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-10.1",
+          "say_line": "det.web.det-set-10.1",
+          "set": "det-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-11.1",
+          "say_line": "det.web.det-set-11.1",
+          "set": "det-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-12.1",
+          "say_line": "det.web.det-set-12.1",
+          "set": "det-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-13.1",
+          "say_line": "det.web.det-set-13.1",
+          "set": "det-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-14.1",
+          "say_line": "det.web.det-set-14.1",
+          "set": "det-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-15.1",
+          "say_line": "det.web.det-set-15.1",
+          "set": "det-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-16.1",
+          "say_line": "det.web.det-set-16.1",
+          "set": "det-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-17.1",
+          "say_line": "det.web.det-set-17.1",
+          "set": "det-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-18.1",
+          "say_line": "det.web.det-set-18.1",
+          "set": "det-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-19.1",
+          "say_line": "det.web.det-set-19.1",
+          "set": "det-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-20.1",
+          "say_line": "det.web.det-set-20.1",
+          "set": "det-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-21.1",
+          "say_line": "det.web.det-set-21.1",
+          "set": "det-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-22.1",
+          "say_line": "det.web.det-set-22.1",
+          "set": "det-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-23.1",
+          "say_line": "det.web.det-set-23.1",
+          "set": "det-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-24.1",
+          "say_line": "det.web.det-set-24.1",
+          "set": "det-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-25.1",
+          "say_line": "det.web.det-set-25.1",
+          "set": "det-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-26.1",
+          "say_line": "det.web.det-set-26.1",
+          "set": "det-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-27.1",
+          "say_line": "det.web.det-set-27.1",
+          "set": "det-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-28.1",
+          "say_line": "det.web.det-set-28.1",
+          "set": "det-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-29.1",
+          "say_line": "det.web.det-set-29.1",
+          "set": "det-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-30.1",
+          "say_line": "det.web.det-set-30.1",
+          "set": "det-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 20
+          },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "read_then_speak",
+      "name": "Read Then Speak",
+      "intro_line": "det.rts.intro",
+      "prompts": [
+        {
+          "id": "det.rts.001",
+          "say_line": "det.rts.001",
+          "stimulus": {
+            "type": "text",
+            "ref": "Talk about a teacher who influenced you. What did they do, and what effect did it have on you?",
+            "shown": true
+          },
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.rts.002",
+          "say_line": "det.rts.002",
+          "stimulus": {
+            "type": "text",
+            "ref": "Some cities are banning cars from their centres. Do you think this is a good idea? Give reasons and an example.",
+            "shown": true
+          },
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 20
+          },
+          "followups": []
         },
         {
           "id": "det.web.det-set-1.2",
@@ -1024,52 +1148,84 @@
       ]
     },
     {
-      "id": "read_then_speak",
-      "name": "Read Then Speak",
-      "intro_line": "det.rts.intro",
+      "id": "interactive_speaking",
+      "name": "Interactive Speaking",
       "prompts": [
-        {
-          "id": "det.rts.001",
-          "say_line": "det.rts.001",
-          "stimulus": {
-            "type": "text",
-            "ref": "Talk about a teacher who influenced you. What did they do, and what effect did it have on you?",
-            "shown": true
-          },
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 3500,
-            "min_seconds": 20
-          },
-          "followups": [],
-          "set": "det-classic"
-        },
-        {
-          "id": "det.rts.002",
-          "say_line": "det.rts.002",
-          "stimulus": {
-            "type": "text",
-            "ref": "Some cities are banning cars from their centres. Do you think this is a good idea? Give reasons and an example.",
-            "shown": true
-          },
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 3500,
-            "min_seconds": 20
-          },
-          "followups": [],
-          "set": "det-classic"
-        },
         {
           "id": "det.web.det-set-1.3",
           "say_line": "det.web.det-set-1.3",
           "set": "det-set-1",
           "web": true,
           "capture": {
-            "max_seconds": 90,
+            "max_seconds": 35,
             "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-1.4",
+          "say_line": "det.web.det-set-1.4",
+          "set": "det-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-1.5",
+          "say_line": "det.web.det-set-1.5",
+          "set": "det-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-1.6",
+          "say_line": "det.web.det-set-1.6",
+          "set": "det-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-1.7",
+          "say_line": "det.web.det-set-1.7",
+          "set": "det-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-1.8",
+          "say_line": "det.web.det-set-1.8",
+          "set": "det-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
           },
           "followups": []
         },
@@ -1079,416 +1235,10 @@
           "set": "det-set-2",
           "web": true,
           "capture": {
-            "max_seconds": 90,
+            "max_seconds": 35,
             "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-3.3",
-          "say_line": "det.web.det-set-3.3",
-          "set": "det-set-3",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-4.3",
-          "say_line": "det.web.det-set-4.3",
-          "set": "det-set-4",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-5.3",
-          "say_line": "det.web.det-set-5.3",
-          "set": "det-set-5",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-6.3",
-          "say_line": "det.web.det-set-6.3",
-          "set": "det-set-6",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-7.3",
-          "say_line": "det.web.det-set-7.3",
-          "set": "det-set-7",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-8.3",
-          "say_line": "det.web.det-set-8.3",
-          "set": "det-set-8",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-9.3",
-          "say_line": "det.web.det-set-9.3",
-          "set": "det-set-9",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-10.3",
-          "say_line": "det.web.det-set-10.3",
-          "set": "det-set-10",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-11.3",
-          "say_line": "det.web.det-set-11.3",
-          "set": "det-set-11",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-12.3",
-          "say_line": "det.web.det-set-12.3",
-          "set": "det-set-12",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-13.3",
-          "say_line": "det.web.det-set-13.3",
-          "set": "det-set-13",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-14.3",
-          "say_line": "det.web.det-set-14.3",
-          "set": "det-set-14",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-15.3",
-          "say_line": "det.web.det-set-15.3",
-          "set": "det-set-15",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-16.3",
-          "say_line": "det.web.det-set-16.3",
-          "set": "det-set-16",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-17.3",
-          "say_line": "det.web.det-set-17.3",
-          "set": "det-set-17",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-18.3",
-          "say_line": "det.web.det-set-18.3",
-          "set": "det-set-18",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-19.3",
-          "say_line": "det.web.det-set-19.3",
-          "set": "det-set-19",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-20.3",
-          "say_line": "det.web.det-set-20.3",
-          "set": "det-set-20",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-21.3",
-          "say_line": "det.web.det-set-21.3",
-          "set": "det-set-21",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-22.3",
-          "say_line": "det.web.det-set-22.3",
-          "set": "det-set-22",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-23.3",
-          "say_line": "det.web.det-set-23.3",
-          "set": "det-set-23",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-24.3",
-          "say_line": "det.web.det-set-24.3",
-          "set": "det-set-24",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-25.3",
-          "say_line": "det.web.det-set-25.3",
-          "set": "det-set-25",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-26.3",
-          "say_line": "det.web.det-set-26.3",
-          "set": "det-set-26",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-27.3",
-          "say_line": "det.web.det-set-27.3",
-          "set": "det-set-27",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-28.3",
-          "say_line": "det.web.det-set-28.3",
-          "set": "det-set-28",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-29.3",
-          "say_line": "det.web.det-set-29.3",
-          "set": "det-set-29",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-30.3",
-          "say_line": "det.web.det-set-30.3",
-          "set": "det-set-30",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        }
-      ]
-    },
-    {
-      "id": "listen_then_speak",
-      "name": "Listen Then Speak",
-      "intro_line": "det.lts.intro",
-      "prompts": [
-        {
-          "id": "det.lts.001",
-          "say_line": "det.lts.001",
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 3500,
-            "min_seconds": 20
-          },
-          "followups": [],
-          "set": "det-classic"
-        },
-        {
-          "id": "det.lts.002",
-          "say_line": "det.lts.002",
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 3500,
-            "min_seconds": 20
-          },
-          "followups": [],
-          "set": "det-classic"
-        },
-        {
-          "id": "det.web.det-set-1.4",
-          "say_line": "det.web.det-set-1.4",
-          "set": "det-set-1",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
+            "min_seconds": 8,
+            "prep_seconds": 0
           },
           "followups": []
         },
@@ -1496,389 +1246,6 @@
           "id": "det.web.det-set-2.4",
           "say_line": "det.web.det-set-2.4",
           "set": "det-set-2",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-3.4",
-          "say_line": "det.web.det-set-3.4",
-          "set": "det-set-3",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-4.4",
-          "say_line": "det.web.det-set-4.4",
-          "set": "det-set-4",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-5.4",
-          "say_line": "det.web.det-set-5.4",
-          "set": "det-set-5",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-6.4",
-          "say_line": "det.web.det-set-6.4",
-          "set": "det-set-6",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-7.4",
-          "say_line": "det.web.det-set-7.4",
-          "set": "det-set-7",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-8.4",
-          "say_line": "det.web.det-set-8.4",
-          "set": "det-set-8",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-9.4",
-          "say_line": "det.web.det-set-9.4",
-          "set": "det-set-9",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-10.4",
-          "say_line": "det.web.det-set-10.4",
-          "set": "det-set-10",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-11.4",
-          "say_line": "det.web.det-set-11.4",
-          "set": "det-set-11",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-12.4",
-          "say_line": "det.web.det-set-12.4",
-          "set": "det-set-12",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-13.4",
-          "say_line": "det.web.det-set-13.4",
-          "set": "det-set-13",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-14.4",
-          "say_line": "det.web.det-set-14.4",
-          "set": "det-set-14",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-15.4",
-          "say_line": "det.web.det-set-15.4",
-          "set": "det-set-15",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-16.4",
-          "say_line": "det.web.det-set-16.4",
-          "set": "det-set-16",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-17.4",
-          "say_line": "det.web.det-set-17.4",
-          "set": "det-set-17",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-18.4",
-          "say_line": "det.web.det-set-18.4",
-          "set": "det-set-18",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-19.4",
-          "say_line": "det.web.det-set-19.4",
-          "set": "det-set-19",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-20.4",
-          "say_line": "det.web.det-set-20.4",
-          "set": "det-set-20",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-21.4",
-          "say_line": "det.web.det-set-21.4",
-          "set": "det-set-21",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-22.4",
-          "say_line": "det.web.det-set-22.4",
-          "set": "det-set-22",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-23.4",
-          "say_line": "det.web.det-set-23.4",
-          "set": "det-set-23",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-24.4",
-          "say_line": "det.web.det-set-24.4",
-          "set": "det-set-24",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-25.4",
-          "say_line": "det.web.det-set-25.4",
-          "set": "det-set-25",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-26.4",
-          "say_line": "det.web.det-set-26.4",
-          "set": "det-set-26",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-27.4",
-          "say_line": "det.web.det-set-27.4",
-          "set": "det-set-27",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-28.4",
-          "say_line": "det.web.det-set-28.4",
-          "set": "det-set-28",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-29.4",
-          "say_line": "det.web.det-set-29.4",
-          "set": "det-set-29",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        },
-        {
-          "id": "det.web.det-set-30.4",
-          "say_line": "det.web.det-set-30.4",
-          "set": "det-set-30",
-          "web": true,
-          "capture": {
-            "max_seconds": 90,
-            "end_on_silence_ms": 4000,
-            "min_seconds": 20,
-            "prep_seconds": 20
-          },
-          "followups": []
-        }
-      ]
-    },
-    {
-      "id": "interactive_speaking",
-      "name": "Interactive Speaking",
-      "prompts": [
-        {
-          "id": "det.web.det-set-1.5",
-          "say_line": "det.web.det-set-1.5",
-          "set": "det-set-1",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -1902,9 +1269,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-2.6",
+          "say_line": "det.web.det-set-2.6",
+          "set": "det-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-2.7",
+          "say_line": "det.web.det-set-2.7",
+          "set": "det-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-2.8",
+          "say_line": "det.web.det-set-2.8",
+          "set": "det-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-3.3",
+          "say_line": "det.web.det-set-3.3",
+          "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-3.4",
+          "say_line": "det.web.det-set-3.4",
+          "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-3.5",
           "say_line": "det.web.det-set-3.5",
           "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-3.6",
+          "say_line": "det.web.det-set-3.6",
+          "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-3.7",
+          "say_line": "det.web.det-set-3.7",
+          "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-3.8",
+          "say_line": "det.web.det-set-3.8",
+          "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-4.3",
+          "say_line": "det.web.det-set-4.3",
+          "set": "det-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-4.4",
+          "say_line": "det.web.det-set-4.4",
+          "set": "det-set-4",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -1928,9 +1425,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-4.6",
+          "say_line": "det.web.det-set-4.6",
+          "set": "det-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-4.7",
+          "say_line": "det.web.det-set-4.7",
+          "set": "det-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-4.8",
+          "say_line": "det.web.det-set-4.8",
+          "set": "det-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-5.3",
+          "say_line": "det.web.det-set-5.3",
+          "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-5.4",
+          "say_line": "det.web.det-set-5.4",
+          "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-5.5",
           "say_line": "det.web.det-set-5.5",
           "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-5.6",
+          "say_line": "det.web.det-set-5.6",
+          "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-5.7",
+          "say_line": "det.web.det-set-5.7",
+          "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-5.8",
+          "say_line": "det.web.det-set-5.8",
+          "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-6.3",
+          "say_line": "det.web.det-set-6.3",
+          "set": "det-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-6.4",
+          "say_line": "det.web.det-set-6.4",
+          "set": "det-set-6",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -1954,9 +1581,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-6.6",
+          "say_line": "det.web.det-set-6.6",
+          "set": "det-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-6.7",
+          "say_line": "det.web.det-set-6.7",
+          "set": "det-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-6.8",
+          "say_line": "det.web.det-set-6.8",
+          "set": "det-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-7.3",
+          "say_line": "det.web.det-set-7.3",
+          "set": "det-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-7.4",
+          "say_line": "det.web.det-set-7.4",
+          "set": "det-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-7.5",
           "say_line": "det.web.det-set-7.5",
           "set": "det-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-7.6",
+          "say_line": "det.web.det-set-7.6",
+          "set": "det-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-7.7",
+          "say_line": "det.web.det-set-7.7",
+          "set": "det-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-7.8",
+          "say_line": "det.web.det-set-7.8",
+          "set": "det-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-8.3",
+          "say_line": "det.web.det-set-8.3",
+          "set": "det-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-8.4",
+          "say_line": "det.web.det-set-8.4",
+          "set": "det-set-8",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -1980,9 +1737,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-8.6",
+          "say_line": "det.web.det-set-8.6",
+          "set": "det-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-8.7",
+          "say_line": "det.web.det-set-8.7",
+          "set": "det-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-8.8",
+          "say_line": "det.web.det-set-8.8",
+          "set": "det-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-9.3",
+          "say_line": "det.web.det-set-9.3",
+          "set": "det-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-9.4",
+          "say_line": "det.web.det-set-9.4",
+          "set": "det-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-9.5",
           "say_line": "det.web.det-set-9.5",
           "set": "det-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-9.6",
+          "say_line": "det.web.det-set-9.6",
+          "set": "det-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-9.7",
+          "say_line": "det.web.det-set-9.7",
+          "set": "det-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-9.8",
+          "say_line": "det.web.det-set-9.8",
+          "set": "det-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-10.3",
+          "say_line": "det.web.det-set-10.3",
+          "set": "det-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-10.4",
+          "say_line": "det.web.det-set-10.4",
+          "set": "det-set-10",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2006,9 +1893,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-10.6",
+          "say_line": "det.web.det-set-10.6",
+          "set": "det-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-10.7",
+          "say_line": "det.web.det-set-10.7",
+          "set": "det-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-10.8",
+          "say_line": "det.web.det-set-10.8",
+          "set": "det-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-11.3",
+          "say_line": "det.web.det-set-11.3",
+          "set": "det-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-11.4",
+          "say_line": "det.web.det-set-11.4",
+          "set": "det-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-11.5",
           "say_line": "det.web.det-set-11.5",
           "set": "det-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-11.6",
+          "say_line": "det.web.det-set-11.6",
+          "set": "det-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-11.7",
+          "say_line": "det.web.det-set-11.7",
+          "set": "det-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-11.8",
+          "say_line": "det.web.det-set-11.8",
+          "set": "det-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-12.3",
+          "say_line": "det.web.det-set-12.3",
+          "set": "det-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-12.4",
+          "say_line": "det.web.det-set-12.4",
+          "set": "det-set-12",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2032,9 +2049,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-12.6",
+          "say_line": "det.web.det-set-12.6",
+          "set": "det-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-12.7",
+          "say_line": "det.web.det-set-12.7",
+          "set": "det-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-12.8",
+          "say_line": "det.web.det-set-12.8",
+          "set": "det-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-13.3",
+          "say_line": "det.web.det-set-13.3",
+          "set": "det-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-13.4",
+          "say_line": "det.web.det-set-13.4",
+          "set": "det-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-13.5",
           "say_line": "det.web.det-set-13.5",
           "set": "det-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-13.6",
+          "say_line": "det.web.det-set-13.6",
+          "set": "det-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-13.7",
+          "say_line": "det.web.det-set-13.7",
+          "set": "det-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-13.8",
+          "say_line": "det.web.det-set-13.8",
+          "set": "det-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-14.3",
+          "say_line": "det.web.det-set-14.3",
+          "set": "det-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-14.4",
+          "say_line": "det.web.det-set-14.4",
+          "set": "det-set-14",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2058,9 +2205,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-14.6",
+          "say_line": "det.web.det-set-14.6",
+          "set": "det-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-14.7",
+          "say_line": "det.web.det-set-14.7",
+          "set": "det-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-14.8",
+          "say_line": "det.web.det-set-14.8",
+          "set": "det-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-15.3",
+          "say_line": "det.web.det-set-15.3",
+          "set": "det-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-15.4",
+          "say_line": "det.web.det-set-15.4",
+          "set": "det-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-15.5",
           "say_line": "det.web.det-set-15.5",
           "set": "det-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-15.6",
+          "say_line": "det.web.det-set-15.6",
+          "set": "det-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-15.7",
+          "say_line": "det.web.det-set-15.7",
+          "set": "det-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-15.8",
+          "say_line": "det.web.det-set-15.8",
+          "set": "det-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-16.3",
+          "say_line": "det.web.det-set-16.3",
+          "set": "det-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-16.4",
+          "say_line": "det.web.det-set-16.4",
+          "set": "det-set-16",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2084,9 +2361,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-16.6",
+          "say_line": "det.web.det-set-16.6",
+          "set": "det-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-16.7",
+          "say_line": "det.web.det-set-16.7",
+          "set": "det-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-16.8",
+          "say_line": "det.web.det-set-16.8",
+          "set": "det-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-17.3",
+          "say_line": "det.web.det-set-17.3",
+          "set": "det-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-17.4",
+          "say_line": "det.web.det-set-17.4",
+          "set": "det-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-17.5",
           "say_line": "det.web.det-set-17.5",
           "set": "det-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-17.6",
+          "say_line": "det.web.det-set-17.6",
+          "set": "det-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-17.7",
+          "say_line": "det.web.det-set-17.7",
+          "set": "det-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-17.8",
+          "say_line": "det.web.det-set-17.8",
+          "set": "det-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-18.3",
+          "say_line": "det.web.det-set-18.3",
+          "set": "det-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-18.4",
+          "say_line": "det.web.det-set-18.4",
+          "set": "det-set-18",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2110,9 +2517,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-18.6",
+          "say_line": "det.web.det-set-18.6",
+          "set": "det-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-18.7",
+          "say_line": "det.web.det-set-18.7",
+          "set": "det-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-18.8",
+          "say_line": "det.web.det-set-18.8",
+          "set": "det-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-19.3",
+          "say_line": "det.web.det-set-19.3",
+          "set": "det-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-19.4",
+          "say_line": "det.web.det-set-19.4",
+          "set": "det-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-19.5",
           "say_line": "det.web.det-set-19.5",
           "set": "det-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-19.6",
+          "say_line": "det.web.det-set-19.6",
+          "set": "det-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-19.7",
+          "say_line": "det.web.det-set-19.7",
+          "set": "det-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-19.8",
+          "say_line": "det.web.det-set-19.8",
+          "set": "det-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-20.3",
+          "say_line": "det.web.det-set-20.3",
+          "set": "det-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-20.4",
+          "say_line": "det.web.det-set-20.4",
+          "set": "det-set-20",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2136,9 +2673,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-20.6",
+          "say_line": "det.web.det-set-20.6",
+          "set": "det-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-20.7",
+          "say_line": "det.web.det-set-20.7",
+          "set": "det-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-20.8",
+          "say_line": "det.web.det-set-20.8",
+          "set": "det-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-21.3",
+          "say_line": "det.web.det-set-21.3",
+          "set": "det-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-21.4",
+          "say_line": "det.web.det-set-21.4",
+          "set": "det-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-21.5",
           "say_line": "det.web.det-set-21.5",
           "set": "det-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-21.6",
+          "say_line": "det.web.det-set-21.6",
+          "set": "det-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-21.7",
+          "say_line": "det.web.det-set-21.7",
+          "set": "det-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-21.8",
+          "say_line": "det.web.det-set-21.8",
+          "set": "det-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-22.3",
+          "say_line": "det.web.det-set-22.3",
+          "set": "det-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-22.4",
+          "say_line": "det.web.det-set-22.4",
+          "set": "det-set-22",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2162,9 +2829,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-22.6",
+          "say_line": "det.web.det-set-22.6",
+          "set": "det-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-22.7",
+          "say_line": "det.web.det-set-22.7",
+          "set": "det-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-22.8",
+          "say_line": "det.web.det-set-22.8",
+          "set": "det-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-23.3",
+          "say_line": "det.web.det-set-23.3",
+          "set": "det-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-23.4",
+          "say_line": "det.web.det-set-23.4",
+          "set": "det-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-23.5",
           "say_line": "det.web.det-set-23.5",
           "set": "det-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-23.6",
+          "say_line": "det.web.det-set-23.6",
+          "set": "det-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-23.7",
+          "say_line": "det.web.det-set-23.7",
+          "set": "det-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-23.8",
+          "say_line": "det.web.det-set-23.8",
+          "set": "det-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-24.3",
+          "say_line": "det.web.det-set-24.3",
+          "set": "det-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-24.4",
+          "say_line": "det.web.det-set-24.4",
+          "set": "det-set-24",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2188,9 +2985,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-24.6",
+          "say_line": "det.web.det-set-24.6",
+          "set": "det-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-24.7",
+          "say_line": "det.web.det-set-24.7",
+          "set": "det-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-24.8",
+          "say_line": "det.web.det-set-24.8",
+          "set": "det-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-25.3",
+          "say_line": "det.web.det-set-25.3",
+          "set": "det-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-25.4",
+          "say_line": "det.web.det-set-25.4",
+          "set": "det-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-25.5",
           "say_line": "det.web.det-set-25.5",
           "set": "det-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-25.6",
+          "say_line": "det.web.det-set-25.6",
+          "set": "det-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-25.7",
+          "say_line": "det.web.det-set-25.7",
+          "set": "det-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-25.8",
+          "say_line": "det.web.det-set-25.8",
+          "set": "det-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-26.3",
+          "say_line": "det.web.det-set-26.3",
+          "set": "det-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-26.4",
+          "say_line": "det.web.det-set-26.4",
+          "set": "det-set-26",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2214,9 +3141,139 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-26.6",
+          "say_line": "det.web.det-set-26.6",
+          "set": "det-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-26.7",
+          "say_line": "det.web.det-set-26.7",
+          "set": "det-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-26.8",
+          "say_line": "det.web.det-set-26.8",
+          "set": "det-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-27.3",
+          "say_line": "det.web.det-set-27.3",
+          "set": "det-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-27.4",
+          "say_line": "det.web.det-set-27.4",
+          "set": "det-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-27.5",
           "say_line": "det.web.det-set-27.5",
           "set": "det-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-27.6",
+          "say_line": "det.web.det-set-27.6",
+          "set": "det-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-27.7",
+          "say_line": "det.web.det-set-27.7",
+          "set": "det-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-27.8",
+          "say_line": "det.web.det-set-27.8",
+          "set": "det-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-28.3",
+          "say_line": "det.web.det-set-28.3",
+          "set": "det-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-28.4",
+          "say_line": "det.web.det-set-28.4",
+          "set": "det-set-28",
           "web": true,
           "capture": {
             "max_seconds": 35,
@@ -2240,6 +3297,71 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-28.6",
+          "say_line": "det.web.det-set-28.6",
+          "set": "det-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-28.7",
+          "say_line": "det.web.det-set-28.7",
+          "set": "det-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-28.8",
+          "say_line": "det.web.det-set-28.8",
+          "set": "det-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-29.3",
+          "say_line": "det.web.det-set-29.3",
+          "set": "det-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-29.4",
+          "say_line": "det.web.det-set-29.4",
+          "set": "det-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-29.5",
           "say_line": "det.web.det-set-29.5",
           "set": "det-set-29",
@@ -2253,8 +3375,112 @@
           "followups": []
         },
         {
+          "id": "det.web.det-set-29.6",
+          "say_line": "det.web.det-set-29.6",
+          "set": "det-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-29.7",
+          "say_line": "det.web.det-set-29.7",
+          "set": "det-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-29.8",
+          "say_line": "det.web.det-set-29.8",
+          "set": "det-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-30.3",
+          "say_line": "det.web.det-set-30.3",
+          "set": "det-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-30.4",
+          "say_line": "det.web.det-set-30.4",
+          "set": "det-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
           "id": "det.web.det-set-30.5",
           "say_line": "det.web.det-set-30.5",
+          "set": "det-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-30.6",
+          "say_line": "det.web.det-set-30.6",
+          "set": "det-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-30.7",
+          "say_line": "det.web.det-set-30.7",
+          "set": "det-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 35,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 8,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-30.8",
+          "say_line": "det.web.det-set-30.8",
           "set": "det-set-30",
           "web": true,
           "capture": {
@@ -2281,12 +3507,89 @@
             "end_on_silence_ms": 4000,
             "min_seconds": 20
           },
-          "followups": [],
-          "set": "det-classic"
+          "followups": []
         },
         {
-          "id": "det.web.det-set-7.6",
-          "say_line": "det.web.det-set-7.6",
+          "id": "det.web.det-set-1.9",
+          "say_line": "det.web.det-set-1.9",
+          "set": "det-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 180,
+            "end_on_silence_ms": 5000,
+            "min_seconds": 30,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-2.9",
+          "say_line": "det.web.det-set-2.9",
+          "set": "det-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 180,
+            "end_on_silence_ms": 5000,
+            "min_seconds": 30,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-3.9",
+          "say_line": "det.web.det-set-3.9",
+          "set": "det-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 180,
+            "end_on_silence_ms": 5000,
+            "min_seconds": 30,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-4.9",
+          "say_line": "det.web.det-set-4.9",
+          "set": "det-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 180,
+            "end_on_silence_ms": 5000,
+            "min_seconds": 30,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-5.9",
+          "say_line": "det.web.det-set-5.9",
+          "set": "det-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 180,
+            "end_on_silence_ms": 5000,
+            "min_seconds": 30,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-6.9",
+          "say_line": "det.web.det-set-6.9",
+          "set": "det-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 180,
+            "end_on_silence_ms": 5000,
+            "min_seconds": 30,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "det.web.det-set-7.9",
+          "say_line": "det.web.det-set-7.9",
           "set": "det-set-7",
           "web": true,
           "capture": {
@@ -2298,8 +3601,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-8.6",
-          "say_line": "det.web.det-set-8.6",
+          "id": "det.web.det-set-8.9",
+          "say_line": "det.web.det-set-8.9",
           "set": "det-set-8",
           "web": true,
           "capture": {
@@ -2311,8 +3614,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-9.6",
-          "say_line": "det.web.det-set-9.6",
+          "id": "det.web.det-set-9.9",
+          "say_line": "det.web.det-set-9.9",
           "set": "det-set-9",
           "web": true,
           "capture": {
@@ -2324,8 +3627,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-10.6",
-          "say_line": "det.web.det-set-10.6",
+          "id": "det.web.det-set-10.9",
+          "say_line": "det.web.det-set-10.9",
           "set": "det-set-10",
           "web": true,
           "capture": {
@@ -2337,8 +3640,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-11.6",
-          "say_line": "det.web.det-set-11.6",
+          "id": "det.web.det-set-11.9",
+          "say_line": "det.web.det-set-11.9",
           "set": "det-set-11",
           "web": true,
           "capture": {
@@ -2350,8 +3653,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-12.6",
-          "say_line": "det.web.det-set-12.6",
+          "id": "det.web.det-set-12.9",
+          "say_line": "det.web.det-set-12.9",
           "set": "det-set-12",
           "web": true,
           "capture": {
@@ -2363,8 +3666,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-13.6",
-          "say_line": "det.web.det-set-13.6",
+          "id": "det.web.det-set-13.9",
+          "say_line": "det.web.det-set-13.9",
           "set": "det-set-13",
           "web": true,
           "capture": {
@@ -2376,8 +3679,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-14.6",
-          "say_line": "det.web.det-set-14.6",
+          "id": "det.web.det-set-14.9",
+          "say_line": "det.web.det-set-14.9",
           "set": "det-set-14",
           "web": true,
           "capture": {
@@ -2389,8 +3692,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-15.6",
-          "say_line": "det.web.det-set-15.6",
+          "id": "det.web.det-set-15.9",
+          "say_line": "det.web.det-set-15.9",
           "set": "det-set-15",
           "web": true,
           "capture": {
@@ -2402,8 +3705,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-16.6",
-          "say_line": "det.web.det-set-16.6",
+          "id": "det.web.det-set-16.9",
+          "say_line": "det.web.det-set-16.9",
           "set": "det-set-16",
           "web": true,
           "capture": {
@@ -2415,8 +3718,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-17.6",
-          "say_line": "det.web.det-set-17.6",
+          "id": "det.web.det-set-17.9",
+          "say_line": "det.web.det-set-17.9",
           "set": "det-set-17",
           "web": true,
           "capture": {
@@ -2428,8 +3731,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-18.6",
-          "say_line": "det.web.det-set-18.6",
+          "id": "det.web.det-set-18.9",
+          "say_line": "det.web.det-set-18.9",
           "set": "det-set-18",
           "web": true,
           "capture": {
@@ -2441,8 +3744,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-19.6",
-          "say_line": "det.web.det-set-19.6",
+          "id": "det.web.det-set-19.9",
+          "say_line": "det.web.det-set-19.9",
           "set": "det-set-19",
           "web": true,
           "capture": {
@@ -2454,8 +3757,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-20.6",
-          "say_line": "det.web.det-set-20.6",
+          "id": "det.web.det-set-20.9",
+          "say_line": "det.web.det-set-20.9",
           "set": "det-set-20",
           "web": true,
           "capture": {
@@ -2467,8 +3770,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-21.6",
-          "say_line": "det.web.det-set-21.6",
+          "id": "det.web.det-set-21.9",
+          "say_line": "det.web.det-set-21.9",
           "set": "det-set-21",
           "web": true,
           "capture": {
@@ -2480,8 +3783,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-22.6",
-          "say_line": "det.web.det-set-22.6",
+          "id": "det.web.det-set-22.9",
+          "say_line": "det.web.det-set-22.9",
           "set": "det-set-22",
           "web": true,
           "capture": {
@@ -2493,8 +3796,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-23.6",
-          "say_line": "det.web.det-set-23.6",
+          "id": "det.web.det-set-23.9",
+          "say_line": "det.web.det-set-23.9",
           "set": "det-set-23",
           "web": true,
           "capture": {
@@ -2506,8 +3809,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-24.6",
-          "say_line": "det.web.det-set-24.6",
+          "id": "det.web.det-set-24.9",
+          "say_line": "det.web.det-set-24.9",
           "set": "det-set-24",
           "web": true,
           "capture": {
@@ -2519,8 +3822,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-25.6",
-          "say_line": "det.web.det-set-25.6",
+          "id": "det.web.det-set-25.9",
+          "say_line": "det.web.det-set-25.9",
           "set": "det-set-25",
           "web": true,
           "capture": {
@@ -2532,8 +3835,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-26.6",
-          "say_line": "det.web.det-set-26.6",
+          "id": "det.web.det-set-26.9",
+          "say_line": "det.web.det-set-26.9",
           "set": "det-set-26",
           "web": true,
           "capture": {
@@ -2545,8 +3848,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-27.6",
-          "say_line": "det.web.det-set-27.6",
+          "id": "det.web.det-set-27.9",
+          "say_line": "det.web.det-set-27.9",
           "set": "det-set-27",
           "web": true,
           "capture": {
@@ -2558,8 +3861,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-28.6",
-          "say_line": "det.web.det-set-28.6",
+          "id": "det.web.det-set-28.9",
+          "say_line": "det.web.det-set-28.9",
           "set": "det-set-28",
           "web": true,
           "capture": {
@@ -2571,8 +3874,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-29.6",
-          "say_line": "det.web.det-set-29.6",
+          "id": "det.web.det-set-29.9",
+          "say_line": "det.web.det-set-29.9",
           "set": "det-set-29",
           "web": true,
           "capture": {
@@ -2584,8 +3887,8 @@
           "followups": []
         },
         {
-          "id": "det.web.det-set-30.6",
-          "say_line": "det.web.det-set-30.6",
+          "id": "det.web.det-set-30.9",
+          "say_line": "det.web.det-set-30.9",
           "set": "det-set-30",
           "web": true,
           "capture": {
@@ -2593,6 +3896,33 @@
             "end_on_silence_ms": 5000,
             "min_seconds": 30,
             "prep_seconds": 30
+          },
+          "followups": []
+        }
+      ]
+    },
+    {
+      "id": "listen_then_speak",
+      "name": "Listen Then Speak",
+      "intro_line": "det.lts.intro",
+      "prompts": [
+        {
+          "id": "det.lts.001",
+          "say_line": "det.lts.001",
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 20
+          },
+          "followups": []
+        },
+        {
+          "id": "det.lts.002",
+          "say_line": "det.lts.002",
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 20
           },
           "followups": []
         }

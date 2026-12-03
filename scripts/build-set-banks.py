@@ -20,13 +20,11 @@ SPEC = {
     ("Respond to a situation", "respond_to_situation", "Respond to a Situation", 20, 40, 3500, 8,
      "Next, Respond to a Situation. Listen to the situation, then respond as you would in real life."),
   ],
-  "det": [
-    ("Read aloud", "read_aloud", "Read Aloud", 0, 20, 3000, 3, "First, read a sentence aloud, clearly and at a natural pace."),
+  "det": [  # July-2025 format: Read Aloud removed, Listen Then Speak -> Interactive Speaking
     ("Speak about the photo", "describe_image", "Speak About the Photo", 20, 90, 4000, 20, None),
     ("Read, then speak", "read_then_speak", "Read, Then Speak", 20, 90, 4000, 20, None),
-    ("Listen, then speak", "listen_then_speak", "Listen, Then Speak", 20, 90, 4000, 20, None),
     ("Interactive speaking", "interactive_speaking", "Interactive Speaking", 0, 35, 4000, 8,
-     "Next, a short conversation. Answer each question naturally."),
+     "Next, a short conversation. I'll ask you a few related questions. Answer each one naturally."),
     ("Speaking sample", "speaking_sample", "Speaking Sample", 30, 180, 5000, 30, None),
   ],
   "toefl": [
@@ -62,7 +60,7 @@ for exam, spec in SPEC.items():
     for p in bank["parts"]:
         for pr in p["prompts"]:
             pr.pop("set", None)
-            if exam != "toefl":
+            if exam not in ("toefl", "det"):  # legacy formats: never played
                 pr["set"] = f"{exam}-classic"
     # 2) canonical part order, reusing existing parts (and their intros) by id
     parts = []
