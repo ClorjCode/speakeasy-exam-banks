@@ -1,0 +1,927 @@
+[
+  {
+    "id": "pte-set-6",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Plate tectonics provides a unifying framework for understanding earthquakes, volcanoes and mountain building. According to the theory, the Earth's outer shell is divided into rigid plates that move slowly over a hotter, more ductile layer beneath. Where these plates collide or separate, the crust is either compressed, subducted or newly formed.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Behavioural economists argue that people rarely make decisions in the purely rational way described by classical models. Instead, choices are shaped by mental shortcuts, the way options are framed and the influence of social norms. These insights have since been applied to pension enrolment, energy use and public health campaigns.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The seminar on comparative politics has been moved to the second floor.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Students who submit their dissertations late will lose five marks per day.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a line graph showing global smartphone shipments in millions from 2014 to 2024. Shipments rise from 1,300 million in 2014 to a peak of about 1,470 million in 2017, then fall gradually to a low of 1,170 million in 2023 before recovering slightly to 1,220 million in 2024. Mention the overall trend, the peak, the lowest point and the change between the first and last years."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that glaciers act as long-term stores of fresh water, releasing meltwater gradually during the summer months. As global temperatures rise, many mountain glaciers are retreating, which initially increases river flow but eventually reduces it once the ice mass shrinks, a turning point sometimes called 'peak water'. The lecturer stressed that communities in the Andes and the Himalayas depend on this seasonal meltwater for agriculture and hydroelectric power, so glacier loss poses a serious threat to their water security."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the name of the gas that plants absorb from the air during photosynthesis?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a group project leader. One team member has missed the last two meetings and has not submitted their section, which is due in three days. Speak to them about the situation."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-7",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The Silk Road was not a single route but a vast network of trade paths linking China with the Mediterranean world. Along these routes travelled not only silk and spices but also religions, technologies and diseases. Historians now regard it as one of the earliest examples of large-scale globalisation.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Antimicrobial resistance occurs when bacteria evolve so that medicines no longer kill them effectively. The overuse of antibiotics in human healthcare and in livestock farming has accelerated this process considerably. Without coordinated international action, routine surgery could once again become a high-risk procedure.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Please collect your laboratory safety goggles from the technician before Monday's practical.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The keynote speaker argued that inflation targets should be reviewed every decade.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a pie chart showing the sources of electricity generation in one country in 2023. Natural gas is the largest share at 38 percent, followed by wind at 26 percent, nuclear at 15 percent, solar at 9 percent, coal at 7 percent and other sources at 5 percent. Mention the largest and smallest sources and compare fossil fuels with renewables."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the Industrial Revolution in Britain was driven by several connected factors. First, abundant coal deposits provided cheap energy for steam engines. Second, an expanding overseas empire supplied raw materials such as cotton and created markets for finished goods. Third, a stable banking system made capital available to inventors and factory owners. The lecturer concluded that no single invention caused the revolution; rather, it was the combination of resources, finance and institutions that allowed industrial production to grow so rapidly."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: Which planet in our solar system is known as the Red Planet?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You borrowed a textbook from the university library, but you accidentally spilled coffee on several pages. Explain what happened to the librarian and ask what you should do."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-8",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Cognitive load theory suggests that working memory can process only a limited amount of new information at any one time. When instructional materials are poorly designed, learners waste mental effort on irrelevant details rather than on understanding core concepts. Effective teaching therefore breaks complex tasks into manageable steps.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Mangrove forests grow along tropical coastlines where salt water would kill most other trees. Their tangled root systems trap sediment, protect shorelines from storm surges and provide nurseries for juvenile fish. Despite these benefits, large areas have been cleared for aquaculture and coastal development.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Graduate teaching assistants must complete the online training module before the semester begins.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The results of the clinical trial will be published in next month's journal.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a bar chart comparing average weekly hours of paid work by university students in five countries. Australia is highest at 18 hours, followed by the United Kingdom at 14, Canada at 13, Germany at 10, and Japan lowest at 7 hours. Mention the highest and lowest countries, the overall range and one notable comparison."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the placebo effect is a genuine physiological response rather than simple imagination. When patients believe they are receiving treatment, the brain can release natural painkillers called endorphins, which measurably reduce pain. The lecturer added that the effect is stronger when the treatment appears more elaborate, so injections often produce larger placebo responses than tablets. Finally, she noted that this creates an ethical challenge for clinical trials, because researchers must separate the real effect of a drug from patients' expectations."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the term for a word that has the opposite meaning to another word?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: Your manager has asked you to work this Saturday to finish an urgent report, but you have already booked a non-refundable trip with your family. Explain your situation to your manager and suggest an alternative."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-9",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Impressionism emerged in France during the 1860s as a reaction against the rigid conventions of academic painting. Artists such as Monet and Renoir worked outdoors to capture the changing effects of natural light. Critics initially ridiculed their loose brushwork, but the movement eventually transformed the course of modern art.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Supply chain disruptions during the pandemic revealed how heavily global manufacturing depends on a small number of specialised suppliers. Many firms responded by holding larger inventories and diversifying their sources of components. However, these strategies increase costs and may reduce the efficiency gains of lean production.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Tutorial attendance will count towards ten percent of your final grade.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The archaeology department has received funding for a new excavation in southern Spain.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a process diagram showing how recycled plastic bottles are turned into polyester fabric in six stages: collection, sorting by colour and type, washing, shredding into flakes, melting and extruding into fibre, and finally spinning the fibre into yarn for weaving. Mention the first and last stages, the key transformation steps and how long the overall process is."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that language acquisition in young children follows a remarkably consistent sequence across cultures. Infants begin with babbling at around six months, produce their first words near their first birthday, and start combining two words by about eighteen months. The lecturer explained that this regularity led the linguist Noam Chomsky to propose an innate capacity for language. However, she also pointed out that children who receive very little spoken interaction develop language more slowly, which shows that environment matters as well."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What do we call the study of the structure and composition of the Earth?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a student living in university accommodation. Your neighbour regularly plays loud music late at night, and you have an important exam next week. Speak to your neighbour about the problem."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-10",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Microfinance institutions provide small loans to entrepreneurs who lack access to traditional banking services. Early studies suggested that such loans could lift households out of poverty quickly. More recent randomised trials, however, indicate that the benefits are often modest and vary considerably depending on local economic conditions.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The immune system distinguishes between the body's own cells and foreign invaders through a complex system of molecular recognition. When this system malfunctions, it may attack healthy tissue, producing autoimmune disorders. Conditions such as type one diabetes and rheumatoid arthritis are both thought to arise in this way.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Visiting scholars should register with the international office within one week of arrival.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The chemistry building will be closed for maintenance during the spring vacation.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a table showing the percentage of households with internet access in four regions in 2005, 2015 and 2025. North America rises from 68 to 87 to 95 percent, Europe from 52 to 81 to 93 percent, Asia from 15 to 45 to 78 percent, and Africa from 3 to 21 to 46 percent. Mention the general trend, the highest and lowest regions, and which region grew fastest."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the decline of honey bees is often mentioned, but wild pollinators are equally important for food production. Bumblebees, solitary bees, hoverflies and moths together pollinate a large proportion of crops. The lecturer identified three main threats: habitat loss caused by intensive farming, widespread use of neonicotinoid pesticides, and climate change, which can shift flowering times so that plants and insects no longer coincide. He argued that planting wildflower margins around fields is one of the most cost-effective ways to support pollinator populations."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: How many sides does a hexagon have?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You ordered a set of course materials online, but the package arrived with one book missing. Call the university bookshop to explain the problem and ask for a solution."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-11",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Medieval monasteries played a central role in preserving classical learning after the collapse of the Western Roman Empire. Monks copied ancient manuscripts by hand, often decorating them with elaborate illustrations. Without this painstaking work, many texts by Greek and Roman authors might have been lost permanently.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Machine learning systems are trained on large datasets in order to recognise patterns and make predictions. If the training data reflect historical inequalities, the resulting system may reproduce or even amplify those biases. Researchers are therefore developing methods to audit algorithms for fairness before they are deployed.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'All engineering students are required to attend the health and safety induction.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Professor Chen's office hours have been changed to Thursday afternoons this term.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a line graph comparing the average annual temperature anomaly in degrees Celsius for land and ocean surfaces from 1960 to 2020. Land temperatures rise from about 0.0 to 1.6 degrees, while ocean temperatures rise more slowly from 0.0 to 0.8 degrees. Both lines increase most sharply after 1980. Mention the overall trend, the difference between land and ocean and the final values."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the concept of opportunity cost is central to economics. Opportunity cost is the value of the next best alternative that is given up when a choice is made. The lecturer used the example of a student who chooses to attend university: the cost includes not only tuition fees but also the wages the student could have earned by working instead. She concluded that governments face the same problem, since money spent on one public service cannot be spent on another."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the largest organ of the human body?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: A classmate has asked to copy your completed assignment because they have fallen behind. You want to help them but do not want to break academic integrity rules. Respond to your classmate."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-12",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Desalination converts sea water into fresh water by removing dissolved salts, most commonly through reverse osmosis. Although the technology can secure water supplies in arid regions, it requires substantial amounts of energy. The concentrated brine produced as a by-product can also harm marine ecosystems if it is not disposed of carefully.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Social media platforms have changed the way political campaigns communicate with voters. Candidates can now target specific groups with tailored messages at very low cost. Critics warn, however, that this practice makes it harder for the public to scrutinise what different audiences are being told.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The deadline for scholarship applications has been extended until the end of March.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Researchers in the psychology department are recruiting volunteers for a memory study.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a bar chart showing the number of international tourist arrivals, in millions, to five cities in 2024. Paris is highest with 19 million, followed by London with 17 million, Dubai with 15 million, Bangkok with 12 million and Singapore lowest with 9 million. Mention the highest and lowest cities, the gap between them and one further comparison."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that sleep in adolescents differs from sleep in adults in important ways. During puberty, the release of the hormone melatonin shifts later in the evening, so teenagers naturally feel sleepy later at night. The lecturer explained that early school start times therefore cause chronic sleep deprivation, which is linked to poorer concentration, mood problems and lower exam results. Several school districts that moved their start times later reported improved attendance and academic performance."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: In which continent is the Sahara Desert located?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are working part-time in a caf\u00e9 on campus. A customer complains that their order took too long and was incorrect. Respond to the customer politely."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-13",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The Renaissance architect Filippo Brunelleschi solved one of the greatest engineering puzzles of his age when he designed the dome of Florence Cathedral. He used a double-shell structure and a herringbone brick pattern so that the dome could be built without wooden supports. It remains the largest brick dome ever constructed.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Telemedicine allows patients to consult healthcare professionals remotely using video calls and digital monitoring devices. It can improve access for people in rural areas and reduce waiting times for routine appointments. Nevertheless, some conditions still require a physical examination that cannot be replicated online.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Lecture recordings will be available on the learning platform within forty-eight hours.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The economics society is hosting a debate on minimum wage policy tonight.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a map showing the changes to a town centre between 2000 and 2025. In 2000 the area had a car park in the north, a row of shops along the main road and a factory in the south-east. By 2025 the car park has become a public square, the shops remain but are now pedestrianised, and the factory has been replaced by apartment blocks and a cycle path. Mention the main changes, what stayed the same and the overall shift in purpose."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the Doppler effect describes the change in frequency of a wave when its source is moving relative to an observer. A familiar example is the siren of an ambulance, which sounds higher in pitch as it approaches and lower as it moves away. The lecturer explained that astronomers apply the same principle to light: galaxies moving away from us appear shifted towards the red end of the spectrum. This 'redshift' provided key evidence that the universe is expanding."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the chemical symbol for gold?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: Your tutor has given you a lower grade than you expected on an essay, and you do not understand the feedback. Ask your tutor for a meeting to discuss it."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-14",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Urban heat islands form when buildings, roads and other hard surfaces absorb and retain heat during the day. As a result, city centres can be several degrees warmer than surrounding rural areas, particularly at night. Planners are increasingly using reflective roofing materials and street trees to reduce these temperature differences.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Corporate social responsibility refers to the voluntary actions that businesses take to address social and environmental concerns. Supporters believe it builds trust and long-term value for shareholders. Sceptics argue that it is often little more than public relations, designed to distract attention from harmful practices.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The field trip to the coastal research station requires waterproof clothing and boots.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Applicants must provide two academic references and a personal statement by Friday.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a stacked bar chart showing how first-year students travel to campus, comparing 2015 and 2025. In 2015, 45 percent travelled by car, 30 percent by bus, 15 percent walked and 10 percent cycled. In 2025, car use falls to 25 percent, bus rises to 35 percent, walking rises to 18 percent and cycling more than doubles to 22 percent. Mention the main changes, the largest category in each year and the most dramatic shift."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the history of writing shows a gradual move from pictures to abstract symbols. The earliest known writing, cuneiform from ancient Mesopotamia, began as simple pictures used to record goods such as grain and livestock. Over time these images became stylised wedge-shaped marks that represented sounds rather than objects. The lecturer noted that the alphabet, developed later by the Phoenicians, used a small number of symbols for individual sounds, which made literacy much easier to acquire."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the name of the line of latitude at zero degrees?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You have been asked to give a presentation in a seminar next week, but you have a medical appointment that cannot be changed on that day. Speak to the seminar convenor about rescheduling."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-15",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Epigenetics studies how environmental factors can switch genes on or off without altering the underlying DNA sequence. Diet, stress and exposure to toxins have all been shown to produce such changes. Some research even suggests that certain epigenetic marks may be passed from parents to their offspring.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The Great Depression of the 1930s began with a dramatic collapse in share prices but quickly spread throughout the global economy. Banks failed, international trade contracted and unemployment rose to unprecedented levels. The crisis ultimately reshaped economic policy, encouraging governments to intervene more actively in markets.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Your research proposal should not exceed two thousand words, including references.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The student union has organised free counselling sessions throughout the examination period.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a line graph showing the average price of a kilogram of coffee beans in US dollars from January to December of one year. The price begins at 4.20 dollars, rises steadily to a peak of 6.10 dollars in June following a poor harvest, then falls back to 4.80 dollars by December. Mention the starting and finishing prices, the peak and the overall pattern."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that ocean acidification poses a serious and growing threat to shellfish. As the ocean absorbs carbon dioxide from the atmosphere, the water becomes more acidic and contains fewer carbonate ions. The lecturer explained that oysters, mussels and tiny sea snails called pteropods need these ions to build their shells. When carbonate levels fall, their shells grow thinner or even dissolve. Because pteropods are a major food source for fish, this could disrupt entire marine food chains."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the boiling point of water at sea level in degrees Celsius?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You have joined a new company and your colleague has offered to show you how to use the internal database. However, they explained it very quickly and you are still confused. Ask them politely for further help."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-16",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Jazz developed in the early twentieth century in the city of New Orleans, drawing on African American musical traditions such as blues and ragtime. Its emphasis on improvisation gave individual performers unusual creative freedom. The style spread rapidly through recordings and radio broadcasts, influencing popular music around the world.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Carbon pricing places a financial cost on greenhouse gas emissions, either through a direct tax or a cap-and-trade system. The aim is to encourage companies to reduce emissions in the most economically efficient way. Critics note that, unless carefully designed, such schemes can place a disproportionate burden on low-income households.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Laboratory reports must include a clear description of your experimental method.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The vice-chancellor will announce the new sustainability strategy at Wednesday's assembly.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a pie chart showing how a mid-sized technology company allocated its annual research budget of 40 million dollars. Artificial intelligence received the largest share at 35 percent, cybersecurity 22 percent, cloud infrastructure 18 percent, user experience design 15 percent and hardware the smallest at 10 percent. Mention the largest and smallest areas, the approximate dollar values and the overall priorities."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the invention of refrigeration transformed the way societies produce and consume food. Before mechanical cooling, perishable food had to be eaten quickly or preserved by salting, smoking or drying. The lecturer described how refrigerated rail cars and ships in the late nineteenth century allowed meat and fruit to be transported over long distances. This created national and even global food markets, but it also led to the decline of many small local producers who could no longer compete."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: Which organ in the human body is primarily responsible for filtering blood and producing urine?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are organising a student society event and the venue you booked has just cancelled. Call the events office to explain the situation and ask about alternative rooms."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-17",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Biodiversity hotspots are regions that contain exceptionally high numbers of species found nowhere else, yet have already lost much of their original habitat. Although they cover only a small fraction of the Earth's land surface, they support a disproportionately large share of plant and animal life. Conservation resources are therefore often concentrated in these areas.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The Gutenberg Bible is often described as the first major book printed in Europe using movable metal type. However, printing with movable type had already been developed in East Asia several centuries earlier. Historians increasingly emphasise these earlier innovations when tracing the global history of communication.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Please remember that mobile phones must be switched off inside the examination hall.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The library's extended opening hours will continue until the end of the assessment period.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a bar chart comparing the life expectancy at birth in five countries in 1970 and 2020. Japan rises from 72 to 85 years, Brazil from 59 to 76, India from 48 to 70, Nigeria from 41 to 55, and the United States from 71 to 77. Mention the highest and lowest figures, the country with the largest improvement and the overall trend."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the term 'gig economy' describes labour markets in which people work on short-term tasks rather than permanent jobs, often through digital platforms. The lecturer outlined three advantages: flexibility for workers, lower costs for companies and fast access to services for consumers. However, she also highlighted significant drawbacks, including the absence of sick pay, pensions and holiday entitlement. Several courts have recently ruled that some platform workers should be classified as employees, which could change the business model substantially."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the name of the force that pulls objects towards the centre of the Earth?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: Your flatmate has repeatedly left dirty dishes in the shared kitchen for several days. Speak to them about the issue in a friendly but clear way."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-18",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Photovoltaic cells convert sunlight directly into electricity using semiconductor materials such as silicon. When photons strike the cell, they release electrons that flow as an electric current. Improvements in manufacturing have reduced the cost of solar panels by roughly ninety percent over the past fifteen years.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Shakespeare's plays were written for performance rather than private reading, and many were not published until after his death. Actors often worked from partial scripts containing only their own lines and cues. As a result, modern editors must compare several early printed versions to establish the most reliable text.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Postgraduate students may book study rooms through the online reservation system.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The visiting lecturer will discuss recent discoveries in quantum computing on Tuesday.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a line graph showing the number of electric vehicles sold annually in one European country from 2016 to 2024. Sales rise slowly from 12,000 in 2016 to 45,000 in 2019, then accelerate sharply to 310,000 in 2023, before levelling off at 315,000 in 2024. Mention the overall trend, the period of fastest growth and the most recent figure."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the Roman road network was one of the most significant achievements of the ancient world. At its height it covered more than eighty thousand kilometres. The lecturer explained that the roads were built primarily for military purposes, allowing legions to move quickly across the empire. They were constructed in layers, with large stones at the base and gravel above, which made them durable enough that some remain in use today. Over time they also encouraged trade and the spread of Roman culture."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: In music, how many lines are there on a standard staff?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You submitted an online assignment, but you have just realised you uploaded the wrong file. The deadline has already passed. Contact your course administrator to explain and ask what you can do."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-19",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The concept of sustainable development was popularised by the Brundtland Report in 1987. It defined sustainability as meeting the needs of the present without compromising the ability of future generations to meet their own needs. This definition remains influential, although critics argue it is too vague to guide specific policies.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Neuroplasticity refers to the brain's ability to reorganise itself by forming new neural connections throughout life. This capacity allows people to recover some functions after a stroke or brain injury. It also explains why learning a new skill becomes easier with regular, focused practice.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The marketing module includes a group presentation and an individual written report.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Students should check their university email accounts regularly for important announcements.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a table showing the percentage of waste recycled, composted and sent to landfill in three cities. City A recycles 48 percent, composts 22 percent and landfills 30 percent. City B recycles 31 percent, composts 9 percent and landfills 60 percent. City C recycles 39 percent, composts 30 percent and landfills 31 percent. Mention which city performs best and worst, the highest single figure and one key comparison."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that volcanic eruptions can influence global climate in surprising ways. When a large eruption occurs, it can inject sulphur dioxide high into the stratosphere, where it forms tiny droplets that reflect sunlight back into space. The lecturer gave the example of Mount Pinatubo in 1991, which lowered average global temperatures by about half a degree Celsius for nearly two years. In 1815, the eruption of Tambora was followed by the 'year without a summer', when crops failed across Europe and North America."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: Who wrote the play 'Romeo and Juliet'?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a teaching assistant and a student has emailed to ask for an extension on their assignment because of a family emergency. Respond to the student."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-20",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Inflation measures the rate at which the general level of prices rises over time, reducing the purchasing power of money. Central banks usually try to keep inflation low and stable by adjusting interest rates. When rates rise, borrowing becomes more expensive, which tends to slow spending and ease pressure on prices.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Deforestation in the Amazon basin affects not only local biodiversity but also regional rainfall patterns. Trees release enormous quantities of water vapour, which forms clouds and falls as rain further inland. Scientists warn that continued clearance could push parts of the forest towards becoming dry savanna.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The nursing placement schedule will be confirmed by the clinical coordinator next week.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Group members are expected to contribute equally to every stage of the project.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a bar chart showing the average daily screen time, in hours, of people in five age groups. Those aged 16 to 24 are highest at 7.4 hours, followed by 25 to 34 at 6.1 hours, 35 to 44 at 5.0 hours, 45 to 54 at 4.2 hours, and those aged 55 and over lowest at 3.1 hours. Mention the highest and lowest groups, the overall pattern and the difference between the extremes."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the human microbiome consists of trillions of bacteria and other microorganisms living mainly in the gut. The lecturer explained that these microbes help digest fibre, produce certain vitamins and train the immune system. Recent research also suggests a link between gut bacteria and mental health, sometimes called the 'gut-brain axis'. Finally, he warned that broad-spectrum antibiotics can disrupt this community, and that a diet high in fibre and fermented foods appears to support a diverse and healthy microbiome."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the capital city of Canada?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are attending a job interview and the interviewer asks why you are interested in working for their organisation. Give a short, polite answer."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-21",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Ethnography is a research method in which investigators immerse themselves in a community for an extended period to understand its culture from the inside. Rather than relying on surveys, ethnographers observe daily life and participate in local activities. The approach produces rich insights but raises difficult questions about objectivity and consent.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Lithium-ion batteries power most mobile phones, laptops and electric vehicles. Extracting lithium, however, often requires large volumes of water in already dry regions such as the high plains of South America. Researchers are therefore exploring alternative chemistries, including sodium-ion batteries, which rely on far more abundant materials.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Feedback on your mid-term examination will be returned during next Wednesday's tutorial.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The geography department is offering a summer internship with a local environmental agency.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a process diagram showing the water cycle in five stages. Water evaporates from oceans and lakes as the sun heats it, rises and condenses into clouds, falls as precipitation such as rain or snow, collects as surface run-off and groundwater, and finally flows back into rivers and oceans to begin the cycle again. Mention the starting point, the main stages and how the cycle is completed."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the Gothic cathedrals of medieval Europe introduced several structural innovations. Pointed arches directed the weight of the roof downwards more efficiently than rounded Roman arches. Ribbed vaults allowed builders to cover larger spaces with lighter materials. Most importantly, flying buttresses supported the walls from the outside, which meant the walls could be thinner and filled with large stained-glass windows. The lecturer argued that these techniques expressed a religious ideal, filling the interior with coloured light symbolising the divine."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the smallest prime number?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You have been invited to a colleague's farewell lunch, but you have an important client meeting at the same time. Explain to your colleague that you cannot attend and offer an alternative way to say goodbye."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-22",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Game theory analyses strategic situations in which the outcome for each participant depends on the choices of others. The prisoner's dilemma is its best-known example, showing how two rational individuals may fail to cooperate even when cooperation would benefit them both. The model has been applied to arms races, pricing decisions and climate negotiations.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Invasive species are organisms introduced, deliberately or accidentally, into environments where they did not previously exist. Without natural predators, some spread rapidly and outcompete native plants and animals. The cane toad, introduced to Australia in the 1930s to control beetles, is a frequently cited example.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Thesis supervisors should be contacted at least a fortnight before any submission deadline.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The careers service will review your curriculum vitae if you book an appointment.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a line graph showing the population of three cities, in millions, from 1950 to 2020. Lagos grows rapidly from 0.3 million to 14 million, Tokyo rises from 11 million to a peak of 37 million in 2015 and then stabilises, and London falls from 8.4 million to 6.7 million in 1990 before recovering to 9 million in 2020. Mention the fastest-growing city, the largest city and the contrasting trends."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that inequality can be measured in several different ways. The most common is the Gini coefficient, which ranges from zero, meaning perfect equality, to one, meaning a single person holds all the income. The lecturer pointed out that the Gini coefficient summarises inequality in one number but hides where in the distribution the inequality occurs. For this reason, economists also compare the income share of the top ten percent with that of the bottom forty percent, known as the Palma ratio."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the term for animals that are active mainly at night?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a new student and you cannot find the building where your first lecture is taking place. Ask a passing member of staff for directions."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-23",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The Harlem Renaissance was a flourishing of African American literature, music and visual art centred in New York during the 1920s. Writers such as Langston Hughes and Zora Neale Hurston explored questions of identity, race and modern urban life. Their work challenged stereotypes and influenced later civil rights movements.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Precision agriculture uses satellite data, soil sensors and drones to apply water, fertiliser and pesticides only where they are needed. This approach can reduce costs and limit environmental damage from chemical run-off. Smaller farms, however, may struggle to afford the initial investment in technology.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The hospital ethics committee meets on the first Monday of every month.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Please ensure that all sources are referenced using the department's preferred citation style.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a bar chart showing the percentage of adults in five countries who read at least one book for pleasure in the past year. Sweden is highest at 82 percent, followed by the United Kingdom at 71 percent, Germany at 68 percent, Italy at 51 percent and Mexico lowest at 42 percent. Mention the highest and lowest countries, the range and any grouping you notice."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that tsunamis are often mistaken for ordinary storm waves, but they behave very differently. The lecturer explained that most tsunamis are caused by undersea earthquakes that suddenly lift or lower the seabed, displacing huge volumes of water. In deep ocean, the waves travel at speeds of up to eight hundred kilometres per hour but are barely noticeable. As they approach shallow coastlines they slow down and grow dramatically in height, causing destruction."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: How many bones are there in the adult human body?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You booked a doctor's appointment through the university health centre, but you are now unwell with a high temperature and cannot travel. Phone the receptionist to explain and ask about your options."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-24",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Cryptography protects digital communication by transforming readable information into a coded form that only authorised parties can decode. Modern systems rely on mathematical problems that are extremely difficult for ordinary computers to solve. Experts warn, however, that sufficiently powerful quantum computers could eventually break some widely used encryption methods.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Wetlands are among the most productive ecosystems on Earth, supporting a remarkable variety of birds, fish and plants. They also store large quantities of carbon and act as natural sponges that reduce flood risk downstream. Nevertheless, more than a third of the world's wetlands have been drained since 1970.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Any changes to your module choices must be approved by your academic adviser.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The philosophy department will host a public lecture on artificial intelligence and ethics.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a pie chart showing the main reasons international students gave for choosing to study in the United Kingdom in a 2025 survey. Reputation of universities accounted for 34 percent, course content 24 percent, career opportunities 18 percent, English language environment 14 percent and cost the smallest share at 10 percent. Mention the largest and smallest reasons and what the chart suggests overall."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that Maslow's hierarchy of needs is one of the most widely cited theories of motivation. Abraham Maslow proposed that human needs form a pyramid, starting with physiological needs such as food and shelter, followed by safety, belonging, esteem and finally self-actualisation. The lecturer explained that, according to the theory, higher needs become important only once lower ones are satisfied. However, she noted that later research found little evidence for a strict order, and that cultural differences strongly affect which needs people prioritise."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What instrument is used to measure atmospheric pressure?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: Your colleague has asked you to take over their presentation to a client tomorrow because they are ill. You are willing to help but need some information first. Respond to your colleague."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-25",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Anthropologists have long debated why agriculture emerged independently in several regions around ten thousand years ago. One explanation emphasises climate stability at the end of the last Ice Age. Another stresses population pressure, which may have forced hunter-gatherers to cultivate plants to secure a more reliable food supply.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Fast fashion relies on producing large volumes of inexpensive clothing that quickly follow catwalk trends. The model has made new clothes affordable for many consumers, but it generates significant textile waste and water pollution. Some brands are now experimenting with repair services and rental schemes to extend the life of garments.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The final examination will cover all topics discussed since the beginning of term.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Overseas students can apply for a part-time work permit through the student services office.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a line graph comparing the monthly unemployment rate in two countries over one year. Country A starts at 6.5 percent in January, rises to a peak of 8.2 percent in May and then declines to 5.9 percent in December. Country B remains relatively stable, fluctuating between 4.1 and 4.6 percent throughout the year and ending at 4.3 percent. Mention each country's trend, the peak and the comparison between them."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that black holes form when massive stars collapse at the end of their lives. The lecturer explained three key points. First, a black hole's gravity is so strong that nothing, not even light, can escape once it crosses the boundary called the event horizon. Second, although black holes themselves are invisible, astronomers detect them by observing how they affect nearby stars and gas. Third, in 2019 an international team produced the first image of a black hole's shadow, using a network of radio telescopes across the globe."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: Which ancient civilisation built the city of Machu Picchu?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a team member and your supervisor has proposed a new weekly reporting system that you think will take too much time. Share your concerns politely at a team meeting and suggest an improvement."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-26",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Ocean currents redistribute heat around the planet, strongly influencing regional climates. The Gulf Stream, for example, carries warm water from the Gulf of Mexico across the Atlantic towards north-western Europe. This helps explain why Britain experiences milder winters than parts of Canada at a similar latitude.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Universal basic income is a proposal to give every adult a regular cash payment regardless of employment status. Supporters argue that it would reduce poverty and provide security as automation transforms the labour market. Opponents question whether it is affordable and whether it might discourage people from seeking work.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The art history seminar will meet at the city gallery instead of the classroom.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Applications for student ambassador roles close at midday on the fifteenth of October.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a bar chart showing the percentage of electricity generated from renewable sources in six countries in 2024. Norway is highest at 98 percent, followed by Brazil at 89 percent, Spain at 56 percent, the United Kingdom at 47 percent, Japan at 25 percent and Poland lowest at 22 percent. Mention the highest and lowest countries, the large gap between them and how the countries could be grouped."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the Black Death, which swept across Europe between 1347 and 1351, killed between one third and one half of the population. The lecturer argued that it had lasting economic consequences. Because so many labourers died, surviving workers could demand higher wages, and the feudal system began to weaken. Landowners responded by trying to restrict wages through laws, which provoked unrest such as the English Peasants' Revolt of 1381. Some historians even suggest that the labour shortage encouraged later technological innovation."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the name for a scientist who studies fossils?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: A visiting professor will arrive at your department tomorrow, and you have been asked to meet them at reception. Greet the professor and explain the plan for their first day."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-27",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Clinical guidelines aim to ensure that patients receive treatment based on the best available evidence. They are typically developed by expert panels that review published research and weigh the benefits against the risks. Nevertheless, guidelines must be applied with professional judgement, since individual patients may not resemble those studied in trials.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The Hubble Space Telescope, launched in 1990, has transformed our understanding of the universe. Orbiting above the Earth's atmosphere, it captures images free from distortion caused by air turbulence. Its observations helped astronomers estimate the age of the universe at roughly thirteen point eight billion years.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'All laboratory chemicals must be returned to the locked storage cabinet after use.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The history department has published a reading list for next semester's optional modules.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a table showing the percentage of employees working fully remotely, hybrid or fully on site in one country in 2019, 2022 and 2025. In 2019, 5 percent were remote, 12 percent hybrid and 83 percent on site. In 2022, 28 percent were remote, 35 percent hybrid and 37 percent on site. In 2025, 14 percent were remote, 48 percent hybrid and 38 percent on site. Mention the main trends, the most popular arrangement in each year and the most significant change."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that colour perception is less objective than people usually assume. The human eye contains three types of cone cells, sensitive roughly to red, green and blue light, and the brain combines their signals to produce the sensation of colour. The lecturer explained that the brain also adjusts for lighting conditions, a process known as colour constancy, which is why a white shirt appears white both indoors and outdoors. Finally, she noted that languages divide the colour spectrum differently, which may subtly influence how speakers categorise colours."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the main language spoken in Brazil?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a volunteer at a university open day. A prospective student's parent asks you about accommodation options, but you do not know the details. Respond helpfully."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-28",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Blockchain technology records transactions in a shared digital ledger that is distributed across many computers rather than held by a single authority. Because each block is linked cryptographically to the previous one, altering past records is extremely difficult. Beyond digital currencies, the technology is being tested in supply chain tracking and land registries.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'The Mughal Empire ruled much of the Indian subcontinent from the sixteenth to the eighteenth century. Its emperors sponsored remarkable achievements in architecture, painting and literature. The Taj Mahal, built by Shah Jahan as a mausoleum for his wife, remains the most celebrated example of Mughal design.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Seminar participants are expected to have read chapters four and five beforehand.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The new sports centre offers discounted membership to students with a valid identity card.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a map showing the proposed route of a new railway line between two cities, Northam and Southport, which are 180 kilometres apart. The line runs south from Northam, passes east of a national park to avoid protected woodland, stops at two towns called Elmford and Bridgeton, crosses a river by a new bridge, and ends at Southport's central station. Mention the start and end points, the stops, the main features of the route and why it avoids the park."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the phenomenon of 'groupthink' was described by the psychologist Irving Janis in the 1970s. It occurs when members of a cohesive group prioritise agreement over critical evaluation of ideas. The lecturer listed several warning signs, including an illusion of invulnerability, pressure on dissenters to conform and the suppression of doubts. Janis used historical examples such as the failed Bay of Pigs invasion. To avoid groupthink, the lecturer recommended appointing a 'devil's advocate' and inviting outside experts to challenge the group's assumptions."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the freezing point of water on the Fahrenheit scale?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a research assistant and you have discovered an error in data that your supervisor has already included in a draft paper. Inform your supervisor about the mistake."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-29",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Classical conditioning was first demonstrated by the Russian physiologist Ivan Pavlov, who noticed that dogs began to salivate at the sound of a bell associated with food. His experiments showed that a neutral stimulus could trigger a learned response. These findings laid the foundations for behaviourist psychology in the twentieth century.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Vertical farming involves growing crops in stacked layers inside controlled indoor environments, often using LED lighting and hydroponics. This method uses far less land and water than conventional agriculture and avoids the need for pesticides. Its high energy costs, however, currently limit it mainly to leafy greens and herbs.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Your attendance at the induction week sessions is strongly recommended but not compulsory.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The examination board will release provisional results on the university portal next Thursday.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a line graph showing the average age of first-time mothers in three countries from 1980 to 2020. In Italy the average rises from 25 to 31.5 years, in the United States from 22.7 to 27.1 years, and in South Korea from 24.5 to 32.3 years, overtaking Italy around 2015. Mention the overall trend, the country with the highest final age and the most notable change."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the Panama Canal, completed in 1914, transformed international shipping by connecting the Atlantic and Pacific Oceans. Before its construction, ships had to sail around the southern tip of South America, a journey of several extra weeks. The lecturer explained that the canal uses a system of locks to raise ships about twenty-six metres to an artificial lake and then lower them again. However, recent droughts have reduced water levels in the lake, forcing authorities to limit the number of ships that can pass each day."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the term for the amount of matter in an object, measured in kilograms?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are on a work placement and your mentor has asked you to complete a task you have never done before. You are worried about making mistakes. Ask your mentor for guidance."
+      }
+    ]
+  },
+  {
+    "id": "pte-set-30",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Opera combines music, drama and visual spectacle into a single art form that originated in Italy around 1600. Early composers sought to recreate the emotional power they believed ancient Greek theatre had possessed. Over the following centuries, opera spread throughout Europe, developing distinct national styles in France, Germany and Russia.'"
+      },
+      {
+        "label": "Read aloud",
+        "text": "Read this aloud: 'Herd immunity occurs when a sufficient proportion of a population is immune to an infectious disease, making its spread from person to person unlikely. This indirectly protects individuals who cannot be vaccinated, such as newborn babies. The threshold required depends on how contagious the particular disease is.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'The engineering faculty has introduced a mentoring scheme for all first-year undergraduates.'"
+      },
+      {
+        "label": "Repeat sentence",
+        "text": "Repeat this sentence exactly: 'Submissions received after the published deadline will not be considered by the panel.'"
+      },
+      {
+        "label": "Describe image",
+        "text": "Describe this in about 40 seconds: a bar chart showing the average annual salary, in thousands of pounds, of graduates five years after leaving university in six subject areas. Medicine is highest at 52 thousand, followed by economics at 45, engineering at 41, computer science at 39, psychology at 28 and creative arts lowest at 23 thousand. Mention the highest and lowest subjects, the size of the gap and any patterns you notice."
+      },
+      {
+        "label": "Re-tell lecture",
+        "text": "Re-tell this in your own words: a short lecture explained that the decline of many local languages is accelerating across the world. Linguists estimate that around seven thousand languages are spoken today, but nearly half may disappear by the end of this century. The lecturer explained that languages usually die when parents stop passing them on to their children, often because another language offers greater economic opportunities. She argued that each lost language takes with it unique knowledge about local plants, history and ways of thinking. Revival efforts, such as those for Welsh and Maori, show that decline can be reversed."
+      },
+      {
+        "label": "Answer short question",
+        "text": "Answer in a word or a few words: What is the name of the longest river in Africa?"
+      },
+      {
+        "label": "Respond to a situation",
+        "text": "Respond to this situation: You are a student representative and several classmates have complained that the lecture slides are not being uploaded before classes. Raise this issue politely with the module leader."
+      }
+    ]
+  }
+]

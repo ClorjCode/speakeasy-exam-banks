@@ -1,0 +1,698 @@
+[
+  {
+    "id": "det-set-7",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Although the bridge was completed ahead of schedule, engineers insisted on several weeks of additional safety inspections.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a crowded hospital waiting room where a nurse is calling out a name, an elderly man is reading a newspaper, a mother is comforting a crying toddler, and a receptionist is answering the phone behind a glass screen."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that university education should be free for every student, while others think students should pay at least part of the cost. Which view do you agree with, and why? Support your answer with reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Think about the way people in your country greet each other. How has this changed over the past twenty years, and what do you think caused the change?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you had to learn something difficult very quickly. What was it, how did you approach it, and how did it turn out?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Many young people now expect to change careers several times during their working lives. Talk about why this is happening, whether it is a positive trend, and what employers and governments should do in response."
+      }
+    ]
+  },
+  {
+    "id": "det-set-8",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The archaeologists carefully catalogued every fragment of pottery before transporting the collection to the national museum.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a construction site on a city street where workers in orange vests and helmets are operating a crane, a supervisor is studying plans on a tablet, pedestrians are walking past a temporary fence, and a delivery truck is unloading steel beams."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some companies allow employees to work entirely from home, while others require them to be in the office every day. Which arrangement do you think produces better results, and why? Give specific reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "If you could have a conversation with any historical figure, who would you choose, and what would you most want to ask them?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a piece of advice someone once gave you that turned out to be valuable. Who gave it to you, and how did it affect your decisions?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about how social media has changed the way people form and maintain friendships. Do you think these changes have made relationships stronger or weaker overall? Explain your view with examples."
+      }
+    ]
+  },
+  {
+    "id": "det-set-9",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Unexpectedly high demand for the limited edition sneakers caused the retailer's website to crash within minutes.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a hotel reception area where a family with large suitcases is checking in, a businessman is arguing politely with the concierge, a porter is pushing a luggage trolley, and two tourists are studying a city map on a sofa."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people think tourists should try to adapt to local customs completely when they travel abroad, while others believe visitors should be free to behave as they do at home. What is your opinion? Explain with reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What qualities make someone a good leader, and can these qualities be learned or are people born with them?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a journey you took that did not go according to plan. What went wrong, and how did you deal with it?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Mass tourism brings money to many cities but also causes overcrowding, rising rents and damage to historic sites. Talk about the advantages and disadvantages of tourism for local communities and suggest how cities could manage it better."
+      }
+    ]
+  },
+  {
+    "id": "det-set-10",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Volunteers spent the entire weekend removing plastic waste from the riverbank and recording the types of litter found.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a recycling centre where residents are sorting glass, paper and plastic into large colour-coded containers, a worker in gloves is directing a car to a parking space, a child is helping his father carry boxes, and a forklift is moving a pallet of compressed cardboard."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that individuals can make a real difference to environmental problems through their own choices, while others think only governments and large companies can solve them. Which view do you hold, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Describe a habit you have that you would like to change. Why is it hard to change, and what steps could you take?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you changed your opinion about something important. What made you reconsider your original view?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether wealthy countries should be responsible for helping poorer countries deal with the effects of climate change. Give reasons for your position and consider the arguments on the other side."
+      }
+    ]
+  },
+  {
+    "id": "det-set-11",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The pharmaceutical company announced that its new treatment had shown promising results in early clinical trials.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a small neighbourhood gym where a personal trainer is guiding a middle-aged woman through a weightlifting exercise, two teenagers are running on treadmills, a man is stretching on a yoga mat, and a receptionist is handing out water bottles at the front desk."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people say that governments should tax unhealthy foods such as sugary drinks and fast food to improve public health. Do you agree or disagree with this idea? Give reasons and examples to support your answer."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "How important is it to you to have a regular daily routine? Explain how your routine, or lack of one, affects your life."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a period in your life when you felt particularly stressed. What caused the stress, and what helped you get through it?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about why rates of anxiety and loneliness seem to be increasing among young adults in many countries. What do you think are the main causes, and what could families, schools or communities do to help?"
+      }
+    ]
+  },
+  {
+    "id": "det-set-12",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Economists warned that the sudden rise in interest rates could make it considerably harder for first-time buyers.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a bank branch where a customer is speaking to an adviser at a desk covered in documents, an elderly couple are queuing at a counter, a security guard is standing near the entrance, and a young man is using a cash machine while looking at his phone."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some parents give their children a regular allowance to teach them how to manage money, while others believe children should earn money by doing chores. Which approach do you think is more effective, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What is the most valuable thing you own that has little or no financial value? Explain why it matters so much to you."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you saved up for something you really wanted. How long did it take, and was it worth the wait?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Many people now pay for almost everything with cards or mobile phones rather than cash. Talk about the benefits and risks of a cashless society and whether you think it would be a good thing for your country."
+      }
+    ]
+  },
+  {
+    "id": "det-set-13",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Despite repeated warnings from scientists, the coastal town continued to approve new housing developments near the shoreline.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a rooftop garden in the middle of a big city where several people are planting vegetables in raised beds, a woman is watering tomato plants, a group of office workers are eating lunch on benches, and tall skyscrapers are visible in the background."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that cities should ban private cars from their centres entirely, while others think this would harm businesses and residents. What is your position on this issue? Explain with reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What does the word 'home' mean to you? Is it a place, a group of people, or something else?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a neighbourhood or area you know well that has changed a lot over time. What changed, and how do you feel about those changes?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about the housing problems that young people face in many large cities today. Explain why housing has become so expensive and what you think governments or local authorities should do about it."
+      }
+    ]
+  },
+  {
+    "id": "det-set-14",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The orchestra rehearsed the complicated symphony for months before performing it to a sold-out audience in Vienna.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: an outdoor music festival where a band is performing on a brightly lit stage, a crowd is dancing and holding up phones, volunteers are handing out bottles of water, and a couple is sitting on a blanket near a food truck at the edge of the field."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people think that schools should spend more time teaching music and art, while others believe that subjects like mathematics and science are more important. Which view do you agree with, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Is there a song, piece of music or artwork that reminds you of a particular time in your life? Describe it and explain the memory connected to it."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a cultural event or celebration you attended that left a strong impression on you. What happened, and why do you still remember it?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether governments should use public money to support artists, museums and theatres. Explain the arguments for and against this, and give your own opinion."
+      }
+    ]
+  },
+  {
+    "id": "det-set-15",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Because the software update contained a serious security flaw, millions of users were advised to restart their devices immediately.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: an open-plan technology office where a team is gathered around a large screen during a video call, a developer wearing headphones is typing on two monitors, someone is writing diagrams on a whiteboard, and a dog is sleeping under one of the desks."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that artificial intelligence will create more jobs than it destroys, while others think it will lead to widespread unemployment. Which view do you find more convincing, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "How much time do you spend using your phone each day, and do you think this amount is healthy? Explain your answer."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a piece of technology that has made your life significantly easier or more difficult. How did it change the way you do things?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether children under the age of thirteen should be allowed to own smartphones. Discuss the possible benefits and harms, and explain what rules, if any, you think parents and schools should set."
+      }
+    ]
+  },
+  {
+    "id": "det-set-16",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The professor encouraged her students to question established theories rather than simply memorising facts for examinations.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a primary school classroom where a teacher is kneeling beside a pupil who is struggling with a worksheet, several children are building a model volcano at a table, a boy is raising his hand eagerly, and colourful posters cover the walls."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people think that homework is essential for helping students learn, while others argue that it causes unnecessary stress and should be abolished. What is your opinion? Give reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Who was the teacher who had the greatest influence on you, and what exactly did they do that made such a difference?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a subject or topic you found boring at first but later came to enjoy. What changed your attitude towards it?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Some people argue that exams and grades are the fairest way to judge students, while others believe they measure only a narrow range of abilities. Talk about the strengths and weaknesses of exam-based education and suggest how it could be improved."
+      }
+    ]
+  },
+  {
+    "id": "det-set-17",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Shoppers queued outside the bakery before sunrise, hoping to buy the famous pastries before they sold out.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a busy restaurant kitchen during dinner service where a head chef is shouting orders, two cooks are flipping food in pans over high flames, a waiter is collecting plates from a counter, and a young assistant is chopping vegetables at great speed."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people prefer to cook their own meals at home, while others prefer eating out or ordering takeaway food. Which do you prefer, and why? Support your answer with specific reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "How have the eating habits of people in your country changed compared with your grandparents' generation? Do you think these changes are positive?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you cooked or prepared something for other people. How did it go, and what did you learn from the experience?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about the problem of food waste in modern societies. Explain why so much food is wasted, who is responsible, and what practical steps could reduce the amount that is thrown away."
+      }
+    ]
+  },
+  {
+    "id": "det-set-18",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The negotiations between the two companies collapsed after neither side was willing to compromise on the final price.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a job fair inside a large exhibition hall where recruiters are standing behind company stands, a nervous graduate is handing over a CV, a group of students are reading brochures, and a man in a suit is giving a presentation to a small audience."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that it is better to stay with one employer for many years, while others think changing jobs regularly is the best way to advance a career. Which view do you agree with, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What would your ideal job look like? Describe the kind of work, the environment and the people you would work with."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you worked as part of a team that faced a serious problem. What was your role, and how did the team solve it?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether a four-day working week would be good for employees, businesses and the economy. Consider the possible benefits and drawbacks, and explain your own view."
+      }
+    ]
+  },
+  {
+    "id": "det-set-19",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Several rare species of migratory birds were spotted in the wetlands for the first time in over a decade.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a mountain hiking trail where a group of walkers with backpacks is resting near a waterfall, a guide is pointing at a distant peak, a woman is taking photographs, and a man is helping a child cross a narrow wooden bridge."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people think that zoos play an important role in protecting endangered animals, while others believe that keeping animals in captivity is wrong. What is your opinion? Give reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Describe a natural place you have visited that you found truly impressive. What made it so memorable?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about an outdoor activity you have tried for the first time. What was it like, and would you do it again?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about how the destruction of forests and natural habitats affects both wildlife and people. Explain the main causes and suggest what governments, businesses and individuals could do to protect these areas."
+      }
+    ]
+  },
+  {
+    "id": "det-set-20",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The documentary revealed how a small fishing village transformed itself into one of Europe's most popular holiday destinations.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a city library reading room where an elderly woman is helping a teenager use a computer, a student is asleep on a pile of books, a librarian is pushing a trolley between tall shelves, and a group of children is listening to a storyteller in the corner."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that printed books will eventually disappear because of e-books and audiobooks, while others think printed books will always survive. Which view do you agree with, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Is it more important to be honest or to be kind? Explain your view and describe a situation where the two might come into conflict."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a book, article or podcast that changed the way you think about a particular topic. What did you learn from it?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether people today have too much access to information. Explain how this affects the way people learn, make decisions and form opinions, and suggest how individuals can deal with information overload."
+      }
+    ]
+  },
+  {
+    "id": "det-set-21",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The city council reluctantly agreed to increase public transport fares after months of heated debate with residents.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a crowded bus station at rush hour where commuters are queuing at different platforms, a driver is checking tickets, a student is running to catch a departing bus, a street vendor is selling coffee, and an electronic board is showing several delays."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people think that public transport should be completely free for everyone, paid for by taxes, while others believe passengers should pay for what they use. Which approach do you think is better, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "If you had to describe your personality to a stranger using only three words, which words would you choose, and why?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you had to rely on the kindness of a stranger. What happened, and how did it make you feel?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about how the way people travel to work and school is likely to change over the next twenty years. Consider technology, the environment and city planning, and explain which changes you would welcome most."
+      }
+    ]
+  },
+  {
+    "id": "det-set-22",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Her remarkable ability to explain complicated scientific ideas in simple language made the lecture extremely popular.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a science laboratory at a university where researchers in white coats are examining samples under microscopes, one scientist is recording data on a laptop, a student is carefully pouring liquid into test tubes, and a professor is explaining something at a whiteboard."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that governments should invest heavily in space exploration, while others think the money should be spent on solving problems on Earth. Which view do you agree with, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What is a question about the world that you have always wondered about? Why does it interest you?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a mistake you made that taught you an important lesson. What happened, and how has it changed your behaviour since then?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about the role of scientific research in society. Should scientists be allowed to investigate anything they choose, or should there be limits on certain kinds of research? Explain your reasoning with examples."
+      }
+    ]
+  },
+  {
+    "id": "det-set-23",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Thousands of fans gathered in the main square to celebrate the national team's unexpected victory in the final.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a local football match on a Sunday morning where children in matching shirts are chasing the ball, parents are cheering from the sideline, a referee is blowing a whistle, and a coach is giving instructions to substitutes sitting on a bench."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that professional athletes are paid far too much money, while others think their high salaries are fully justified. What is your opinion? Give reasons and examples to support your view."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Do you think competition brings out the best or the worst in people? Explain your answer with examples from your own experience."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a sport or game you played when you were younger. What did you enjoy about it, and what did it teach you?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether hosting major international sporting events, such as the Olympics, benefits the host country. Discuss the economic, social and environmental effects, and give your own conclusion."
+      }
+    ]
+  },
+  {
+    "id": "det-set-24",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Although the apartment was small and noisy, its location near the university made it highly desirable among students.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a moving day scene outside an apartment building where two friends are carrying a sofa through the doorway, a woman is directing them while holding a list, boxes are stacked on the pavement, and a curious neighbour is watching from a balcony."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some young adults choose to live with their parents for as long as possible, while others prefer to move out as soon as they can. Which choice do you think is wiser, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "How do you usually make important decisions? Do you rely more on careful analysis or on your instincts, and why?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you had to share a living space with other people. What were the advantages and challenges of living that way?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about how family structures and roles have changed in your country over recent decades. Explain what has caused these changes and whether you think they have been good for children and parents."
+      }
+    ]
+  },
+  {
+    "id": "det-set-25",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The volunteers translated the emergency instructions into eleven languages so that every resident could understand them clearly.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a community centre where volunteers are serving hot meals to a long queue of people, an older man is playing chess with a teenager, a woman is sorting donated clothes into piles, and a noticeboard is covered in leaflets about local events."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that secondary school students should be required to do volunteer work in their communities, while others think it should remain optional. What is your view, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What is one thing that you believe everyone in society owes to the people around them? Explain your answer."
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you helped someone, or someone helped you, in a way that made a real difference. What happened?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about the growing gap between rich and poor people in many countries. Explain why you think inequality is increasing and what governments, businesses or individuals could do to reduce it."
+      }
+    ]
+  },
+  {
+    "id": "det-set-26",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Learning a second language as an adult requires patience, regular practice and a willingness to make embarrassing mistakes.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: an airport departure hall where travellers are queuing at check-in desks, a family is weighing an overfilled suitcase, a pilot and cabin crew are walking past with their bags, and a young man is sleeping across several seats near the window."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people think that learning a foreign language is becoming less necessary because translation apps are so advanced. Do you agree or disagree? Give reasons and examples to support your answer."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "Think about a culture different from your own. What is one custom or value from that culture that you particularly admire, and why?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you experienced a misunderstanding because of a language or cultural difference. What happened, and how was it resolved?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about the advantages and disadvantages of studying abroad for a degree. Consider academic, personal and financial factors, and explain whether you would recommend it to a friend."
+      }
+    ]
+  },
+  {
+    "id": "det-set-27",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The startup's founders admitted that their first product failed because they had never asked customers what they wanted.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a weekend craft market in an old warehouse where a potter is demonstrating how to shape a bowl, customers are examining handmade jewellery, a man is paying for a painting with his phone, and a toddler is pulling at her mother's sleeve near a cake stall."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people prefer to buy products from small local businesses even when they are more expensive, while others always choose the cheapest option. Which approach do you follow, and why?"
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "If you started your own business, what would it be, and what do you think would be the biggest challenge in making it successful?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you were disappointed with a product or service you paid for. What happened, and what did you do about it?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about how online shopping has affected traditional high streets and town centres. Explain the effects on businesses, workers and communities, and suggest what could be done to keep town centres lively."
+      }
+    ]
+  },
+  {
+    "id": "det-set-28",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Medical researchers believe that regular sleep may be just as important for long-term health as diet and exercise.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a pharmacy where a pharmacist is explaining instructions to an elderly customer, a young mother with a pushchair is choosing cold medicine from a shelf, an assistant is restocking vitamins, and a man is waiting impatiently while checking his watch."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that doctors should spend more time teaching patients how to prevent illness rather than simply treating it. Do you agree or disagree? Give reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What do you think makes a person truly happy? Is happiness something people can choose, or does it depend on circumstances?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a time you made a deliberate change to improve your health or wellbeing. What did you change, and what were the results?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether healthcare should be provided free by the government for everyone or paid for privately by individuals. Discuss the advantages and disadvantages of each system and give your own opinion."
+      }
+    ]
+  },
+  {
+    "id": "det-set-29",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'The ancient manuscript, discovered in a monastery library, contained detailed observations of the stars made centuries ago.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a wedding reception in a large garden where guests are sitting at long decorated tables, a speaker is giving a toast into a microphone, a photographer is directing a group photo, and children are running between the tables with balloons."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that traditional ceremonies such as weddings have become far too expensive and should be simplified. What is your opinion? Give reasons and examples to support your view."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "How important are family traditions to you, and which one would you most like to continue in the future?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about an important celebration in your family or community. How was it prepared, and what role did you play?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about whether globalisation is causing local cultures and traditions to disappear. Give examples, explain whether you think this is a serious problem, and suggest how cultural heritage could be protected."
+      }
+    ]
+  },
+  {
+    "id": "det-set-30",
+    "prompts": [
+      {
+        "label": "Read aloud",
+        "text": "Read this sentence aloud: 'Following the storm, emergency crews worked through the night to restore electricity to thousands of isolated homes.'"
+      },
+      {
+        "label": "Speak about the photo",
+        "text": "Describe this scene aloud for about 90 seconds: a busy street after a sudden rainstorm where pedestrians are sheltering under shop awnings, a cyclist is splashing through a puddle, a taxi driver is helping a passenger into the car, and a shopkeeper is sweeping water away from his doorway."
+      },
+      {
+        "label": "Read, then speak",
+        "text": "Some people believe that cities should invest heavily in protecting themselves against extreme weather, even if it means raising taxes. Do you agree or disagree with this view? Explain with reasons and examples."
+      },
+      {
+        "label": "Listen, then speak",
+        "text": "What is something you have achieved that other people may not know about? Why are you proud of it?"
+      },
+      {
+        "label": "Interactive speaking",
+        "text": "Tell me about a situation where you had to stay calm during an emergency or unexpected crisis. What happened, and how did you react?"
+      },
+      {
+        "label": "Speaking sample",
+        "text": "Talk about how well prepared you think your society is for future challenges such as pandemics, natural disasters or energy shortages. Explain what weaknesses exist and what should be done to improve preparedness."
+      }
+    ]
+  }
+]

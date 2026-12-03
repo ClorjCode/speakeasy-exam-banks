@@ -1,0 +1,818 @@
+[
+  {
+    "id": "toefl-set-7",
+    "theme": "Volunteering",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The volunteer fair starts at noon in the student center.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students who sign up today will receive an email with their placement details.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Please remember that all volunteers must complete a short safety training session before their first shift.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Have you ever volunteered your time for an organization or cause? Tell me about what you did and how it went."
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people prefer to volunteer regularly for one organization, while others prefer occasional one-day events for different causes. Which do you prefer, and why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How is volunteering different from doing a paid internship in terms of what a young person can learn from it?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some schools now require students to complete volunteer hours before they can graduate. Do you think this is a good policy? Explain your view."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-8",
+    "theme": "Online and in-person learning",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The lecture recording will be posted online by tomorrow morning.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'If you cannot attend in person, join the seminar through the video link.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students in the hybrid course should check the online schedule each week for room changes.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about an online course or class you have taken. What was the experience like for you?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "If you could choose, would you rather take a difficult science course online or in a classroom? Explain your reasons."
+      },
+      {
+        "label": "Take an interview",
+        "text": "In what ways do online courses demand different skills from students compared with traditional classes?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some educators believe that most university courses will be taught online in the future. Do you think this would be a positive or negative change for higher education?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-9",
+    "theme": "Green spaces in cities",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The campus garden is open to all students on weekends.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Anyone interested in planting trees this Saturday should meet outside the biology building.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The lawn near the library will be closed for two weeks while new grass is planted.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How often do you spend time in parks or other green spaces? Describe one that you particularly like."
+      },
+      {
+        "label": "Take an interview",
+        "text": "If your city had a vacant piece of land, would you rather see it turned into a park or into affordable housing? Why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How does living near green spaces affect people's daily lives compared with living in an area that has none?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people argue that city governments should require every new building to include gardens or green roofs. Do you agree with this idea? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-10",
+    "theme": "Working while studying",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The campus job board is updated every Monday afternoon.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students working in the dining hall must clock in at least five minutes early.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'To apply for a research assistant position, please submit your resume to the department office.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Have you ever had a part-time job, or would you like one? Tell me about it."
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you prefer a part-time job related to your field of study or one that pays more but is unrelated? Explain your choice."
+      },
+      {
+        "label": "Take an interview",
+        "text": "What are the main advantages and disadvantages of working while you are still a full-time student?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people believe universities should limit how many hours students can work so they can focus on their studies. What is your opinion?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-11",
+    "theme": "Sleep and student health",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The health center offers free workshops on sleep this month.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Please keep noise to a minimum in the residence halls after eleven at night.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students who feel overwhelmed during exam season can visit the wellness office for confidential support.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Describe your typical sleep routine during a busy week. Do you think you get enough rest?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some students stay up late to study, while others wake up early. Which approach do you think works better, and why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How does a lack of sleep affect a person's performance at school or work compared with other unhealthy habits?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some experts suggest that schools and universities should start classes later in the morning to protect students' health. Do you support this idea? Explain."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-12",
+    "theme": "Advertising",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Posters for campus events must be approved by student services.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Student organizations may advertise their meetings on the digital screens in the lobby.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Commercial advertisements are not permitted on bulletin boards inside academic buildings or residence halls.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Think of an advertisement you remember well. What was it for, and why did it stay in your memory?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Do you pay more attention to advertisements you see online or to ones you see in public places like streets and stations? Why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How has advertising changed since social media influencers began promoting products, compared with traditional television commercials?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people believe that advertising aimed at children should be banned completely. Do you agree? Support your opinion with reasons."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-13",
+    "theme": "Tourism",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The international office is hosting a travel information session today.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students planning to travel during the break should register their trip with the university.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Applications for the summer field trip to the coastal research station are due in February.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about a place you have visited as a tourist. What did you enjoy most about it?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "When you travel, do you prefer to follow a guided tour or explore a place independently? Explain why."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How do the effects of tourism on a small town differ from its effects on a large city?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some popular destinations now charge tourists extra fees or limit the number of visitors. Do you think this is a fair way to protect these places? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-14",
+    "theme": "Artificial intelligence in education",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The writing center now offers help with research citations.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Before using any digital tools on assignments, please read your instructor's policy carefully.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The library will host a panel on artificial intelligence and academic honesty next Thursday afternoon.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Have you ever used an AI tool to help you study or complete a task? Describe how you used it."
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you rather get feedback on your writing from an AI tool or from a classmate? Explain your preference."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How might learning a subject with the help of AI be different from learning it from a human teacher?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some universities have banned AI tools in assignments, while others encourage students to use them. Which approach do you think is better, and why?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-15",
+    "theme": "Museums and cultural heritage",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students can visit the campus art gallery free of charge.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The history department is organizing a group visit to the national museum next month.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Visitors to the special exhibition may not take photographs because several items are extremely fragile.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Describe a museum, historical site, or exhibition you have visited. What made it memorable or disappointing?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you prefer to explore a museum in person or through a detailed virtual tour online? Why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How is learning about history in a museum different from learning about it in a classroom or from books?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people believe that governments should spend more money preserving old buildings, while others think the money should go to modern needs. What is your view?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-16",
+    "theme": "Food and campus dining",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The dining hall will close early on Friday evening.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students with food allergies should speak to the kitchen staff before ordering their meals.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'To reduce waste, the cafeteria no longer provides disposable cups, so please bring your own.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about your eating habits during a typical school or work day. Do you usually cook or eat out?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you prefer a meal plan with fixed meals every day or the freedom to buy food wherever you like? Explain why."
+      },
+      {
+        "label": "Take an interview",
+        "text": "Why do you think people waste so much food, and how does food waste at home compare with waste in restaurants or cafeterias?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people think governments should tax unhealthy foods such as sugary drinks to improve public health. Do you agree with this approach?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-17",
+    "theme": "Remote work",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The career center has extended its opening hours this week.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Several companies attending the career fair are offering fully remote internship positions this summer.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students interviewing online should test their camera and microphone at least one full hour beforehand.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Have you, or has someone you know, worked or studied from home for a long period? What was it like?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "If you were offered the same job either fully remote or fully in the office, which would you choose, and why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How does working from home change the way colleagues communicate and build relationships compared with working in an office?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people predict that remote work will cause city centers to empty out over time. Do you think this is likely, and would it be a good or bad thing?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-18",
+    "theme": "Sports and competition",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The fitness center will reopen after renovations next Monday.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Tryouts for the soccer team will be held on the north field this afternoon.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Spectators at tonight's basketball game should arrive early because seating in the gymnasium is limited.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about a sport or physical activity you enjoy, either playing or watching. Why do you like it?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Do you prefer team sports or individual sports? Explain your preference with examples."
+      },
+      {
+        "label": "Take an interview",
+        "text": "What can young people learn from competitive sports that they might not learn from non-competitive physical activities?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people believe professional athletes are paid far too much compared with workers like nurses and teachers. What is your opinion on this issue?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-19",
+    "theme": "Libraries in the digital age",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The library will be open twenty-four hours during finals week.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Books borrowed from the main library must be returned within three weeks of checkout.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students needing a quiet place to study can reserve a private room on the third floor.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How often do you use a library, either in person or online? Describe what you usually use it for."
+      },
+      {
+        "label": "Take an interview",
+        "text": "When doing research, do you prefer printed books or digital sources? Explain your reasons."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How has the role of public libraries changed now that so much information is available on the internet?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some cities have reduced funding for public libraries because fewer people borrow books. Do you think this is a reasonable decision? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-20",
+    "theme": "Public speaking",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The debate club meets every Wednesday in room two hundred.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'All students in the communications course must give a short presentation before the midterm.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'If you feel nervous about presenting, the learning center offers practice sessions with personal feedback.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about a time you had to speak in front of a group. How did you feel, and how did it go?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you rather give a presentation alone or as part of a group? Explain why."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How is speaking to a large audience different from speaking to a small group of people you know well?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some educators believe that public speaking should be a required subject in every school. Do you agree? Explain your opinion."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-21",
+    "theme": "Fashion and consumer habits",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The secondhand clothing sale begins at ten in the gym.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students can donate gently used clothes in the collection bins located in each residence hall.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'All money raised from this week's clothing swap will go to a local charity supporting families.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How do you usually decide what clothes to buy? Tell me about your shopping habits."
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you prefer to own a few expensive, high-quality items or many inexpensive ones? Explain your reasons."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How does buying secondhand clothing compare with buying new clothing in terms of its benefits and drawbacks?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people believe that clothing companies should be held responsible for the environmental damage caused by fast fashion. Do you agree? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-22",
+    "theme": "Learning languages",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The language exchange program is looking for new participants.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Conversation groups for Spanish and Mandarin meet every Tuesday evening in the student lounge.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students hoping to skip the language requirement must take a placement exam before the semester begins.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about your experience learning a language other than your first language. What has been most difficult?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Do you think it is better to learn a language through formal classes or by living in a country where it is spoken? Why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How does learning a language as a child differ from learning one as an adult?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people believe that translation technology will soon make learning foreign languages unnecessary. Do you agree with this view? Explain."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-23",
+    "theme": "Arts in education",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The student orchestra will perform in the main hall tonight.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Tickets for the spring theater production are available at the box office until Friday.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students who want to display artwork in the annual exhibition must apply by next Wednesday.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Did you take art, music, or drama classes at school? Tell me about your experience with them."
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you rather spend your free time creating art or enjoying art made by others, such as films and concerts? Why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How do the skills students gain from arts subjects compare with the skills they gain from science and math?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "When school budgets are cut, arts programs are often the first to be reduced. Do you think this is the right decision? Explain your view."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-24",
+    "theme": "Smartphones and attention",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Please turn off your phones before the exam begins.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students are reminded that mobile devices may not be used in the reading room.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The psychology department is seeking volunteers for a two-week study on smartphone use and concentration.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How much time do you spend on your phone each day, and what do you mainly use it for?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "If you could choose, would you prefer classes where phones are completely banned or classes where they can be used freely? Why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How has the constant use of smartphones changed the way people interact in person, compared with the past?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some schools have banned smartphones for the entire school day. Do you think governments should make this a national rule? Support your opinion."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-25",
+    "theme": "Science and space exploration",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The planetarium show begins every evening at eight o'clock.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students interested in astronomy can join the observatory's night viewing sessions this semester.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Because of cloudy weather, tonight's telescope viewing has been moved to Thursday at the same time.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about a scientific discovery or invention that you find especially interesting. Why does it interest you?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "If you had the opportunity to travel to space, would you take it? Explain why or why not."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How do the benefits of exploring space compare with the benefits of exploring the deep ocean here on Earth?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people argue that governments should spend money on solving problems on Earth instead of on space exploration. What is your position?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-26",
+    "theme": "Housing and roommates",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Housing applications for next year are now open online.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students who wish to change roommates should contact the housing office by Friday.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Maintenance staff will inspect the fire alarms in the east residence hall on Monday morning.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Describe the place where you live now. What do you like or dislike about it?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you prefer to live alone or share a home with roommates while you study? Explain your reasons."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How is living in student housing on campus different from renting an apartment off campus?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "In many cities, housing has become too expensive for young people. What do you think governments or universities should do about this problem?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-27",
+    "theme": "Saving energy",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Please switch off the lights when leaving the classroom.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The university plans to install solar panels on several buildings over the summer.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'To save energy, heating in academic buildings will be lowered by two degrees during winter break.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "What do you personally do to save energy or reduce your environmental impact at home?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you be willing to pay higher prices for electricity if it came entirely from renewable sources? Why or why not?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Who do you think has more power to reduce energy use: individual households or large companies? Explain."
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people believe that governments should ban new gasoline cars within the next ten years. Do you think this is a realistic goal? Explain your view."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-28",
+    "theme": "Gap years",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The admissions office answers questions about deferred enrollment.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students considering a year off should meet with their academic advisor first.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Anyone planning a leave of absence next semester must return the official form to the registrar.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Have you, or has someone you know, taken a break from education before continuing? Tell me about it."
+      },
+      {
+        "label": "Take an interview",
+        "text": "If you had a free year before starting university or a new job, how would you spend it, and why?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "How might a student who takes a gap year compare with one who goes straight to university in terms of maturity and motivation?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people think gap years are only possible for wealthy students and increase inequality. Do you agree? Explain your reasoning."
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-29",
+    "theme": "Online shopping and local businesses",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The campus bookstore is offering discounts on school supplies.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Packages delivered to the residence halls can be collected from the mail room after four.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'On Saturday, the student union will host a market where local businesses sell food and crafts.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Describe a local shop or business in your area that you like. Why do you go there?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Do you prefer to shop online or in physical stores for things like clothes and electronics? Explain why."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How has the growth of online shopping affected small local businesses compared with large retail chains?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Some people think the government should support small local shops with tax benefits to protect them from large online retailers. Do you agree? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "toefl-set-30",
+    "theme": "Generations and aging",
+    "prompts": [
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The alumni reunion will take place on campus this weekend.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'Students can earn course credit by helping older adults at the community center.'"
+      },
+      {
+        "label": "Listen and repeat",
+        "text": "Repeat this sentence: 'The sociology department invites everyone to a lecture on how aging populations are changing family life.'"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Tell me about an older person in your life, such as a grandparent or neighbor. What have you learned from spending time with them?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "Would you rather work on a team with people your own age or with people of many different ages? Explain why."
+      },
+      {
+        "label": "Take an interview",
+        "text": "How do young people and older people differ in the way they use technology, and why do you think these differences exist?"
+      },
+      {
+        "label": "Take an interview",
+        "text": "In many countries, the population is getting older. What challenges do you think this creates for society, and how should they be addressed?"
+      }
+    ]
+  }
+]

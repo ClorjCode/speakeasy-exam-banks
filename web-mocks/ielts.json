@@ -1,0 +1,377 @@
+[
+  {
+    "id": "ielts-set-good-at-job",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about getting around. How do you usually travel to work or college, and how long does it take?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Would you say public transport in your area is good enough? Why or why not?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe someone you know who is very good at their job. You should say: who this person is, what their job involves, how you know about their work, and explain what makes them so good at it. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Is talent or hard work more important for success in a career? Why?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Some jobs are essential to society but poorly paid. Why do you think this happens, and should it change?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-building",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about mornings. Are you a morning person, or do you prefer the evenings?"
+      },
+      {
+        "label": "Part 1",
+        "text": "What is the first thing you do after you wake up, and why?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a building you find interesting. You should say: where it is, what it looks like, what it is used for, and explain why you find it interesting. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Should governments spend public money on preserving old buildings, or is it better to replace them with modern ones?"
+      },
+      {
+        "label": "Part 3",
+        "text": "How does the design of a city affect the way people who live there feel and behave?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-app",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about shopping. Do you prefer shopping in person or online? Why?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Is there a shop in your area that you particularly like? What is it like?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe an app or website that you find useful. You should say: what it is, how you found out about it, what you use it for, and explain why it is so useful to you. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Some people say technology companies know too much about their users. How far do you agree?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Do you think people's growing dependence on apps is making them less able to solve problems on their own?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-helped-someone",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about neighbours. How well do you know your neighbours?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Do you think it is important to get on well with the people who live near you? Why?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a time when you helped someone who was in difficulty. You should say: who you helped, what the problem was, what you did, and explain how you felt afterwards. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Why are some people more willing than others to help strangers?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Should volunteering be a compulsory part of education? What would be the advantages and disadvantages?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-waiting",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about punctuality. Are you usually on time for appointments?"
+      },
+      {
+        "label": "Part 1",
+        "text": "How do you feel when other people keep you waiting?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a time when you had to wait a long time for something. You should say: what you were waiting for, where you were, how long you waited, and explain how you felt while you were waiting. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Do you think people today are less patient than previous generations? What might explain this?"
+      },
+      {
+        "label": "Part 3",
+        "text": "In what situations is it worth waiting for something rather than having it immediately?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-advice",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about sleep. How many hours do you usually sleep, and is that enough for you?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Do you ever take a nap during the day? Why or why not?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a piece of good advice someone gave you. You should say: who gave you the advice, what the advice was, what situation you were in, and explain how it helped you. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Why do some people find it difficult to accept advice, even when it is good?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Are older people always the best source of advice, or can younger people sometimes advise them? Why?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-sports-event",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about sport. Did you play any sports when you were at school?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Which sports are most popular in your country, and why do you think that is?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a sporting event or competition that you watched or took part in. You should say: what the event was, where and when it took place, who was involved, and explain why it was memorable for you. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Professional athletes are often paid enormous salaries. Do you think this is justified?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Is hosting a major international sporting event good for a country? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-future-trip",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about maps and directions. Do you have a good sense of direction?"
+      },
+      {
+        "label": "Part 1",
+        "text": "When you go somewhere new, do you prefer to use a map on your phone or ask people for directions?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a place you would like to visit in the future. You should say: where it is, how you first heard about it, what you would do there, and explain why you want to go there. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Is it better to experience other countries in person, or can we learn just as much from documentaries and the internet?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Should popular tourist destinations limit the number of visitors they receive? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-changed-mind",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about colours. What is your favourite colour, and has it always been your favourite?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Do you think colours can affect people's mood? In what way?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a time when you changed your opinion about something. You should say: what your original opinion was, what made you change it, what you think now, and explain how you feel about having changed your mind. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Why do people sometimes refuse to change their opinions even when presented with clear evidence?"
+      },
+      {
+        "label": "Part 3",
+        "text": "How much influence do you think the media has on the opinions people hold?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-made-yourself",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about handwriting. Do you write by hand much these days?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Do you think children should still be taught to write neatly by hand? Why?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe something you made yourself. You should say: what you made, how you made it, how long it took, and explain how you felt about the finished result. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Why do some people still prefer handmade products when factory-made goods are cheaper?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Do you think traditional crafts will disappear in the future? Why or why not?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-teamwork",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about animals. Do you have a pet, or would you like to have one?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Are pets popular in your country? Why do you think that is?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a time when you worked successfully as part of a team. You should say: what the task was, who was in the team, what your role was, and explain why the team was successful. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "What are the most important qualities of a good leader?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Some people argue that schools focus too much on individual performance rather than cooperation. Do you agree?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-museum",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about history. Did you enjoy studying history at school?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Is there a period of history you would like to know more about? Why?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a museum or gallery you have visited. You should say: where it is, what you saw there, who you went with, and explain what you thought of the visit. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Should museums be free for everyone to enter? Why or why not?"
+      },
+      {
+        "label": "Part 3",
+        "text": "How might museums need to change in order to attract younger visitors in the future?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-news-story",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about the news. How do you usually find out what is happening in the world?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Do you prefer local news or international news? Why?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a news story that caught your attention recently. You should say: what the story was about, where you saw or heard it, why it interested you, and explain how you felt about it. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Why do you think negative news seems to receive more attention than positive news?"
+      },
+      {
+        "label": "Part 3",
+        "text": "How can ordinary people tell the difference between reliable information and false information online?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-photograph",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about photographs. Do you like taking photos? What do you usually photograph?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Do you prefer to keep photos on your phone or print them out? Why?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a photograph that means a lot to you. You should say: what the photograph shows, who took it, when it was taken, and explain why it is meaningful to you. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Now that almost everyone carries a camera, do you think photographs have become less special?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Some people say we are so busy recording experiences that we fail to enjoy them. How far do you agree?"
+      }
+    ]
+  },
+  {
+    "id": "ielts-set-habit",
+    "prompts": [
+      {
+        "label": "Part 1",
+        "text": "Let's talk about plants. Do you have any plants at home?"
+      },
+      {
+        "label": "Part 1",
+        "text": "Did you ever grow anything when you were a child?"
+      },
+      {
+        "label": "Part 2",
+        "text": "Describe a good habit you would like to develop. You should say: what the habit is, why you have not developed it yet, how you plan to start, and explain how it would improve your life. You have one minute to prepare, then speak for one to two minutes."
+      },
+      {
+        "label": "Part 3",
+        "text": "Why do you think so many people find it hard to break bad habits?"
+      },
+      {
+        "label": "Part 3",
+        "text": "Should governments try to change people's habits, for example by taxing unhealthy food? Why or why not?"
+      }
+    ]
+  }
+]

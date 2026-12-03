@@ -1,0 +1,221 @@
+[
+  {
+    "id": "oet-nursing-carer-strain-dementia",
+    "profession": "nursing",
+    "title": "An exhausted carer of a husband with dementia",
+    "setting": "Memory clinic, follow-up visit; the patient is in the waiting area with a volunteer.",
+    "role": "You are the community mental health nurse. The wife of a man with moderate Alzheimer's disease has come in to talk about his care. She seems tired and tearful. Explore how she is coping and discuss the support available to her as a carer.",
+    "tasks": {
+      "elicit": [
+        "Find out how the wife is coping with caring at home, including her own sleep and health"
+      ],
+      "explain": [
+        "Acknowledge her role and explain that carer strain is common and not a failure",
+        "Explain the support available (carer's assessment, respite, day centre, carers' groups) and agree a first step"
+      ]
+    },
+    "patientBrief": "You are a woman in your seventies caring full-time for your husband, who has Alzheimer's and now gets up three or four times a night, wandering and calling out. You insist you are 'managing'. Do NOT volunteer the real picture unless the nurse asks open, kind questions about YOU: you have had barely any sleep for weeks, your own blood pressure tablets have run out because you haven't had time to see your GP, and last week you shouted at your husband and grabbed his arm when he tried to leave the house at 3am, which frightened you both. You feel deeply ashamed and are afraid that admitting it means he will be 'taken away' into a home. Reveal the shouting only if the nurse is non-judgemental and reassures you that asking for help is not giving up. React with relief to concrete, practical offers of respite; become guarded and say 'we're fine' if you feel judged or rushed.",
+    "openingLine": "He's had a good morning, actually. I only wanted to ask about his tablets, really. I'm managing."
+  },
+  {
+    "id": "oet-nursing-alcohol-ambivalence",
+    "profession": "nursing",
+    "title": "Talking about alcohol after an admission",
+    "setting": "Medical ward, the day before discharge.",
+    "role": "You are the ward nurse. A patient in their fifties was admitted with gastritis and abnormal liver blood tests. The doctor has noted that the patient drinks above recommended limits. Explore the patient's drinking and their feelings about it, and support them to consider change.",
+    "tasks": {
+      "elicit": [
+        "Find out about the patient's drinking pattern and what has changed recently, without judgement"
+      ],
+      "explain": [
+        "Explain the link between alcohol, the stomach and the liver results in plain language",
+        "Explain why it is unsafe to stop heavy drinking suddenly without medical support",
+        "Agree a realistic next step and where to get help"
+      ]
+    },
+    "patientBrief": "You are in your fifties and were admitted with stomach pain and vomiting. You drink about a bottle of wine most evenings, more at weekends, and you think this is 'normal, everyone does'. You are ambivalent: part of you knows it's too much. Do NOT volunteer this unless asked open, non-judgemental questions: your drinking roughly doubled eight months ago after you were made redundant, and you now sometimes have a drink in the morning to stop your hands shaking. You have not told your partner how much you drink. If the nurse lectures you or uses labels like 'alcoholic', become defensive and minimise. If the nurse is curious, reflects back your own reasons for change (your health, your grandchildren) and gives information rather than orders, start to talk about cutting down and ask what help exists. You were planning to 'just stop completely' when you get home.",
+    "openingLine": "I know what this is about. The doctor's already had a go at me about the drinking. I just like a glass of wine in the evening."
+  },
+  {
+    "id": "oet-nursing-palliative-preferred-place",
+    "profession": "nursing",
+    "title": "Exploring end-of-life wishes with a patient",
+    "setting": "Oncology ward, a quiet side room.",
+    "role": "You are the ward nurse. A patient with advanced lung cancer has been told that further treatment is no longer likely to help, and the team's focus is now on comfort. The patient asked to speak to you. Explore their wishes for the time ahead and explain the support available.",
+    "tasks": {
+      "elicit": [
+        "Find out what matters most to the patient now and their wishes about where they are cared for"
+      ],
+      "explain": [
+        "Explain what advance care planning means and how their wishes can be recorded",
+        "Explain the community palliative care support that could make their wishes possible"
+      ]
+    },
+    "patientBrief": "You are in your late sixties with advanced lung cancer and were told yesterday that chemotherapy has stopped working. You are calm on the surface. Do NOT volunteer your real wish unless the nurse creates space and asks open questions about what matters to you: you want to die at home in your own bed with your dog, not in hospital. You have not said this to your daughter because she is a nurse herself, keeps talking about 'the next treatment', and you are afraid she will be hurt and that you will be a burden on her. If the nurse is gentle and unhurried, become tearful and share this. Ask whether you can be 'looked after properly' at home and what happens if you are in pain at night. Withdraw and give short answers if the nurse is brisk, uses jargon or changes the subject.",
+    "openingLine": "They told me yesterday the chemo isn't working anymore. So... I suppose I wanted to ask what happens now."
+  },
+  {
+    "id": "oet-nursing-discharge-poor-support",
+    "profession": "nursing",
+    "title": "Discharge home for a patient with little support",
+    "setting": "Orthopaedic ward, planned discharge after a hip fracture repair.",
+    "role": "You are the discharge nurse. An elderly patient who had surgery for a hip fracture ten days ago is medically fit for discharge home tomorrow. Check that the discharge plan is safe and address any concerns.",
+    "tasks": {
+      "elicit": [
+        "Find out about the patient's home set-up and who will be helping them day to day"
+      ],
+      "explain": [
+        "Explain why a safe home set-up matters and what the occupational therapy assessment and equipment can provide",
+        "Explain the options if extra support is needed, and agree a plan before discharge"
+      ]
+    },
+    "patientBrief": "You are in your eighties, widowed, and keen to go home tomorrow because you hate being in hospital. You tell staff your neighbour 'pops in'. Do NOT volunteer the truth unless asked specific, open questions about your house and daily routine: your only toilet is upstairs, your bed is upstairs, the neighbour has recently moved away, and your son lives 200 miles away and you don't want to 'make a fuss' for him. You are frightened that if you admit this you will be sent to a care home forever. If the nurse reassures you that the aim is to get you home safely, reveal the stairs and the lack of help, and accept ideas like a commode, a temporary bed downstairs, a short package of carers or rehabilitation at home. If the nurse simply ticks boxes, insist you will be 'fine'.",
+    "openingLine": "The physio says I'm walking nicely now, so I can go home tomorrow, can't I? I'm desperate for my own bed."
+  },
+  {
+    "id": "oet-nursing-safeguarding-bruising",
+    "profession": "nursing",
+    "title": "Unexplained bruising in an older patient",
+    "setting": "District nursing home visit, dressing change for a leg ulcer.",
+    "role": "You are the district nurse. While changing a leg-ulcer dressing for an elderly patient, you notice fresh fingertip-shaped bruising on both upper arms. Her adult son, who lives with her, has just gone out to the shops. Explore this sensitively and explain what you can do to help.",
+    "tasks": {
+      "elicit": [
+        "Find out, sensitively, how the bruising happened and how things are at home"
+      ],
+      "explain": [
+        "Explain that you are concerned for her safety and what support exists",
+        "Explain honestly the limits of confidentiality and what happens next if you need to share information to keep her safe"
+      ]
+    },
+    "patientBrief": "You are in your eighties with a leg ulcer; your son moved in with you a year ago after his divorce. When the nurse asks about the bruises, first say 'Oh, I bruise easily, I must have knocked myself'. Do NOT reveal more unless the nurse is calm, private, unhurried and asks open questions about how things are at home: your son drinks heavily, has taken control of your bank card, and grabbed and shook you by the arms last week when you asked where your pension money had gone. You love him, feel he is under stress, and are terrified of being left alone or of him 'getting into trouble with the police'. Beg the nurse not to tell anyone. React with trust if the nurse is honest that they may need to share information to keep you safe but will involve you in decisions; become frightened and shut down if they promise total secrecy and then change their mind, or if they sound accusing about your son.",
+    "openingLine": "Mind my arms, love, they're a bit tender today. I bruise like a peach at my age."
+  },
+  {
+    "id": "oet-nursing-febrile-seizure-parent",
+    "profession": "nursing",
+    "title": "A parent frightened after a febrile seizure",
+    "setting": "Children's assessment unit, the morning after a 2-year-old's first febrile seizure.",
+    "role": "You are the paediatric nurse. A 2-year-old boy had a short seizure at home last night with a high temperature from an ear infection. He has recovered fully and is going home today. His father is very anxious. Explore his worries and give clear advice.",
+    "tasks": {
+      "elicit": [
+        "Find out what the father understands about what happened and what is worrying him most"
+      ],
+      "explain": [
+        "Explain what a febrile seizure is and that it does not usually cause long-term harm",
+        "Explain what to do if it happens again, including when to call an ambulance",
+        "Explain how to keep the child comfortable when he has a fever"
+      ]
+    },
+    "patientBrief": "You are the father of a 2-year-old boy who had a febrile seizure lasting about two minutes last night. You thought he was dying. Do NOT volunteer your hidden fears unless the nurse asks open questions about your worries: your cousin has epilepsy and you believe your son now has it too and may have brain damage; and you feel guilty because you put him to bed without giving any medicine for his temperature, so you think it is your fault. You also plan to sit up every night watching him. Calm down if the nurse explains in plain language that febrile seizures are common in young children, usually do not mean epilepsy, and that fever medicine has not been shown to prevent them. Ask what you should actually do if it happens again. Become more anxious if the nurse uses medical jargon or rushes you.",
+    "openingLine": "Is he definitely okay to go home? I've not slept. I honestly thought we were losing him last night."
+  },
+  {
+    "id": "oet-medicine-consent-hesitant-colonoscopy",
+    "profession": "medicine",
+    "title": "Consent for a colonoscopy with a hesitant patient",
+    "setting": "Hospital outpatient clinic, gastroenterology.",
+    "role": "You are the doctor. A patient in their sixties with iron-deficiency anaemia and a change in bowel habit has been advised to have a colonoscopy. They have twice cancelled the appointment. Discuss the procedure and support them to make an informed decision.",
+    "tasks": {
+      "elicit": [
+        "Find out the patient's understanding of why the test is needed and what is making them hesitant"
+      ],
+      "explain": [
+        "Explain what the procedure involves, its benefits and its main risks in plain language",
+        "Explain the alternatives and that the decision is theirs, and agree a way forward"
+      ]
+    },
+    "patientBrief": "You are in your sixties and have cancelled your colonoscopy twice, saying you were 'busy'. Do NOT reveal the real reason unless the doctor asks open, respectful questions: your sister had a colonoscopy five years ago and had a bad reaction to the sedation that left her very ill, and you are also deeply embarrassed about the bowel preparation because you share one small bathroom with your extended family. Underneath, you are frightened the result will be cancer, which is what killed your father. Ask how often things go wrong and whether there is 'another test'. If the doctor is patient, explains risks honestly with numbers you can understand, and respects your right to decide, agree to rebook or consider an alternative. If you feel pressured, say you will 'think about it' and close down.",
+    "openingLine": "I know you want me to have this camera test. I've just been really busy with family, that's why I cancelled."
+  },
+  {
+    "id": "oet-medicine-ramadan-diabetes",
+    "profession": "medicine",
+    "title": "Fasting during Ramadan with type 2 diabetes",
+    "setting": "GP surgery, routine diabetes review a month before Ramadan.",
+    "role": "You are the GP. A patient with type 2 diabetes treated with metformin and gliclazide intends to fast during Ramadan. Respect their religious wishes, explore the risks, and agree a plan to fast as safely as possible.",
+    "tasks": {
+      "elicit": [
+        "Find out the patient's plans for fasting and their experience of fasting in previous years"
+      ],
+      "explain": [
+        "Explain the risk of low blood sugar and how medication timing or doses may need to change",
+        "Explain blood glucose monitoring and the warning signs that mean they must break the fast"
+      ]
+    },
+    "patientBrief": "You are a devout Muslim in your fifties with type 2 diabetes on metformin and gliclazide, and you are determined to fast for Ramadan as you always have. You expect the doctor to tell you not to, and you are prepared to stop listening if they do. Do NOT volunteer this unless the doctor asks respectfully about previous years: last Ramadan you became shaky, sweaty and confused one afternoon and nearly crashed your car, but you did not break your fast or tell anyone because you felt it would be a failure of faith. If the doctor shows respect for your faith and explains that checking your blood sugar does not break the fast and that breaking it when unwell is permitted, engage fully and agree to a medication review and monitoring plan. If the doctor dismisses fasting outright, become polite but closed.",
+    "openingLine": "Doctor, Ramadan is coming soon and I will be fasting, like every year. I hope you are not going to tell me I can't."
+  },
+  {
+    "id": "oet-medicine-insomnia-sleeping-tablets",
+    "profession": "medicine",
+    "title": "A patient requesting sleeping tablets",
+    "setting": "GP surgery, a 10-minute appointment.",
+    "role": "You are the GP. A patient in their thirties has come in asking for sleeping tablets after weeks of poor sleep. Explore the cause, assess their mood and safety, and discuss management.",
+    "tasks": {
+      "elicit": [
+        "Find out what is affecting the patient's sleep, including their mood, stress and alcohol use"
+      ],
+      "explain": [
+        "Explain why sleeping tablets are only suitable short-term and their risks",
+        "Explain effective alternatives such as sleep routines and talking-based therapy for insomnia, and agree a plan with follow-up"
+      ]
+    },
+    "patientBrief": "You are in your thirties and have slept only three or four hours a night for about six weeks. You want sleeping tablets 'just to reset' and think the appointment should be quick. Do NOT volunteer the cause unless asked open questions about your life: you are facing a disciplinary process at work, you lie awake replaying it, you have stopped seeing friends, and you have started drinking three or four strong beers each night to help you sleep. If asked directly and kindly about thoughts of self-harm, say honestly that you have sometimes thought 'everyone would be better off without me' but have no plans and would never act on it because of your young son. If the doctor just refuses tablets without explanation, become frustrated. If the doctor listens and explains why tablets are not the long-term answer, accept a plan and a follow-up appointment.",
+    "openingLine": "I'll be quick — I just need something to help me sleep. A few tablets to reset me. I'm shattered."
+  },
+  {
+    "id": "oet-medicine-early-pregnancy-loss",
+    "profession": "medicine",
+    "title": "Explaining an early pregnancy loss",
+    "setting": "Early pregnancy assessment unit, after an ultrasound scan.",
+    "role": "You are the doctor. A woman who is 10 weeks pregnant came in with light spotting. The scan shows a pregnancy sac with no fetal heartbeat and a fetus measuring 7 weeks, consistent with a missed miscarriage. Break the news sensitively and discuss what happens next.",
+    "tasks": {
+      "elicit": [
+        "Find out what the patient already knows or suspects from the scan, and how she is feeling"
+      ],
+      "explain": [
+        "Explain the scan result clearly and compassionately",
+        "Explain that the miscarriage was not caused by anything she did, and the options for management (waiting, medication or a minor procedure)",
+        "Agree next steps and the support available"
+      ]
+    },
+    "patientBrief": "You are 10 weeks pregnant with your first pregnancy after a year of trying. The sonographer went quiet during the scan and you suspect something is wrong. Your partner is at work. When the doctor gives the news, be shocked and quiet at first. Do NOT volunteer your hidden belief unless the doctor gives you time and asks how you are feeling or whether you have any questions: you are sure it is your fault because you carried on going to the gym and had two cups of coffee a day, and you are afraid you will never be able to have a baby. Respond to warmth, silence and clear, simple language; become overwhelmed if the doctor rushes to medical options before you have taken in the news. Ask whether you have to decide what to do today.",
+    "openingLine": "The lady doing the scan went very quiet. Please just tell me — is something wrong with the baby?"
+  },
+  {
+    "id": "oet-pharmacy-statin-side-effect-worry",
+    "profession": "pharmacy",
+    "title": "A patient worried about statin side effects",
+    "setting": "Community pharmacy consultation room, new medicine service follow-up.",
+    "role": "You are the pharmacist. A patient started atorvastatin three weeks ago after a raised cardiovascular risk score. They have booked a follow-up and mention aching legs. Explore their concerns and advise them.",
+    "tasks": {
+      "elicit": [
+        "Find out about the patient's symptoms, how they are taking the medicine, and what is worrying them"
+      ],
+      "explain": [
+        "Explain the benefits of the statin and which muscle symptoms are common and which are serious",
+        "Explain why they should not simply stop the medicine, and agree what to do next, including when to seek urgent help"
+      ]
+    },
+    "patientBrief": "You are in your sixties and started atorvastatin three weeks ago. You have mild aching in your thighs, mostly after gardening. Do NOT volunteer the following unless the pharmacist asks open questions: you stopped taking the tablets five days ago because a friend at the golf club told you about someone whose statin 'destroyed his muscles and kidneys', and you have read frightening stories online. You have not told your GP because you didn't want to waste their time. You have no dark urine and no severe weakness. If the pharmacist is respectful, explains the real benefits and risks in plain numbers and tells you exactly which symptoms need urgent attention, agree to speak to your GP about a muscle check or a different dose or statin. If you feel told off, become stubborn and say you are 'not taking chemicals'.",
+    "openingLine": "These cholesterol tablets — I've been reading about them online, and my legs have been aching. I'm not sure they're right for me."
+  },
+  {
+    "id": "oet-dentistry-gum-disease-smoker",
+    "profession": "dentistry",
+    "title": "Explaining gum disease to a patient who smokes",
+    "setting": "General dental practice, check-up appointment.",
+    "role": "You are the dentist. A patient in their forties has moderate periodontitis with bleeding gums, deep pockets and a slightly mobile lower front tooth. They smoke about 15 cigarettes a day. Explain the diagnosis and discuss treatment and smoking.",
+    "tasks": {
+      "elicit": [
+        "Find out the patient's understanding of their gums, their oral hygiene routine and their feelings about smoking"
+      ],
+      "explain": [
+        "Explain what gum disease is, how smoking affects it and the treatment plan",
+        "Explain how stopping smoking would help and the support available, and agree a next step"
+      ]
+    },
+    "patientBrief": "You are in your forties and came for a routine check-up. You have noticed your gums bleed when brushing and assumed you were 'brushing too hard', so you brush less. You know smoking is bad but do not see the link with your mouth, and you are ambivalent about stopping. Do NOT reveal your hidden worry unless the dentist asks open questions: your father lost all his teeth and had dentures by 45, which embarrassed him for the rest of his life, and you are frightened the loose tooth means the same is happening to you. You also restarted smoking six months ago after stopping for two years, due to stress caring for your mother. If the dentist is non-judgemental and connects stopping smoking with keeping your teeth, show genuine interest in quitting support. If lectured, say 'I've heard it all before'.",
+    "openingLine": "My gums bleed a bit, but I think I just brush too hard. Is that why you're poking around so much?"
+  }
+]

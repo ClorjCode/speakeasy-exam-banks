@@ -1,0 +1,146 @@
+[
+  {
+    "id": "uscis-n400-oath-of-truth-opening",
+    "title": "Your N-400 interview — swearing in and identity check",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The interview opens the way a real one does: the officer asks the applicant to stand, raise their right hand and promise to tell the truth, then checks identity documents and confirms full name, any other names used, date of birth and current address from the N-400. Questions are short and procedural, and the officer expects precise answers (exact dates, spelling of names) rather than long explanations. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Good morning. Before we sit down, please remain standing and raise your right hand. Do you promise that everything you tell me today will be the truth?"
+  },
+  {
+    "id": "uscis-n400-employment-history",
+    "title": "Your N-400 interview — employment and schools",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer works through the employment and schools section of the N-400 covering the last five years: current employer, job title, start dates, any gaps between jobs, periods of self-employment or unemployment, and what the applicant actually does day to day. Follow-up questions probe inconsistencies in dates, so the applicant must be able to explain their work history clearly in their own words. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Let's go through your work history. Who is your current employer, and when did you start working there?"
+  },
+  {
+    "id": "uscis-n400-trips-outside-us",
+    "title": "Your N-400 interview — trips outside the United States",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer reviews every trip outside the United States listed on the N-400 for the statutory period: where the applicant went, why, and the exact departure and return dates. The officer pays particular attention to any trip that lasted more than six months and asks the applicant to explain it. The applicant must give dates and reasons clearly and correct the officer politely if a date is read back wrongly. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "I see you listed several trips outside the country. Let's start with the most recent one. Where did you go, and how long were you away?"
+  },
+  {
+    "id": "uscis-n400-long-trip-explanation",
+    "title": "Your N-400 interview — explaining a long absence",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The applicant has one trip abroad that lasted longer than six months but less than a year. The officer asks detailed questions about it: why the trip was so long, whether the applicant kept their job, home and bank accounts in the US, whether they filed US taxes that year, and where their immediate family lived during the absence. The applicant must explain the circumstances calmly and coherently under follow-up questioning. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Your application shows one trip that lasted about seven months. Can you explain why you were outside the United States for that long?"
+  },
+  {
+    "id": "uscis-n400-address-history",
+    "title": "Your N-400 interview — residence and address history",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer confirms every address the applicant has lived at during the last five years, with move-in and move-out dates, who they live with now, and how long they have lived in the current state or USCIS district. Questions are brisk and detail-heavy; the applicant must recall dates and spell street names when asked. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "I'd like to confirm your addresses. Where do you live now, and who lives there with you?"
+  },
+  {
+    "id": "uscis-n400-marital-history",
+    "title": "Your N-400 interview — marital history",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer reviews the marital history section: current marital status, spouse's name and date of birth, when and where the marriage took place, the spouse's citizenship or immigration status, and any prior marriages for either spouse and how they ended. The officer asks follow-up questions in plain everyday English and expects clear, consistent answers. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Let's talk about your marital history. Are you currently married, and if so, when and where did you get married?"
+  },
+  {
+    "id": "uscis-n400-children",
+    "title": "Your N-400 interview — children and family",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer asks about all of the applicant's children, including adult children and stepchildren or adopted children: their names, dates of birth, where they live now, and whether they live with the applicant. The conversation also covers everyday family life, so the applicant must handle both form-based questions and natural follow-ups. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "How many children do you have in total? Please include any children who are adults or who live in another country."
+  },
+  {
+    "id": "uscis-n400-selective-service",
+    "title": "Your N-400 interview — Selective Service and military service",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer asks about military history and Selective Service: whether the applicant has ever served in the US armed forces or any other country's military, police or armed group, and, for male applicants who lived in the US between ages 18 and 25, whether they registered with Selective Service. The applicant must understand plainly worded yes/no questions and give brief explanations when the officer asks for them. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Have you ever served in the United States armed forces, or in the military of any other country?"
+  },
+  {
+    "id": "uscis-n400-taxes",
+    "title": "Your N-400 interview — taxes and finances",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer focuses on tax questions from the N-400: whether the applicant has filed federal income tax returns every year since becoming a permanent resident, whether they owe any overdue federal, state or local taxes, and whether they have ever called themselves a nonresident on a tax return. The applicant must understand the tax vocabulary used and answer accurately, asking for clarification if a word is unclear. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Since you became a permanent resident, have you filed a federal income tax return every year?"
+  },
+  {
+    "id": "uscis-n400-have-you-ever-plain",
+    "title": "Your N-400 interview — the 'have you ever' questions",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer reads the eligibility questions from the N-400 in plain English, one after another: whether the applicant has ever claimed to be a US citizen, ever registered to vote or voted in a US election, ever been arrested, cited or detained by a law enforcement officer, ever been in jail, and similar items. The pace is steady and the applicant must listen carefully to each question and answer yes or no correctly, explaining any 'yes' answer. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Now I am going to ask you some yes-or-no questions from your application. Have you ever claimed to be a United States citizen, in writing or any other way?"
+  },
+  {
+    "id": "uscis-n400-arrest-explanation",
+    "title": "Your N-400 interview — explaining a past citation",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The applicant answered yes to having received a traffic citation. The officer asks them to explain what happened, when and where, whether they paid the fine or went to court, and whether there were any other incidents with police. The applicant must give a clear, honest account in their own words and understand legal terms such as 'cited', 'arrested', 'charged' and 'convicted' as the officer uses them. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "On your application you said you received a ticket from a police officer. Can you tell me what happened?"
+  },
+  {
+    "id": "uscis-n400-good-moral-character-vocab",
+    "title": "Your N-400 interview — understanding the vocabulary",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer tests whether the applicant understands the words used in the N-400 eligibility questions by asking them to explain terms in their own words, for example what it means to be arrested, what a 'habitual drunkard' is, what 'to lie' or 'to vote' means, or what 'overdue taxes' are. The applicant must show real understanding rather than memorised answers and may ask the officer to repeat a question. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Before we go through these questions, I want to make sure you understand them. Can you tell me, in your own words, what it means to be arrested?"
+  },
+  {
+    "id": "uscis-n400-oath-questions",
+    "title": "Your N-400 interview — the oath questions",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer covers the final section of the N-400 about the Oath of Allegiance: whether the applicant supports the Constitution and form of government of the United States, understands the full oath, is willing to take it, and is willing to bear arms, perform noncombatant service or do work of national importance if the law requires it. The officer also asks the applicant to explain what an oath is and what 'allegiance' means. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "We are almost finished. Can you tell me what the Oath of Allegiance is, and what it means to you?"
+  },
+  {
+    "id": "uscis-n400-clarifying-misunderstanding",
+    "title": "Your N-400 interview — clarifying a misunderstanding",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. Partway through, the officer reads back a detail from the application that does not match what the applicant said (for example a wrong employer start date or the wrong number of trips). The applicant must notice the mistake, politely correct it, and explain the right information. The officer also asks some questions quickly, so the applicant should practise asking the officer to repeat or rephrase when needed. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "So you told me you have lived at your current address since 2022, but your application says 2020. Which is correct?"
+  },
+  {
+    "id": "uscis-n400-reading-test",
+    "title": "Your N-400 interview — the reading test",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer focuses on the reading test: the applicant is given a sentence (from the type of vocabulary in USCIS's reading list, such as presidents, holidays, rights and places) and must read it aloud so the meaning is understood. The applicant has up to three chances to read one sentence correctly. Between sentences the officer asks short everyday questions, and may ask simple follow-ups about what the sentence means. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "I am going to show you a sentence. Please read it out loud for me: Who was the first President of the United States?"
+  },
+  {
+    "id": "uscis-n400-writing-test",
+    "title": "Your N-400 interview — the writing test",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer gives the writing test by dictation: they read a short sentence aloud (using vocabulary like that on USCIS's writing list, for example about Congress, holidays, presidents or states) and the applicant must write it so the meaning is clear. The applicant has up to three chances to write one sentence correctly. In this practice, the applicant should repeat back or spell what they would write and ask the officer to repeat the sentence if needed. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Now we'll do the writing test. Please listen and then write this sentence: Washington was the first President."
+  },
+  {
+    "id": "uscis-n400-civics-branches",
+    "title": "Your N-400 interview — civics: branches of government",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer concentrates on civics questions about the system of government: the three branches and what each does, checks and balances, the number of senators and representatives, the length of their terms, who makes federal laws, who signs and vetoes bills, and the role of the Supreme Court. Applicants who filed on or after 20 October 2025 take the 2025 civics test (up to 20 questions from a 128-question bank, 12 correct to pass); earlier filers take the 2008 test (up to 10 questions from 100, 6 correct to pass). Answers should be accurate and stated plainly. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Let's start the civics test. What are the three branches of the United States government?"
+  },
+  {
+    "id": "uscis-n400-civics-rights",
+    "title": "Your N-400 interview — civics: rights and the Constitution",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer concentrates on civics questions about the Constitution and rights: what the Constitution does, what the Bill of Rights is, rights in the First Amendment, rights of everyone living in the US, the responsibilities that belong only to citizens, and ways Americans can participate in democracy. Applicants who filed on or after 20 October 2025 take the 2025 civics test (up to 20 questions from a 128-question bank, 12 correct to pass); earlier filers take the 2008 test (up to 10 questions from 100, 6 correct to pass). The officer may also ask an everyday follow-up about the applicant's own community involvement. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "What is the supreme law of the land?"
+  },
+  {
+    "id": "uscis-n400-civics-history",
+    "title": "Your N-400 interview — civics: American history",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer concentrates on civics questions about US history: colonial period and independence, the Declaration of Independence, the Constitutional Convention, the 1800s including the Civil War and Abraham Lincoln, and recent history such as the World Wars, the Cold War, the civil rights movement and the September 11 attacks. Applicants who filed on or after 20 October 2025 take the 2025 civics test (up to 20 questions from a 128-question bank, 12 correct to pass); earlier filers take the 2008 test (up to 10 questions from 100, 6 correct to pass). Answers must be historically accurate. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Why did the colonists fight the British?"
+  },
+  {
+    "id": "uscis-n400-civics-geography-holidays",
+    "title": "Your N-400 interview — civics: geography, symbols and holidays",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer concentrates on civics questions about geography and national symbols: major rivers, oceans on the east and west coasts, US territories, states bordering Canada or Mexico, the capital, the location of the Statue of Liberty, the meaning of the flag's stars and stripes, the national anthem, and national holidays. Applicants who filed on or after 20 October 2025 take the 2025 civics test (up to 20 questions from a 128-question bank, 12 correct to pass); earlier filers take the 2008 test (up to 10 questions from 100, 6 correct to pass). The officer also asks one or two everyday questions about how the applicant celebrates holidays. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "What ocean is on the West Coast of the United States?"
+  },
+  {
+    "id": "uscis-n400-brisk-officer",
+    "title": "Your N-400 interview — a brisk, fast-paced officer",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer is efficient and moves quickly with little small talk, covering identity, a few N-400 background questions, several civics questions, and a reading and writing sentence in short order. Questions are not rephrased unless the applicant asks. The applicant must keep up, answer concisely and confidently, and ask politely for repetition if they miss something. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Have a seat. Full name and date of birth, please."
+  },
+  {
+    "id": "uscis-n400-friendly-officer",
+    "title": "Your N-400 interview — a friendly, conversational officer",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer is warm and conversational, using small talk and open questions about the applicant's job, family, neighbourhood, hobbies and plans after naturalization to assess everyday English, before moving into N-400 confirmations and some civics questions. Although the tone is relaxed, the officer is still assessing whether the applicant understands and can answer in full, relevant sentences. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Hi there, thanks for waiting. How was your trip here this morning? Did you find the office easily?"
+  },
+  {
+    "id": "uscis-n400-detailed-officer",
+    "title": "Your N-400 interview — a detailed, thorough officer",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. The officer is meticulous and goes line by line through the N-400, asking follow-up questions on almost every answer: exact dates, reasons for changes, names of employers and schools, travel details and any 'yes' answers. The officer may pause to update the form and read corrections back to the applicant for confirmation. The applicant must stay patient, consistent and precise throughout a longer interview. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "I'm going to go through your application carefully, page by page. If anything has changed since you filed, please tell me. First, has your address changed?"
+  },
+  {
+    "id": "uscis-n400-full-mock-interview",
+    "title": "Your N-400 interview — full mock from start to finish",
+    "scenarioText": "This is the English portion of a US naturalization (N-400) interview. A complete end-to-end interview: oath to tell the truth, identity check, review of N-400 background (addresses, work, travel, marriage, children), the 'have you ever' eligibility questions, the oath questions, then the reading test, writing test and civics test. Applicants who filed on or after 20 October 2025 take the 2025 civics test (up to 20 questions from a 128-question bank, 12 correct to pass); earlier filers take the 2008 test (up to 10 questions from 100, 6 correct to pass). The officer ends by explaining that a decision will follow. The applicant must sustain clear, accurate English across the whole interview. The applicant should understand the officer, answer relevantly and truthfully, and speak clearly. This is interview practice only, not legal advice.",
+    "openingLine": "Good afternoon, I'm the officer who will be interviewing you today. Please stand and raise your right hand. Do you swear that the statements you make today will be the truth, the whole truth and nothing but the truth?"
+  }
+]
