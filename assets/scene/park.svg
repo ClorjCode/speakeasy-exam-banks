@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="500" fill="#bae6fd"/>
+  <circle cx="90" cy="80" r="34" fill="#fde68a"/>
+  <ellipse cx="620" cy="90" rx="60" ry="24" fill="#ffffff"/><ellipse cx="560" cy="100" rx="45" ry="20" fill="#ffffff"/>
+  <rect x="0" y="300" width="760" height="200" fill="#86efac"/>
+  <!-- path -->
+  <path d="M0,470 Q380,360 760,430 L760,500 L0,500 Z" fill="#d6c7a1"/>
+  <!-- pond -->
+  <ellipse cx="620" cy="360" rx="110" ry="45" fill="#38bdf8"/>
+  <!-- trees -->
+  <g><rect x="150" y="250" width="16" height="70" fill="#92400e"/><circle cx="158" cy="240" r="48" fill="#22c55e"/></g>
+  <g><rect x="60" y="270" width="14" height="60" fill="#92400e"/><circle cx="67" cy="262" r="38" fill="#16a34a"/></g>
+  <!-- bench with person -->
+  <rect x="250" y="360" width="80" height="10" fill="#a16207"/><rect x="255" y="370" width="8" height="24" fill="#a16207"/><rect x="317" y="370" width="8" height="24" fill="#a16207"/>
+  <g transform="translate(290,335)"><circle cx="0" cy="0" r="14" fill="#fcd9b6"/><rect x="-14" y="14" width="28" height="30" rx="7" fill="#a855f7"/></g>
+  <!-- jogger -->
+  <g transform="translate(430,330)"><circle cx="0" cy="0" r="15" fill="#e6b98f"/><rect x="-14" y="15" width="28" height="34" rx="8" fill="#ef4444"/><line x1="-8" y1="49" x2="-20" y2="70" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/><line x1="8" y1="49" x2="20" y2="66" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/></g>
+  <!-- dog walker + dog -->
+  <g transform="translate(180,360)"><circle cx="0" cy="0" r="15" fill="#fcd9b6"/><rect x="-14" y="15" width="28" height="40" rx="8" fill="#0ea5e9"/></g>
+  <g transform="translate(230,405)"><ellipse cx="0" cy="0" rx="20" ry="11" fill="#78350f"/><circle cx="18" cy="-6" r="8" fill="#78350f"/><line x1="-14" y1="8" x2="-14" y2="20" stroke="#78350f" stroke-width="4"/><line x1="12" y1="8" x2="12" y2="20" stroke="#78350f" stroke-width="4"/></g>
+  <line x1="194" y1="390" x2="212" y2="402" stroke="#334155" stroke-width="2"/>
+  <!-- picnic family -->
+  <rect x="470" y="420" width="90" height="55" fill="#f87171"/><path d="M470,420 h90 M470,440 h90 M500,420 v55 M530,420 v55" stroke="#ffffff" stroke-width="2"/>
+  <g transform="translate(490,405)"><circle cx="0" cy="0" r="12" fill="#e6b98f"/></g>
+  <g transform="translate(540,405)"><circle cx="0" cy="0" r="12" fill="#fcd9b6"/></g>
+  <text x="380" y="492" text-anchor="middle" font-size="13" fill="#475569">A park on a sunny day — people jogging, walking a dog, sitting on a bench and having a picnic near a pond.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="500" fill="#ffffff"/>
+  <text x="380" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Population of Two Cities (millions)</text>
+  <text x="380" y="58" text-anchor="middle" font-size="14" fill="#475569">1990 to 2020</text>
+
+  <!-- axes -->
+  <line x1="90" y1="60" x2="90" y2="410" stroke="#334155" stroke-width="1.5"/>
+  <line x1="90" y1="410" x2="710" y2="410" stroke="#334155" stroke-width="1.5"/>
+  <text x="34" y="235" text-anchor="middle" font-size="13" fill="#475569" transform="rotate(-90 34 235)">Population (millions)</text>
+
+  <!-- y gridlines 0..10 step 2 ; y = 410 - (val/10)*350 -->
+  <g font-size="12" fill="#64748b">
+    <line x1="90" y1="410" x2="710" y2="410" stroke="#e2e8f0"/><text x="80" y="414" text-anchor="end">0</text>
+    <line x1="90" y1="340" x2="710" y2="340" stroke="#e2e8f0"/><text x="80" y="344" text-anchor="end">2</text>
+    <line x1="90" y1="270" x2="710" y2="270" stroke="#e2e8f0"/><text x="80" y="274" text-anchor="end">4</text>
+    <line x1="90" y1="200" x2="710" y2="200" stroke="#e2e8f0"/><text x="80" y="204" text-anchor="end">6</text>
+    <line x1="90" y1="130" x2="710" y2="130" stroke="#e2e8f0"/><text x="80" y="134" text-anchor="end">8</text>
+    <line x1="90" y1="60"  x2="710" y2="60"  stroke="#e2e8f0"/><text x="80" y="64"  text-anchor="end">10</text>
+  </g>
+  <!-- x labels: 1990..2020 step 5 across x 90..710 (7 points, gap ~103) -->
+  <g font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="90"  y="432">1990</text><text x="193" y="432">1995</text><text x="296" y="432">2000</text>
+    <text x="399" y="432">2005</text><text x="502" y="432">2010</text><text x="605" y="432">2015</text><text x="708" y="432">2020</text>
+  </g>
+
+  <!-- City A (indigo): 3,3.6,4.2,5.1,6.3,7.4,8.1 million -->
+  <polyline fill="none" stroke="#4f46e5" stroke-width="3"
+    points="90,305 193,284 296,263 399,231 502,189 605,151 708,126"/>
+  <g fill="#4f46e5">
+    <circle cx="90" cy="305" r="4"/><circle cx="193" cy="284" r="4"/><circle cx="296" cy="263" r="4"/><circle cx="399" cy="231" r="4"/><circle cx="502" cy="189" r="4"/><circle cx="605" cy="151" r="4"/><circle cx="708" cy="126" r="4"/>
+  </g>
+  <!-- City B (amber): 5,4.8,4.5,4.1,3.6,3.1,2.8 million -->
+  <polyline fill="none" stroke="#f59e0b" stroke-width="3"
+    points="90,235 193,242 296,253 399,267 502,284 605,302 708,312"/>
+  <g fill="#f59e0b">
+    <circle cx="90" cy="235" r="4"/><circle cx="193" cy="242" r="4"/><circle cx="296" cy="253" r="4"/><circle cx="399" cy="267" r="4"/><circle cx="502" cy="284" r="4"/><circle cx="605" cy="302" r="4"/><circle cx="708" cy="312" r="4"/>
+  </g>
+
+  <!-- legend -->
+  <g font-size="13" fill="#0f172a">
+    <line x1="250" y1="462" x2="278" y2="462" stroke="#4f46e5" stroke-width="3"/><text x="284" y="466">City A</text>
+    <line x1="360" y1="462" x2="388" y2="462" stroke="#f59e0b" stroke-width="3"/><text x="394" y="466">City B</text>
+  </g>
+</svg>

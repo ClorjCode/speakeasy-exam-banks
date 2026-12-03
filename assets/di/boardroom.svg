@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" font-family="Inter, Arial, sans-serif">
+  <rect width="760" height="500" fill="#eef2ff"/>
+  <!-- wall + window -->
+  <rect x="0" y="0" width="760" height="330" fill="#f8fafc"/>
+  <rect x="470" y="40" width="250" height="150" fill="#dbeafe" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="595" y1="40" x2="595" y2="190" stroke="#94a3b8" stroke-width="3"/>
+  <line x1="470" y1="115" x2="720" y2="115" stroke="#94a3b8" stroke-width="3"/>
+  <!-- presentation screen with bar chart -->
+  <rect x="40" y="55" width="210" height="140" rx="6" fill="#0f172a"/>
+  <rect x="60" y="150" width="22" height="30" fill="#60a5fa"/><rect x="92" y="130" width="22" height="50" fill="#60a5fa"/>
+  <rect x="124" y="105" width="22" height="75" fill="#f59e0b"/><rect x="156" y="120" width="22" height="60" fill="#60a5fa"/>
+  <rect x="188" y="90" width="22" height="90" fill="#34d399"/>
+  <line x1="55" y1="180" x2="235" y2="180" stroke="#64748b" stroke-width="2"/>
+  <!-- presenter standing, pointing -->
+  <circle cx="300" cy="120" r="18" fill="#fcd9b6"/>
+  <rect x="285" y="138" width="30" height="60" rx="8" fill="#4f46e5"/>
+  <line x1="315" y1="150" x2="258" y2="150" stroke="#fcd9b6" stroke-width="7" stroke-linecap="round"/>
+  <!-- table -->
+  <ellipse cx="400" cy="380" rx="300" ry="70" fill="#c7a17a"/>
+  <ellipse cx="400" cy="372" rx="300" ry="70" fill="#d9b48a"/>
+  <!-- seated people around table (heads + torsos) -->
+  <g>
+    <g transform="translate(200,300)"><circle cx="0" cy="0" r="16" fill="#fcd9b6"/><rect x="-16" y="16" width="32" height="40" rx="8" fill="#ef4444"/></g>
+    <g transform="translate(300,330)"><circle cx="0" cy="0" r="16" fill="#e6b98f"/><rect x="-16" y="16" width="32" height="40" rx="8" fill="#0ea5e9"/></g>
+    <g transform="translate(500,330)"><circle cx="0" cy="0" r="16" fill="#fcd9b6"/><rect x="-16" y="16" width="32" height="40" rx="8" fill="#22c55e"/></g>
+    <g transform="translate(600,300)"><circle cx="0" cy="0" r="16" fill="#d9a06b"/><rect x="-16" y="16" width="32" height="40" rx="8" fill="#a855f7"/></g>
+  </g>
+  <!-- laptops / papers on table -->
+  <rect x="250" y="360" width="40" height="24" rx="3" fill="#334155"/>
+  <rect x="470" y="360" width="40" height="24" rx="3" fill="#334155"/>
+  <rect x="360" y="366" width="60" height="30" rx="2" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="380" y="478" text-anchor="middle" font-size="13" fill="#64748b">A team meeting in an office boardroom — one person presenting results to colleagues.</text>
+</svg>
