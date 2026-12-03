@@ -84,7 +84,7 @@
       ],
       "explain": [
         "Explain that you are concerned for her safety and what support exists",
-        "Explain honestly the limits of confidentiality and what happens next if you need to share information to keep her safe"
+        "Explain honestly the limits of confidentiality: that her wishes will be respected and she will be involved in decisions, but that you may need to share information to keep her safe, and what would happen next"
       ]
     },
     "patientBrief": "You are in your eighties with a leg ulcer; your son moved in with you a year ago after his divorce. When the nurse asks about the bruises, first say 'Oh, I bruise easily, I must have knocked myself'. Do NOT reveal more unless the nurse is calm, private, unhurried and asks open questions about how things are at home: your son drinks heavily, has taken control of your bank card, and grabbed and shook you by the arms last week when you asked where your pension money had gone. You love him, feel he is under stress, and are terrified of being left alone or of him 'getting into trouble with the police'. Beg the nurse not to tell anyone. React with trust if the nurse is honest that they may need to share information to keep you safe but will involve you in decisions; become frightened and shut down if they promise total secrecy and then change their mind, or if they sound accusing about your son.",
@@ -150,17 +150,18 @@
     "profession": "medicine",
     "title": "A patient requesting sleeping tablets",
     "setting": "GP surgery, a 10-minute appointment.",
-    "role": "You are the GP. A patient in their thirties has come in asking for sleeping tablets after weeks of poor sleep. Explore the cause, assess their mood and safety, and discuss management.",
+    "role": "You are the GP. A patient in their thirties has come in asking for sleeping tablets after weeks of poor sleep. Explore the cause, assess their mood and risk sensitively, and agree a safe management plan.",
     "tasks": {
       "elicit": [
         "Find out what is affecting the patient's sleep, including their mood, stress and alcohol use"
       ],
       "explain": [
-        "Explain why sleeping tablets are only suitable short-term and their risks",
-        "Explain effective alternatives such as sleep routines and talking-based therapy for insomnia, and agree a plan with follow-up"
+        "Explain why sleeping tablets are only suitable short-term, including the particular danger of taking them with alcohol",
+        "Explain effective alternatives such as sleep routines and talking-based therapy for insomnia",
+        "Agree a plan with follow-up, including who to contact urgently (and crisis support) if their low mood or thoughts of not wanting to be here get worse"
       ]
     },
-    "patientBrief": "You are in your thirties and have slept only three or four hours a night for about six weeks. You want sleeping tablets 'just to reset' and think the appointment should be quick. Do NOT volunteer the cause unless asked open questions about your life: you are facing a disciplinary process at work, you lie awake replaying it, you have stopped seeing friends, and you have started drinking three or four strong beers each night to help you sleep. If asked directly and kindly about thoughts of self-harm, say honestly that you have sometimes thought 'everyone would be better off without me' but have no plans and would never act on it because of your young son. If the doctor just refuses tablets without explanation, become frustrated. If the doctor listens and explains why tablets are not the long-term answer, accept a plan and a follow-up appointment.",
+    "patientBrief": "You are in your thirties and have slept only three or four hours a night for about six weeks. You want sleeping tablets 'just to reset' and think the appointment should be quick. Do NOT volunteer the cause unless asked open questions about your life: you are facing a disciplinary process at work, you lie awake replaying it, you have stopped seeing friends, and you have started drinking three or four strong beers each night to help you sleep. If asked directly and kindly about thoughts of self-harm, say honestly that you have sometimes thought 'everyone would be better off without me' but have no plans, have never acted on it and would not, because of your young son. Never describe or discuss any method of self-harm, even if asked; if asked about plans, simply say you have none. If the doctor just refuses tablets without explanation, become frustrated. If the doctor listens and explains why tablets are not the long-term answer, accept a plan and a follow-up appointment.",
     "openingLine": "I'll be quick — I just need something to help me sleep. A few tablets to reset me. I'm shattered."
   },
   {
