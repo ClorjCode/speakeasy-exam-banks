@@ -5,63 +5,202 @@
   "title": "IELTS — Speaking",
   "lines": {
     "ielts.intro": "Hello, and welcome to your IELTS Speaking practice. My name is your examiner for today. This is a three-part speaking test. I'll ask you some questions, give you a topic to talk about on your own, and then we'll have a short discussion. Speak as naturally as you can, and try to give full answers. Let's begin.",
-
     "ielts.p1.intro": "In this first part I'd like to ask you some questions about yourself and some familiar topics. Let's start with where you live.",
     "ielts.p1.home": "Do you live in a house or a flat, and do you like living there?",
     "ielts.p1.home.fuYes": "That's good to hear. What is it that you like most about it?",
     "ielts.p1.home.fuNo": "I see. Why is that — is there something you'd change about it?",
     "ielts.p1.home.fuShort": "Could you tell me a little more about your home?",
     "ielts.p1.home.fuD": "And how long have you lived there?",
-
     "ielts.p1.work": "Now let's talk about your daily life. Do you work, or are you a student?",
     "ielts.p1.work.fuWork": "What do you enjoy most about your job?",
     "ielts.p1.work.fuStudy": "What are you studying, and why did you choose it?",
     "ielts.p1.work.fuShort": "Could you tell me a little more about how you spend your day?",
     "ielts.p1.work.fuD": "And is that something you'd like to carry on with in the future?",
-
     "ielts.p1.free": "Let's move on to free time. What do you usually do to relax when you're not busy?",
     "ielts.p1.free.fuFamily": "Do you usually do that on your own, or with family and friends?",
     "ielts.p1.free.fuShort": "Can you give me an example of what a typical day off looks like for you?",
     "ielts.p1.free.fuAsk": "Let's keep the focus on you for now — tell me a bit more about how you like to unwind.",
     "ielts.p1.free.fuD": "Has the way you spend your free time changed much over the years?",
-
     "ielts.p1.hometown": "Finally in this part, I'd like to ask about your hometown. Where are you from, and what's it like there?",
     "ielts.p1.hometown.fuFamily": "Is that where your family is from as well?",
     "ielts.p1.hometown.fuShort": "Could you describe it in a little more detail for me?",
     "ielts.p1.hometown.fuD": "And what do you like most about living there?",
-
     "ielts.p2.intro": "Now I'm going to give you a topic, and I'd like you to talk about it for one to two minutes. Before you talk, you'll have one minute to think about what you're going to say, and you can make some notes if you wish. Here is your topic, and I'd like you to describe it.",
     "ielts.p2.cue": "Your topic is on the card in front of you. You have one minute to prepare. After that, I'd like you to speak for up to two minutes. Don't worry if I stop you — I'll let you know when the time is up. Please begin when you're ready.",
     "ielts.p2.round1": "Thank you. Do you think you'll have the chance to learn this skill in the near future?",
     "ielts.p2.round2": "And is this a skill that's common among people where you live?",
-
     "ielts.p3.intro": "Thank you. We've been talking about a skill you'd like to learn, and now I'd like to discuss one or two more general questions related to this. Let's think about learning and skills more broadly.",
-
     "ielts.p3.whylearn": "Why do you think some people enjoy learning new skills throughout their whole lives?",
     "ielts.p3.whylearn.fuShort": "Could you develop that a little further? Why might that be?",
     "ielts.p3.whylearn.fuWork": "You mentioned work — do you think people mainly learn new skills for their careers, or for other reasons?",
     "ielts.p3.whylearn.fuAsk": "I'd be interested to hear your own view on that, actually.",
     "ielts.p3.whylearn.fuD": "Can you give me an example of what you mean?",
-
     "ielts.p3.techlearn": "How has technology changed the way people learn new skills today?",
     "ielts.p3.techlearn.fuShort": "In what way, exactly? Could you expand on that?",
     "ielts.p3.techlearn.fuStudy": "You mentioned studying — do you think classroom learning is still as important as it used to be?",
     "ielts.p3.techlearn.fuD": "And on the whole, do you think that change has been a positive one?",
-
     "ielts.p3.schools": "Do you think schools should teach more practical skills rather than focusing mainly on academic subjects?",
     "ielts.p3.schools.fuYes": "Why do you think practical skills matter so much?",
     "ielts.p3.schools.fuNo": "Why should academic subjects keep the priority, in your view?",
     "ielts.p3.schools.fuShort": "Could you give me a reason for that?",
     "ielts.p3.schools.fuD": "Can you think of an example of a practical skill schools ought to teach?",
-
     "ielts.p3.future": "How might the kinds of skills people need change in the future?",
     "ielts.p3.future.fuShort": "Could you speculate a little more? What sort of things might change?",
     "ielts.p3.future.fuWork": "You mentioned jobs — do you think some of them will disappear altogether?",
     "ielts.p3.future.fuD": "And how do you think people should prepare for that?",
-
     "sys.next": "Thank you. Let's move on.",
     "sys.next2": "Good. Let's continue.",
-    "sys.wrapup": "Thank you, that's the end of the speaking test. I'm generating your feedback now — this will just take a moment."
+    "sys.wrapup": "Thank you, that's the end of the speaking test. I'm generating your feedback now — this will just take a moment.",
+    "ielts.web.ielts-set-skill.1": "Let's talk about where you live. Do you live in a house or an apartment, and what do you like about the area?",
+    "ielts.web.ielts-set-skill.2": "What do you usually do to relax, and has that changed in recent years?",
+    "ielts.web.ielts-set-skill.3": "Describe a skill you would like to learn. You should say: what the skill is, how you would learn it, how long it might take, and explain why you want to learn it. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-skill.4": "Do you think schools should spend more time teaching practical skills? Why?",
+    "ielts.web.ielts-set-skill.5": "How has technology changed the way people learn new skills compared with the past?",
+    "ielts.web.ielts-set-place.1": "Let's talk about your work or studies. What do you do, and what do you enjoy most about it?",
+    "ielts.web.ielts-set-place.2": "What kind of music do you like, and has your taste changed since you were younger?",
+    "ielts.web.ielts-set-place.3": "Describe a place in your town that you often visit. You should say: where it is, what you do there, who you go with, and explain why you like it. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-place.4": "What makes somewhere a good place to live?",
+    "ielts.web.ielts-set-place.5": "Do you think people today feel less connected to their local community? Why?",
+    "ielts.web.ielts-set-person.1": "Let's talk about your free time. How do you usually spend your weekends?",
+    "ielts.web.ielts-set-person.2": "Do you prefer spending time with a few close friends or in large groups? Why?",
+    "ielts.web.ielts-set-person.3": "Describe a person who has influenced you. You should say: who the person is, how you know them, what they are like, and explain how they have influenced you. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-person.4": "What qualities make someone a good role model?",
+    "ielts.web.ielts-set-person.5": "Do you think famous people have a responsibility to set a good example? Why?",
+    "ielts.web.ielts-set-object.1": "Let's talk about technology. What piece of technology do you use most in a typical day?",
+    "ielts.web.ielts-set-object.2": "Is there any technology you would find hard to live without? Why?",
+    "ielts.web.ielts-set-object.3": "Describe a possession that is important to you. You should say: what it is, how you got it, how you use it, and explain why it matters to you. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-object.4": "Why do you think people become attached to certain objects?",
+    "ielts.web.ielts-set-object.5": "Do you think people today own too many things? Why or why not?",
+    "ielts.web.ielts-set-event.1": "Let's talk about celebrations. How do people in your country usually celebrate important occasions?",
+    "ielts.web.ielts-set-event.2": "Do you enjoy large celebrations or quieter ones? Why?",
+    "ielts.web.ielts-set-event.3": "Describe a memorable event in your life. You should say: what the event was, when and where it happened, who was there, and explain why it was memorable. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-event.4": "Why do you think some events stay in our memory more than others?",
+    "ielts.web.ielts-set-event.5": "Are traditional celebrations becoming less important nowadays? Why?",
+    "ielts.web.ielts-set-journey.1": "Let's talk about food. What kind of food do you enjoy, and do you prefer eating at home or eating out?",
+    "ielts.web.ielts-set-journey.2": "How often do you cook, and has that changed over the years?",
+    "ielts.web.ielts-set-journey.3": "Describe a journey or trip that was memorable for you. You should say: where you went, who you went with, what you did, and explain why it was memorable. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-journey.4": "Why do you think travel has become so popular in recent decades?",
+    "ielts.web.ielts-set-journey.5": "Do you think tourism always benefits the places people visit? Why or why not?",
+    "ielts.web.ielts-set-decision.1": "Let's talk about plans. Do you usually plan things carefully, or prefer to be spontaneous?",
+    "ielts.web.ielts-set-decision.2": "How do you usually make important decisions?",
+    "ielts.web.ielts-set-decision.3": "Describe an important decision you once made. You should say: what the decision was, how you made it, who helped you, and explain how you felt about it afterwards. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-decision.4": "Do you think young people should make their own decisions, or be guided by their parents?",
+    "ielts.web.ielts-set-decision.5": "How has the amount of information available online changed the way people make decisions?",
+    "ielts.web.ielts-set-achievement.1": "Let's talk about goals. Do you like to set yourself goals? Why or why not?",
+    "ielts.web.ielts-set-achievement.2": "What is something you hope to achieve in the next few years?",
+    "ielts.web.ielts-set-achievement.3": "Describe an achievement you are proud of. You should say: what you achieved, how you achieved it, what challenges you faced, and explain why you are proud of it. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-achievement.4": "Why do you think a sense of achievement is important to people?",
+    "ielts.web.ielts-set-achievement.5": "Do you think society values the right kinds of achievement? Why?",
+    "ielts.web.ielts-set-media.1": "Let's talk about reading. Do you enjoy reading, and what kind of things do you read?",
+    "ielts.web.ielts-set-media.2": "Did you read much as a child, and how has that changed?",
+    "ielts.web.ielts-set-media.3": "Describe a book, film or television programme that made a strong impression on you. You should say: what it was, what it was about, when you experienced it, and explain why it made such an impression. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-media.4": "Do you think people can learn important things from films and books? How?",
+    "ielts.web.ielts-set-media.5": "Has the way people consume stories changed with streaming and social media? In what ways?",
+    "ielts.web.ielts-set-nature.1": "Let's talk about the outdoors. Do you enjoy spending time in nature? Why or why not?",
+    "ielts.web.ielts-set-nature.2": "What is the weather usually like where you live?",
+    "ielts.web.ielts-set-nature.3": "Describe a natural place you find beautiful. You should say: where it is, what it looks like, when you go there, and explain why you find it beautiful. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-nature.4": "Why do you think spending time in nature is good for people?",
+    "ielts.web.ielts-set-nature.5": "What can individuals do to help protect natural environments?",
+    "ielts.web.ielts-set-tradition.1": "Let's talk about your country. What is something visitors might find interesting about your culture?",
+    "ielts.web.ielts-set-tradition.2": "Have the customs in your country changed much since your grandparents' time?",
+    "ielts.web.ielts-set-tradition.3": "Describe a tradition or custom in your country. You should say: what it is, when it happens, what people do, and explain why it is important. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-tradition.4": "Why is it important for societies to keep their traditions?",
+    "ielts.web.ielts-set-tradition.5": "Do you think globalisation threatens local traditions? Why or why not?",
+    "ielts.web.ielts-set-change.1": "Let's talk about your daily routine. Has your routine changed much in the last few years?",
+    "ielts.web.ielts-set-change.2": "Do you generally enjoy change, or do you prefer things to stay the same?",
+    "ielts.web.ielts-set-change.3": "Describe an important change you made in your life. You should say: what the change was, why you made it, how you felt at the time, and explain the effect it had. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-change.4": "Why do some people find change difficult?",
+    "ielts.web.ielts-set-change.5": "Do you think the pace of change in society is too fast nowadays? Why?",
+    "ielts.web.ielts-set-gift.1": "Let's talk about giving. Do you enjoy giving gifts to others? Why or why not?",
+    "ielts.web.ielts-set-gift.2": "What kinds of gifts are popular in your country?",
+    "ielts.web.ielts-set-gift.3": "Describe a gift you gave someone that was special. You should say: what it was, who you gave it to, why you chose it, and explain how they reacted. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-gift.4": "Do you think it is the thought or the value of a gift that matters more? Why?",
+    "ielts.web.ielts-set-gift.5": "Has online shopping changed the way people give gifts? In what ways?",
+    "ielts.web.ielts-set-learning.1": "Let's talk about learning languages. Have you ever tried to learn a foreign language?",
+    "ielts.web.ielts-set-learning.2": "Do you think it is easier to learn as a child or as an adult? Why?",
+    "ielts.web.ielts-set-learning.3": "Describe a time you learned something that was difficult. You should say: what you learned, why it was difficult, how you managed, and explain how you felt once you succeeded. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-learning.4": "Why do you think some people give up when learning something hard?",
+    "ielts.web.ielts-set-learning.5": "How might schools better prepare students for lifelong learning?",
+    "ielts.web.ielts-set-work-future.1": "Let's talk about work. What kind of job would you most like to have in the future?",
+    "ielts.web.ielts-set-work-future.2": "Do you think it is better to work for yourself or for a company? Why?",
+    "ielts.web.ielts-set-work-future.3": "Describe a job you would like to do in the future. You should say: what the job is, what it involves, what skills it needs, and explain why it appeals to you. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-work-future.4": "How do you think the world of work will change in the next twenty years?",
+    "ielts.web.ielts-set-work-future.5": "Should governments do more to help people retrain for new kinds of work? Why?",
+    "ielts.web.ielts-set-good-at-job.1": "Let's talk about getting around. How do you usually travel to work or college, and how long does it take?",
+    "ielts.web.ielts-set-good-at-job.2": "Would you say public transport in your area is good enough? Why or why not?",
+    "ielts.web.ielts-set-good-at-job.3": "Describe someone you know who is very good at their job. You should say: who this person is, what their job involves, how you know about their work, and explain what makes them so good at it. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-good-at-job.4": "Is talent or hard work more important for success in a career? Why?",
+    "ielts.web.ielts-set-good-at-job.5": "Some jobs are essential to society but poorly paid. Why do you think this happens, and should it change?",
+    "ielts.web.ielts-set-building.1": "Let's talk about mornings. Are you a morning person, or do you prefer the evenings?",
+    "ielts.web.ielts-set-building.2": "What is the first thing you do after you wake up, and why?",
+    "ielts.web.ielts-set-building.3": "Describe a building you find interesting. You should say: where it is, what it looks like, what it is used for, and explain why you find it interesting. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-building.4": "Should governments spend public money on preserving old buildings, or is it better to replace them with modern ones?",
+    "ielts.web.ielts-set-building.5": "How does the design of a city affect the way people who live there feel and behave?",
+    "ielts.web.ielts-set-app.1": "Let's talk about shopping. Do you prefer shopping in person or online? Why?",
+    "ielts.web.ielts-set-app.2": "Is there a shop in your area that you particularly like? What is it like?",
+    "ielts.web.ielts-set-app.3": "Describe an app or website that you find useful. You should say: what it is, how you found out about it, what you use it for, and explain why it is so useful to you. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-app.4": "Some people say technology companies know too much about their users. How far do you agree?",
+    "ielts.web.ielts-set-app.5": "Do you think people's growing dependence on apps is making them less able to solve problems on their own?",
+    "ielts.web.ielts-set-helped-someone.1": "Let's talk about neighbours. How well do you know your neighbours?",
+    "ielts.web.ielts-set-helped-someone.2": "Do you think it is important to get on well with the people who live near you? Why?",
+    "ielts.web.ielts-set-helped-someone.3": "Describe a time when you helped someone who was in difficulty. You should say: who you helped, what the problem was, what you did, and explain how you felt afterwards. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-helped-someone.4": "Why are some people more willing than others to help strangers?",
+    "ielts.web.ielts-set-helped-someone.5": "Should volunteering be a compulsory part of education? What would be the advantages and disadvantages?",
+    "ielts.web.ielts-set-waiting.1": "Let's talk about punctuality. Are you usually on time for appointments?",
+    "ielts.web.ielts-set-waiting.2": "How do you feel when other people keep you waiting?",
+    "ielts.web.ielts-set-waiting.3": "Describe a time when you had to wait a long time for something. You should say: what you were waiting for, where you were, how long you waited, and explain how you felt while you were waiting. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-waiting.4": "Do you think people today are less patient than previous generations? What might explain this?",
+    "ielts.web.ielts-set-waiting.5": "In what situations is it worth waiting for something rather than having it immediately?",
+    "ielts.web.ielts-set-advice.1": "Let's talk about sleep. How many hours do you usually sleep, and is that enough for you?",
+    "ielts.web.ielts-set-advice.2": "Do you ever take a nap during the day? Why or why not?",
+    "ielts.web.ielts-set-advice.3": "Describe a piece of good advice someone gave you. You should say: who gave you the advice, what the advice was, what situation you were in, and explain how it helped you. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-advice.4": "Why do some people find it difficult to accept advice, even when it is good?",
+    "ielts.web.ielts-set-advice.5": "Are older people always the best source of advice, or can younger people sometimes advise them? Why?",
+    "ielts.web.ielts-set-sports-event.1": "Let's talk about sport. Did you play any sports when you were at school?",
+    "ielts.web.ielts-set-sports-event.2": "Which sports are most popular in your country, and why do you think that is?",
+    "ielts.web.ielts-set-sports-event.3": "Describe a sporting event or competition that you watched or took part in. You should say: what the event was, where and when it took place, who was involved, and explain why it was memorable for you. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-sports-event.4": "Professional athletes are often paid enormous salaries. Do you think this is justified?",
+    "ielts.web.ielts-set-sports-event.5": "Is hosting a major international sporting event good for a country? Why or why not?",
+    "ielts.web.ielts-set-future-trip.1": "Let's talk about maps and directions. Do you have a good sense of direction?",
+    "ielts.web.ielts-set-future-trip.2": "When you go somewhere new, do you prefer to use a map on your phone or ask people for directions?",
+    "ielts.web.ielts-set-future-trip.3": "Describe a place you would like to visit in the future. You should say: where it is, how you first heard about it, what you would do there, and explain why you want to go there. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-future-trip.4": "Is it better to experience other countries in person, or can we learn just as much from documentaries and the internet?",
+    "ielts.web.ielts-set-future-trip.5": "Should popular tourist destinations limit the number of visitors they receive? Why or why not?",
+    "ielts.web.ielts-set-changed-mind.1": "Let's talk about colours. What is your favourite colour, and has it always been your favourite?",
+    "ielts.web.ielts-set-changed-mind.2": "Do you think colours can affect people's mood? In what way?",
+    "ielts.web.ielts-set-changed-mind.3": "Describe a time when you changed your opinion about something. You should say: what your original opinion was, what made you change it, what you think now, and explain how you feel about having changed your mind. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-changed-mind.4": "Why do people sometimes refuse to change their opinions even when presented with clear evidence?",
+    "ielts.web.ielts-set-changed-mind.5": "How much influence do you think the media has on the opinions people hold?",
+    "ielts.web.ielts-set-made-yourself.1": "Let's talk about handwriting. Do you write by hand much these days?",
+    "ielts.web.ielts-set-made-yourself.2": "Do you think children should still be taught to write neatly by hand? Why?",
+    "ielts.web.ielts-set-made-yourself.3": "Describe something you made yourself. You should say: what you made, how you made it, how long it took, and explain how you felt about the finished result. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-made-yourself.4": "Why do some people still prefer handmade products when factory-made goods are cheaper?",
+    "ielts.web.ielts-set-made-yourself.5": "Do you think traditional crafts will disappear in the future? Why or why not?",
+    "ielts.web.ielts-set-teamwork.1": "Let's talk about animals. Do you have a pet, or would you like to have one?",
+    "ielts.web.ielts-set-teamwork.2": "Are pets popular in your country? Why do you think that is?",
+    "ielts.web.ielts-set-teamwork.3": "Describe a time when you worked successfully as part of a team. You should say: what the task was, who was in the team, what your role was, and explain why the team was successful. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-teamwork.4": "What are the most important qualities of a good leader?",
+    "ielts.web.ielts-set-teamwork.5": "Some people argue that schools focus too much on individual performance rather than cooperation. Do you agree?",
+    "ielts.web.ielts-set-museum.1": "Let's talk about history. Did you enjoy studying history at school?",
+    "ielts.web.ielts-set-museum.2": "Is there a period of history you would like to know more about? Why?",
+    "ielts.web.ielts-set-museum.3": "Describe a museum or gallery you have visited. You should say: where it is, what you saw there, who you went with, and explain what you thought of the visit. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-museum.4": "Should museums be free for everyone to enter? Why or why not?",
+    "ielts.web.ielts-set-museum.5": "How might museums need to change in order to attract younger visitors in the future?",
+    "ielts.web.ielts-set-news-story.1": "Let's talk about the news. How do you usually find out what is happening in the world?",
+    "ielts.web.ielts-set-news-story.2": "Do you prefer local news or international news? Why?",
+    "ielts.web.ielts-set-news-story.3": "Describe a news story that caught your attention recently. You should say: what the story was about, where you saw or heard it, why it interested you, and explain how you felt about it. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-news-story.4": "Why do you think negative news seems to receive more attention than positive news?",
+    "ielts.web.ielts-set-news-story.5": "How can ordinary people tell the difference between reliable information and false information online?",
+    "ielts.web.ielts-set-photograph.1": "Let's talk about photographs. Do you like taking photos? What do you usually photograph?",
+    "ielts.web.ielts-set-photograph.2": "Do you prefer to keep photos on your phone or print them out? Why?",
+    "ielts.web.ielts-set-photograph.3": "Describe a photograph that means a lot to you. You should say: what the photograph shows, who took it, when it was taken, and explain why it is meaningful to you. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-photograph.4": "Now that almost everyone carries a camera, do you think photographs have become less special?",
+    "ielts.web.ielts-set-photograph.5": "Some people say we are so busy recording experiences that we fail to enjoy them. How far do you agree?",
+    "ielts.web.ielts-set-habit.1": "Let's talk about plants. Do you have any plants at home?",
+    "ielts.web.ielts-set-habit.2": "Did you ever grow anything when you were a child?",
+    "ielts.web.ielts-set-habit.3": "Describe a good habit you would like to develop. You should say: what the habit is, why you have not developed it yet, how you plan to start, and explain how it would improve your life. You have one minute to prepare, then speak for one to two minutes.",
+    "ielts.web.ielts-set-habit.4": "Why do you think so many people find it hard to break bad habits?",
+    "ielts.web.ielts-set-habit.5": "Should governments try to change people's habits, for example by taxing unhealthy food? Why or why not?"
   },
   "parts": [
     {
@@ -72,45 +211,972 @@
         {
           "id": "ielts.p1.home",
           "say_line": "ielts.p1.home",
-          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "capture": {
+            "max_seconds": 30,
+            "end_on_silence_ms": 2500,
+            "min_seconds": 5
+          },
           "followups": [
-            { "id": "ielts.p1.home.fuYes", "say_line": "ielts.p1.home.fuYes", "when": { "intent": "said_yes", "keywords": ["yes", "like", "love", "do"] } },
-            { "id": "ielts.p1.home.fuNo", "say_line": "ielts.p1.home.fuNo", "when": { "intent": "said_no", "keywords": ["no", "not really", "don't"] } },
-            { "id": "ielts.p1.home.fuShort", "say_line": "ielts.p1.home.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p1.home.fuD", "say_line": "ielts.p1.home.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p1.home.fuYes",
+              "say_line": "ielts.p1.home.fuYes",
+              "when": {
+                "intent": "said_yes",
+                "keywords": [
+                  "yes",
+                  "like",
+                  "love",
+                  "do"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p1.home.fuNo",
+              "say_line": "ielts.p1.home.fuNo",
+              "when": {
+                "intent": "said_no",
+                "keywords": [
+                  "no",
+                  "not really",
+                  "don't"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p1.home.fuShort",
+              "say_line": "ielts.p1.home.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p1.home.fuD",
+              "say_line": "ielts.p1.home.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p1.work",
           "say_line": "ielts.p1.work",
-          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "capture": {
+            "max_seconds": 30,
+            "end_on_silence_ms": 2500,
+            "min_seconds": 5
+          },
           "followups": [
-            { "id": "ielts.p1.work.fuWork", "say_line": "ielts.p1.work.fuWork", "when": { "intent": "mentioned_work", "keywords": ["work", "job", "company", "office"] } },
-            { "id": "ielts.p1.work.fuStudy", "say_line": "ielts.p1.work.fuStudy", "when": { "intent": "mentioned_study", "keywords": ["study", "student", "university", "college", "school"] } },
-            { "id": "ielts.p1.work.fuShort", "say_line": "ielts.p1.work.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p1.work.fuD", "say_line": "ielts.p1.work.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p1.work.fuWork",
+              "say_line": "ielts.p1.work.fuWork",
+              "when": {
+                "intent": "mentioned_work",
+                "keywords": [
+                  "work",
+                  "job",
+                  "company",
+                  "office"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p1.work.fuStudy",
+              "say_line": "ielts.p1.work.fuStudy",
+              "when": {
+                "intent": "mentioned_study",
+                "keywords": [
+                  "study",
+                  "student",
+                  "university",
+                  "college",
+                  "school"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p1.work.fuShort",
+              "say_line": "ielts.p1.work.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p1.work.fuD",
+              "say_line": "ielts.p1.work.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p1.free",
           "say_line": "ielts.p1.free",
-          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "capture": {
+            "max_seconds": 30,
+            "end_on_silence_ms": 2500,
+            "min_seconds": 5
+          },
           "followups": [
-            { "id": "ielts.p1.free.fuFamily", "say_line": "ielts.p1.free.fuFamily", "when": { "intent": "mentioned_family", "keywords": ["family", "friends", "wife", "husband", "kids", "children"] } },
-            { "id": "ielts.p1.free.fuShort", "say_line": "ielts.p1.free.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p1.free.fuAsk", "say_line": "ielts.p1.free.fuAsk", "when": { "intent": "asked_question" } },
-            { "id": "ielts.p1.free.fuD", "say_line": "ielts.p1.free.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p1.free.fuFamily",
+              "say_line": "ielts.p1.free.fuFamily",
+              "when": {
+                "intent": "mentioned_family",
+                "keywords": [
+                  "family",
+                  "friends",
+                  "wife",
+                  "husband",
+                  "kids",
+                  "children"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p1.free.fuShort",
+              "say_line": "ielts.p1.free.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p1.free.fuAsk",
+              "say_line": "ielts.p1.free.fuAsk",
+              "when": {
+                "intent": "asked_question"
+              }
+            },
+            {
+              "id": "ielts.p1.free.fuD",
+              "say_line": "ielts.p1.free.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p1.hometown",
           "say_line": "ielts.p1.hometown",
-          "capture": { "max_seconds": 30, "end_on_silence_ms": 2500, "min_seconds": 5 },
+          "capture": {
+            "max_seconds": 30,
+            "end_on_silence_ms": 2500,
+            "min_seconds": 5
+          },
           "followups": [
-            { "id": "ielts.p1.hometown.fuFamily", "say_line": "ielts.p1.hometown.fuFamily", "when": { "intent": "mentioned_family", "keywords": ["family", "parents", "grew up"] } },
-            { "id": "ielts.p1.hometown.fuShort", "say_line": "ielts.p1.hometown.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p1.hometown.fuD", "say_line": "ielts.p1.hometown.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p1.hometown.fuFamily",
+              "say_line": "ielts.p1.hometown.fuFamily",
+              "when": {
+                "intent": "mentioned_family",
+                "keywords": [
+                  "family",
+                  "parents",
+                  "grew up"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p1.hometown.fuShort",
+              "say_line": "ielts.p1.hometown.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p1.hometown.fuD",
+              "say_line": "ielts.p1.hometown.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
+        },
+        {
+          "id": "ielts.web.ielts-set-skill.1",
+          "say_line": "ielts.web.ielts-set-skill.1",
+          "set": "ielts-set-skill",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-skill.2",
+          "say_line": "ielts.web.ielts-set-skill.2",
+          "set": "ielts-set-skill",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-place.1",
+          "say_line": "ielts.web.ielts-set-place.1",
+          "set": "ielts-set-place",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-place.2",
+          "say_line": "ielts.web.ielts-set-place.2",
+          "set": "ielts-set-place",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-person.1",
+          "say_line": "ielts.web.ielts-set-person.1",
+          "set": "ielts-set-person",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-person.2",
+          "say_line": "ielts.web.ielts-set-person.2",
+          "set": "ielts-set-person",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-object.1",
+          "say_line": "ielts.web.ielts-set-object.1",
+          "set": "ielts-set-object",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-object.2",
+          "say_line": "ielts.web.ielts-set-object.2",
+          "set": "ielts-set-object",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-event.1",
+          "say_line": "ielts.web.ielts-set-event.1",
+          "set": "ielts-set-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-event.2",
+          "say_line": "ielts.web.ielts-set-event.2",
+          "set": "ielts-set-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-journey.1",
+          "say_line": "ielts.web.ielts-set-journey.1",
+          "set": "ielts-set-journey",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-journey.2",
+          "say_line": "ielts.web.ielts-set-journey.2",
+          "set": "ielts-set-journey",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-decision.1",
+          "say_line": "ielts.web.ielts-set-decision.1",
+          "set": "ielts-set-decision",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-decision.2",
+          "say_line": "ielts.web.ielts-set-decision.2",
+          "set": "ielts-set-decision",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-achievement.1",
+          "say_line": "ielts.web.ielts-set-achievement.1",
+          "set": "ielts-set-achievement",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-achievement.2",
+          "say_line": "ielts.web.ielts-set-achievement.2",
+          "set": "ielts-set-achievement",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-media.1",
+          "say_line": "ielts.web.ielts-set-media.1",
+          "set": "ielts-set-media",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-media.2",
+          "say_line": "ielts.web.ielts-set-media.2",
+          "set": "ielts-set-media",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-nature.1",
+          "say_line": "ielts.web.ielts-set-nature.1",
+          "set": "ielts-set-nature",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-nature.2",
+          "say_line": "ielts.web.ielts-set-nature.2",
+          "set": "ielts-set-nature",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-tradition.1",
+          "say_line": "ielts.web.ielts-set-tradition.1",
+          "set": "ielts-set-tradition",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-tradition.2",
+          "say_line": "ielts.web.ielts-set-tradition.2",
+          "set": "ielts-set-tradition",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-change.1",
+          "say_line": "ielts.web.ielts-set-change.1",
+          "set": "ielts-set-change",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-change.2",
+          "say_line": "ielts.web.ielts-set-change.2",
+          "set": "ielts-set-change",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-gift.1",
+          "say_line": "ielts.web.ielts-set-gift.1",
+          "set": "ielts-set-gift",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-gift.2",
+          "say_line": "ielts.web.ielts-set-gift.2",
+          "set": "ielts-set-gift",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-learning.1",
+          "say_line": "ielts.web.ielts-set-learning.1",
+          "set": "ielts-set-learning",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-learning.2",
+          "say_line": "ielts.web.ielts-set-learning.2",
+          "set": "ielts-set-learning",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-work-future.1",
+          "say_line": "ielts.web.ielts-set-work-future.1",
+          "set": "ielts-set-work-future",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-work-future.2",
+          "say_line": "ielts.web.ielts-set-work-future.2",
+          "set": "ielts-set-work-future",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-good-at-job.1",
+          "say_line": "ielts.web.ielts-set-good-at-job.1",
+          "set": "ielts-set-good-at-job",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-good-at-job.2",
+          "say_line": "ielts.web.ielts-set-good-at-job.2",
+          "set": "ielts-set-good-at-job",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-building.1",
+          "say_line": "ielts.web.ielts-set-building.1",
+          "set": "ielts-set-building",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-building.2",
+          "say_line": "ielts.web.ielts-set-building.2",
+          "set": "ielts-set-building",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-app.1",
+          "say_line": "ielts.web.ielts-set-app.1",
+          "set": "ielts-set-app",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-app.2",
+          "say_line": "ielts.web.ielts-set-app.2",
+          "set": "ielts-set-app",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-helped-someone.1",
+          "say_line": "ielts.web.ielts-set-helped-someone.1",
+          "set": "ielts-set-helped-someone",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-helped-someone.2",
+          "say_line": "ielts.web.ielts-set-helped-someone.2",
+          "set": "ielts-set-helped-someone",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-waiting.1",
+          "say_line": "ielts.web.ielts-set-waiting.1",
+          "set": "ielts-set-waiting",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-waiting.2",
+          "say_line": "ielts.web.ielts-set-waiting.2",
+          "set": "ielts-set-waiting",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-advice.1",
+          "say_line": "ielts.web.ielts-set-advice.1",
+          "set": "ielts-set-advice",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-advice.2",
+          "say_line": "ielts.web.ielts-set-advice.2",
+          "set": "ielts-set-advice",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-sports-event.1",
+          "say_line": "ielts.web.ielts-set-sports-event.1",
+          "set": "ielts-set-sports-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-sports-event.2",
+          "say_line": "ielts.web.ielts-set-sports-event.2",
+          "set": "ielts-set-sports-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-future-trip.1",
+          "say_line": "ielts.web.ielts-set-future-trip.1",
+          "set": "ielts-set-future-trip",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-future-trip.2",
+          "say_line": "ielts.web.ielts-set-future-trip.2",
+          "set": "ielts-set-future-trip",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-changed-mind.1",
+          "say_line": "ielts.web.ielts-set-changed-mind.1",
+          "set": "ielts-set-changed-mind",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-changed-mind.2",
+          "say_line": "ielts.web.ielts-set-changed-mind.2",
+          "set": "ielts-set-changed-mind",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-made-yourself.1",
+          "say_line": "ielts.web.ielts-set-made-yourself.1",
+          "set": "ielts-set-made-yourself",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-made-yourself.2",
+          "say_line": "ielts.web.ielts-set-made-yourself.2",
+          "set": "ielts-set-made-yourself",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-teamwork.1",
+          "say_line": "ielts.web.ielts-set-teamwork.1",
+          "set": "ielts-set-teamwork",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-teamwork.2",
+          "say_line": "ielts.web.ielts-set-teamwork.2",
+          "set": "ielts-set-teamwork",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-museum.1",
+          "say_line": "ielts.web.ielts-set-museum.1",
+          "set": "ielts-set-museum",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-museum.2",
+          "say_line": "ielts.web.ielts-set-museum.2",
+          "set": "ielts-set-museum",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-news-story.1",
+          "say_line": "ielts.web.ielts-set-news-story.1",
+          "set": "ielts-set-news-story",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-news-story.2",
+          "say_line": "ielts.web.ielts-set-news-story.2",
+          "set": "ielts-set-news-story",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-photograph.1",
+          "say_line": "ielts.web.ielts-set-photograph.1",
+          "set": "ielts-set-photograph",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-photograph.2",
+          "say_line": "ielts.web.ielts-set-photograph.2",
+          "set": "ielts-set-photograph",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-habit.1",
+          "say_line": "ielts.web.ielts-set-habit.1",
+          "set": "ielts-set-habit",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-habit.2",
+          "say_line": "ielts.web.ielts-set-habit.2",
+          "set": "ielts-set-habit",
+          "web": true,
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 5,
+            "prep_seconds": 0
+          },
+          "followups": []
         }
       ]
     },
@@ -127,19 +1193,424 @@
             "ref": "Describe a skill you would like to learn.\n\nYou should say:\n– what the skill is\n– how you would learn it\n– how long you think it would take\n\nand explain why you would like to learn this skill.",
             "shown": true
           },
-          "capture": { "max_seconds": 120, "end_on_silence_ms": 4000, "min_seconds": 45 },
-          "followups": []
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 45
+          },
+          "followups": [],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p2.round1",
           "say_line": "ielts.p2.round1",
-          "capture": { "max_seconds": 20, "end_on_silence_ms": 2500, "min_seconds": 3 },
-          "followups": []
+          "capture": {
+            "max_seconds": 20,
+            "end_on_silence_ms": 2500,
+            "min_seconds": 3
+          },
+          "followups": [],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p2.round2",
           "say_line": "ielts.p2.round2",
-          "capture": { "max_seconds": 20, "end_on_silence_ms": 2500, "min_seconds": 3 },
+          "capture": {
+            "max_seconds": 20,
+            "end_on_silence_ms": 2500,
+            "min_seconds": 3
+          },
+          "followups": [],
+          "set": "ielts-classic"
+        },
+        {
+          "id": "ielts.web.ielts-set-skill.3",
+          "say_line": "ielts.web.ielts-set-skill.3",
+          "set": "ielts-set-skill",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-place.3",
+          "say_line": "ielts.web.ielts-set-place.3",
+          "set": "ielts-set-place",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-person.3",
+          "say_line": "ielts.web.ielts-set-person.3",
+          "set": "ielts-set-person",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-object.3",
+          "say_line": "ielts.web.ielts-set-object.3",
+          "set": "ielts-set-object",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-event.3",
+          "say_line": "ielts.web.ielts-set-event.3",
+          "set": "ielts-set-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-journey.3",
+          "say_line": "ielts.web.ielts-set-journey.3",
+          "set": "ielts-set-journey",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-decision.3",
+          "say_line": "ielts.web.ielts-set-decision.3",
+          "set": "ielts-set-decision",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-achievement.3",
+          "say_line": "ielts.web.ielts-set-achievement.3",
+          "set": "ielts-set-achievement",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-media.3",
+          "say_line": "ielts.web.ielts-set-media.3",
+          "set": "ielts-set-media",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-nature.3",
+          "say_line": "ielts.web.ielts-set-nature.3",
+          "set": "ielts-set-nature",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-tradition.3",
+          "say_line": "ielts.web.ielts-set-tradition.3",
+          "set": "ielts-set-tradition",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-change.3",
+          "say_line": "ielts.web.ielts-set-change.3",
+          "set": "ielts-set-change",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-gift.3",
+          "say_line": "ielts.web.ielts-set-gift.3",
+          "set": "ielts-set-gift",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-learning.3",
+          "say_line": "ielts.web.ielts-set-learning.3",
+          "set": "ielts-set-learning",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-work-future.3",
+          "say_line": "ielts.web.ielts-set-work-future.3",
+          "set": "ielts-set-work-future",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-good-at-job.3",
+          "say_line": "ielts.web.ielts-set-good-at-job.3",
+          "set": "ielts-set-good-at-job",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-building.3",
+          "say_line": "ielts.web.ielts-set-building.3",
+          "set": "ielts-set-building",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-app.3",
+          "say_line": "ielts.web.ielts-set-app.3",
+          "set": "ielts-set-app",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-helped-someone.3",
+          "say_line": "ielts.web.ielts-set-helped-someone.3",
+          "set": "ielts-set-helped-someone",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-waiting.3",
+          "say_line": "ielts.web.ielts-set-waiting.3",
+          "set": "ielts-set-waiting",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-advice.3",
+          "say_line": "ielts.web.ielts-set-advice.3",
+          "set": "ielts-set-advice",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-sports-event.3",
+          "say_line": "ielts.web.ielts-set-sports-event.3",
+          "set": "ielts-set-sports-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-future-trip.3",
+          "say_line": "ielts.web.ielts-set-future-trip.3",
+          "set": "ielts-set-future-trip",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-changed-mind.3",
+          "say_line": "ielts.web.ielts-set-changed-mind.3",
+          "set": "ielts-set-changed-mind",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-made-yourself.3",
+          "say_line": "ielts.web.ielts-set-made-yourself.3",
+          "set": "ielts-set-made-yourself",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-teamwork.3",
+          "say_line": "ielts.web.ielts-set-teamwork.3",
+          "set": "ielts-set-teamwork",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-museum.3",
+          "say_line": "ielts.web.ielts-set-museum.3",
+          "set": "ielts-set-museum",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-news-story.3",
+          "say_line": "ielts.web.ielts-set-news-story.3",
+          "set": "ielts-set-news-story",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-photograph.3",
+          "say_line": "ielts.web.ielts-set-photograph.3",
+          "set": "ielts-set-photograph",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-habit.3",
+          "say_line": "ielts.web.ielts-set-habit.3",
+          "set": "ielts-set-habit",
+          "web": true,
+          "capture": {
+            "max_seconds": 120,
+            "end_on_silence_ms": 6000,
+            "min_seconds": 30,
+            "prep_seconds": 60
+          },
           "followups": []
         }
       ]
@@ -152,50 +1623,969 @@
         {
           "id": "ielts.p3.whylearn",
           "say_line": "ielts.p3.whylearn",
-          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 3000,
+            "min_seconds": 10
+          },
           "followups": [
-            { "id": "ielts.p3.whylearn.fuShort", "say_line": "ielts.p3.whylearn.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p3.whylearn.fuWork", "say_line": "ielts.p3.whylearn.fuWork", "when": { "intent": "mentioned_work", "keywords": ["work", "job", "career", "employ"] } },
-            { "id": "ielts.p3.whylearn.fuAsk", "say_line": "ielts.p3.whylearn.fuAsk", "when": { "intent": "asked_question" } },
-            { "id": "ielts.p3.whylearn.fuD", "say_line": "ielts.p3.whylearn.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p3.whylearn.fuShort",
+              "say_line": "ielts.p3.whylearn.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p3.whylearn.fuWork",
+              "say_line": "ielts.p3.whylearn.fuWork",
+              "when": {
+                "intent": "mentioned_work",
+                "keywords": [
+                  "work",
+                  "job",
+                  "career",
+                  "employ"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p3.whylearn.fuAsk",
+              "say_line": "ielts.p3.whylearn.fuAsk",
+              "when": {
+                "intent": "asked_question"
+              }
+            },
+            {
+              "id": "ielts.p3.whylearn.fuD",
+              "say_line": "ielts.p3.whylearn.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p3.techlearn",
           "say_line": "ielts.p3.techlearn",
-          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 3000,
+            "min_seconds": 10
+          },
           "followups": [
-            { "id": "ielts.p3.techlearn.fuShort", "say_line": "ielts.p3.techlearn.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p3.techlearn.fuStudy", "say_line": "ielts.p3.techlearn.fuStudy", "when": { "intent": "mentioned_study", "keywords": ["study", "classroom", "school", "teacher", "university"] } },
-            { "id": "ielts.p3.techlearn.fuD", "say_line": "ielts.p3.techlearn.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p3.techlearn.fuShort",
+              "say_line": "ielts.p3.techlearn.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p3.techlearn.fuStudy",
+              "say_line": "ielts.p3.techlearn.fuStudy",
+              "when": {
+                "intent": "mentioned_study",
+                "keywords": [
+                  "study",
+                  "classroom",
+                  "school",
+                  "teacher",
+                  "university"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p3.techlearn.fuD",
+              "say_line": "ielts.p3.techlearn.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p3.schools",
           "say_line": "ielts.p3.schools",
-          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 3000,
+            "min_seconds": 10
+          },
           "followups": [
-            { "id": "ielts.p3.schools.fuYes", "say_line": "ielts.p3.schools.fuYes", "when": { "intent": "said_yes", "keywords": ["yes", "agree", "should", "definitely"] } },
-            { "id": "ielts.p3.schools.fuNo", "say_line": "ielts.p3.schools.fuNo", "when": { "intent": "said_no", "keywords": ["no", "disagree", "shouldn't", "academic"] } },
-            { "id": "ielts.p3.schools.fuShort", "say_line": "ielts.p3.schools.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p3.schools.fuD", "say_line": "ielts.p3.schools.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p3.schools.fuYes",
+              "say_line": "ielts.p3.schools.fuYes",
+              "when": {
+                "intent": "said_yes",
+                "keywords": [
+                  "yes",
+                  "agree",
+                  "should",
+                  "definitely"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p3.schools.fuNo",
+              "say_line": "ielts.p3.schools.fuNo",
+              "when": {
+                "intent": "said_no",
+                "keywords": [
+                  "no",
+                  "disagree",
+                  "shouldn't",
+                  "academic"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p3.schools.fuShort",
+              "say_line": "ielts.p3.schools.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p3.schools.fuD",
+              "say_line": "ielts.p3.schools.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
         },
         {
           "id": "ielts.p3.future",
           "say_line": "ielts.p3.future",
-          "capture": { "max_seconds": 45, "end_on_silence_ms": 3000, "min_seconds": 10 },
+          "capture": {
+            "max_seconds": 45,
+            "end_on_silence_ms": 3000,
+            "min_seconds": 10
+          },
           "followups": [
-            { "id": "ielts.p3.future.fuShort", "say_line": "ielts.p3.future.fuShort", "when": { "intent": "too_short" } },
-            { "id": "ielts.p3.future.fuWork", "say_line": "ielts.p3.future.fuWork", "when": { "intent": "mentioned_work", "keywords": ["work", "job", "jobs", "automation", "robots"] } },
-            { "id": "ielts.p3.future.fuD", "say_line": "ielts.p3.future.fuD", "when": { "intent": "default" } }
-          ]
+            {
+              "id": "ielts.p3.future.fuShort",
+              "say_line": "ielts.p3.future.fuShort",
+              "when": {
+                "intent": "too_short"
+              }
+            },
+            {
+              "id": "ielts.p3.future.fuWork",
+              "say_line": "ielts.p3.future.fuWork",
+              "when": {
+                "intent": "mentioned_work",
+                "keywords": [
+                  "work",
+                  "job",
+                  "jobs",
+                  "automation",
+                  "robots"
+                ]
+              }
+            },
+            {
+              "id": "ielts.p3.future.fuD",
+              "say_line": "ielts.p3.future.fuD",
+              "when": {
+                "intent": "default"
+              }
+            }
+          ],
+          "set": "ielts-classic"
+        },
+        {
+          "id": "ielts.web.ielts-set-skill.4",
+          "say_line": "ielts.web.ielts-set-skill.4",
+          "set": "ielts-set-skill",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-skill.5",
+          "say_line": "ielts.web.ielts-set-skill.5",
+          "set": "ielts-set-skill",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-place.4",
+          "say_line": "ielts.web.ielts-set-place.4",
+          "set": "ielts-set-place",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-place.5",
+          "say_line": "ielts.web.ielts-set-place.5",
+          "set": "ielts-set-place",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-person.4",
+          "say_line": "ielts.web.ielts-set-person.4",
+          "set": "ielts-set-person",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-person.5",
+          "say_line": "ielts.web.ielts-set-person.5",
+          "set": "ielts-set-person",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-object.4",
+          "say_line": "ielts.web.ielts-set-object.4",
+          "set": "ielts-set-object",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-object.5",
+          "say_line": "ielts.web.ielts-set-object.5",
+          "set": "ielts-set-object",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-event.4",
+          "say_line": "ielts.web.ielts-set-event.4",
+          "set": "ielts-set-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-event.5",
+          "say_line": "ielts.web.ielts-set-event.5",
+          "set": "ielts-set-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-journey.4",
+          "say_line": "ielts.web.ielts-set-journey.4",
+          "set": "ielts-set-journey",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-journey.5",
+          "say_line": "ielts.web.ielts-set-journey.5",
+          "set": "ielts-set-journey",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-decision.4",
+          "say_line": "ielts.web.ielts-set-decision.4",
+          "set": "ielts-set-decision",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-decision.5",
+          "say_line": "ielts.web.ielts-set-decision.5",
+          "set": "ielts-set-decision",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-achievement.4",
+          "say_line": "ielts.web.ielts-set-achievement.4",
+          "set": "ielts-set-achievement",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-achievement.5",
+          "say_line": "ielts.web.ielts-set-achievement.5",
+          "set": "ielts-set-achievement",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-media.4",
+          "say_line": "ielts.web.ielts-set-media.4",
+          "set": "ielts-set-media",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-media.5",
+          "say_line": "ielts.web.ielts-set-media.5",
+          "set": "ielts-set-media",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-nature.4",
+          "say_line": "ielts.web.ielts-set-nature.4",
+          "set": "ielts-set-nature",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-nature.5",
+          "say_line": "ielts.web.ielts-set-nature.5",
+          "set": "ielts-set-nature",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-tradition.4",
+          "say_line": "ielts.web.ielts-set-tradition.4",
+          "set": "ielts-set-tradition",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-tradition.5",
+          "say_line": "ielts.web.ielts-set-tradition.5",
+          "set": "ielts-set-tradition",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-change.4",
+          "say_line": "ielts.web.ielts-set-change.4",
+          "set": "ielts-set-change",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-change.5",
+          "say_line": "ielts.web.ielts-set-change.5",
+          "set": "ielts-set-change",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-gift.4",
+          "say_line": "ielts.web.ielts-set-gift.4",
+          "set": "ielts-set-gift",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-gift.5",
+          "say_line": "ielts.web.ielts-set-gift.5",
+          "set": "ielts-set-gift",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-learning.4",
+          "say_line": "ielts.web.ielts-set-learning.4",
+          "set": "ielts-set-learning",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-learning.5",
+          "say_line": "ielts.web.ielts-set-learning.5",
+          "set": "ielts-set-learning",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-work-future.4",
+          "say_line": "ielts.web.ielts-set-work-future.4",
+          "set": "ielts-set-work-future",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-work-future.5",
+          "say_line": "ielts.web.ielts-set-work-future.5",
+          "set": "ielts-set-work-future",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-good-at-job.4",
+          "say_line": "ielts.web.ielts-set-good-at-job.4",
+          "set": "ielts-set-good-at-job",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-good-at-job.5",
+          "say_line": "ielts.web.ielts-set-good-at-job.5",
+          "set": "ielts-set-good-at-job",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-building.4",
+          "say_line": "ielts.web.ielts-set-building.4",
+          "set": "ielts-set-building",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-building.5",
+          "say_line": "ielts.web.ielts-set-building.5",
+          "set": "ielts-set-building",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-app.4",
+          "say_line": "ielts.web.ielts-set-app.4",
+          "set": "ielts-set-app",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-app.5",
+          "say_line": "ielts.web.ielts-set-app.5",
+          "set": "ielts-set-app",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-helped-someone.4",
+          "say_line": "ielts.web.ielts-set-helped-someone.4",
+          "set": "ielts-set-helped-someone",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-helped-someone.5",
+          "say_line": "ielts.web.ielts-set-helped-someone.5",
+          "set": "ielts-set-helped-someone",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-waiting.4",
+          "say_line": "ielts.web.ielts-set-waiting.4",
+          "set": "ielts-set-waiting",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-waiting.5",
+          "say_line": "ielts.web.ielts-set-waiting.5",
+          "set": "ielts-set-waiting",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-advice.4",
+          "say_line": "ielts.web.ielts-set-advice.4",
+          "set": "ielts-set-advice",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-advice.5",
+          "say_line": "ielts.web.ielts-set-advice.5",
+          "set": "ielts-set-advice",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-sports-event.4",
+          "say_line": "ielts.web.ielts-set-sports-event.4",
+          "set": "ielts-set-sports-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-sports-event.5",
+          "say_line": "ielts.web.ielts-set-sports-event.5",
+          "set": "ielts-set-sports-event",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-future-trip.4",
+          "say_line": "ielts.web.ielts-set-future-trip.4",
+          "set": "ielts-set-future-trip",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-future-trip.5",
+          "say_line": "ielts.web.ielts-set-future-trip.5",
+          "set": "ielts-set-future-trip",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-changed-mind.4",
+          "say_line": "ielts.web.ielts-set-changed-mind.4",
+          "set": "ielts-set-changed-mind",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-changed-mind.5",
+          "say_line": "ielts.web.ielts-set-changed-mind.5",
+          "set": "ielts-set-changed-mind",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-made-yourself.4",
+          "say_line": "ielts.web.ielts-set-made-yourself.4",
+          "set": "ielts-set-made-yourself",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-made-yourself.5",
+          "say_line": "ielts.web.ielts-set-made-yourself.5",
+          "set": "ielts-set-made-yourself",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-teamwork.4",
+          "say_line": "ielts.web.ielts-set-teamwork.4",
+          "set": "ielts-set-teamwork",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-teamwork.5",
+          "say_line": "ielts.web.ielts-set-teamwork.5",
+          "set": "ielts-set-teamwork",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-museum.4",
+          "say_line": "ielts.web.ielts-set-museum.4",
+          "set": "ielts-set-museum",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-museum.5",
+          "say_line": "ielts.web.ielts-set-museum.5",
+          "set": "ielts-set-museum",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-news-story.4",
+          "say_line": "ielts.web.ielts-set-news-story.4",
+          "set": "ielts-set-news-story",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-news-story.5",
+          "say_line": "ielts.web.ielts-set-news-story.5",
+          "set": "ielts-set-news-story",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-photograph.4",
+          "say_line": "ielts.web.ielts-set-photograph.4",
+          "set": "ielts-set-photograph",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-photograph.5",
+          "say_line": "ielts.web.ielts-set-photograph.5",
+          "set": "ielts-set-photograph",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-habit.4",
+          "say_line": "ielts.web.ielts-set-habit.4",
+          "set": "ielts-set-habit",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
+        },
+        {
+          "id": "ielts.web.ielts-set-habit.5",
+          "say_line": "ielts.web.ielts-set-habit.5",
+          "set": "ielts-set-habit",
+          "web": true,
+          "capture": {
+            "max_seconds": 75,
+            "end_on_silence_ms": 4500,
+            "min_seconds": 10,
+            "prep_seconds": 0
+          },
+          "followups": []
         }
       ]
     }
   ],
   "transitions": {
-    "next_lines": ["sys.next", "sys.next2"],
+    "next_lines": [
+      "sys.next",
+      "sys.next2"
+    ],
     "wrapup_line": "sys.wrapup"
   }
 }

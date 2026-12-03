@@ -5,36 +5,267 @@
   "title": "CELPIP — Speaking",
   "lines": {
     "celpip.intro": "Welcome to your CELPIP Speaking practice. There are eight tasks, delivered one at a time. For each one you'll get a short time to prepare, then a window to record your answer. Speak clearly into your microphone and begin as soon as the preparation time ends. There's no replay, so treat every task like the real test. Ready? Let's begin.",
-
     "celpip.advice.intro": "Task one: giving advice. You'll be given a person with a problem. Give them one clear piece of advice and back it up with reasons.",
     "celpip.advice.001": "A close friend has been offered a promotion that pays more but means much longer hours away from their young family. They've asked for your advice. You have thirty seconds to prepare and ninety seconds to speak. Give them clear advice and explain your reasons. Begin now.",
     "celpip.advice.002": "Your younger cousin has just started university and is struggling to balance a part-time job with their studies. They've come to you for advice. Prepare for thirty seconds, then speak for ninety seconds. Tell them what you'd do and why.",
-
     "celpip.experience.intro": "Task two: talking about a personal experience. Describe one specific experience from your own life, with a clear beginning, middle, and end.",
     "celpip.experience.001": "Describe a time when you helped someone and it turned out to be more rewarding than you expected. Tell it as one specific event. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
     "celpip.experience.002": "Talk about a memorable trip or outing you took with family or friends. Describe what happened and why it stayed with you. You have thirty seconds to prepare and sixty seconds to speak.",
-
     "celpip.scene.intro": "Task three: describing a scene. Look at the picture on your screen and describe it in detail to someone who cannot see it.",
     "celpip.scene.001": "Look at the picture on your screen. Describe what you see in as much detail as you can, so that a person who cannot see it could picture the scene. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
-
     "celpip.predictions.intro": "Task four: making predictions. Look at the same scene and predict what will probably happen next.",
     "celpip.predictions.001": "Look again at the picture on your screen. Instead of describing it, predict what you think will happen next, and explain why. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
-
     "celpip.persuade.intro": "Task five: comparing and persuading. You'll see two options. Choose one and persuade the listener to agree with your choice.",
     "celpip.persuade.001": "Your community centre can afford to build only one of two facilities: a public swimming pool or an outdoor sports field. First choose the one you think is better, then persuade the committee to go with your choice. You have sixty seconds to prepare and ninety seconds to speak. Begin now.",
-
     "celpip.difficult.intro": "Task six: dealing with a difficult situation. You'll face an awkward situation with a choice of who to speak to. Pick one, match your tone, and work towards a solution.",
     "celpip.difficult.001": "You ordered a special cake for an important family celebration, but when you collected it, the shop had made the wrong one. You can either speak to the shop manager to sort it out, or call your family to explain the problem. Choose one, and deal with the situation. You have sixty seconds to prepare and sixty seconds to speak. Begin now.",
-
     "celpip.opinions.intro": "Task seven: expressing opinions. You'll be given a statement. Say whether you agree or disagree, and support your position fully.",
     "celpip.opinions.001": "Some people believe that working from home is better for both employees and companies than working in an office. Do you agree or disagree? State your opinion and support it with developed reasons. You have thirty seconds to prepare and ninety seconds to speak. Begin now.",
-
     "celpip.unusual.intro": "Task eight: describing an unusual situation. You'll see an unusual image. Describe what you can see, ask the questions you'd need answered, and speculate about it.",
     "celpip.unusual.001": "Look at the unusual object in the picture on your screen. A friend has asked you to describe it over the phone. Describe what you can see, mention the questions you would want to ask about it, and guess what it might be or be used for. You have thirty seconds to prepare and sixty seconds to speak. Begin now.",
-
     "sys.next": "Thank you. Let's move on.",
     "sys.next2": "Good. Here's the next one.",
-    "sys.wrapup": "That's the end of your CELPIP Speaking practice. I'm generating your feedback now — hold on a moment."
+    "sys.wrapup": "That's the end of your CELPIP Speaking practice. I'm generating your feedback now — hold on a moment.",
+    "celpip.web.celpip-set-1.1": "A friend can't decide between a stable job far from home or a less secure job nearby. Give them advice on what to do and why.",
+    "celpip.web.celpip-set-1.2": "Talk about a time you had to learn something quickly. What was it, and how did you manage?",
+    "celpip.web.celpip-set-1.3": "Describe a busy train station at rush hour: what you can see and hear, and what people are doing.",
+    "celpip.web.celpip-set-1.4": "Looking at that same station, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-1.5": "Your team can spend its budget on new equipment or on staff training. Choose one and persuade your manager it is the better choice.",
+    "celpip.web.celpip-set-1.6": "You booked a hotel room but on arrival it is not what was promised. Explain the situation and say what you would like done.",
+    "celpip.web.celpip-set-1.7": "Do you think working from home is better than working in an office? Give your opinion with reasons.",
+    "celpip.web.celpip-set-1.8": "Describe an unusual gadget to a friend who cannot see it, so they understand what it does.",
+    "celpip.web.celpip-set-2.1": "A friend has been offered a promotion that means moving to another city. Give them advice on whether to accept and why.",
+    "celpip.web.celpip-set-2.2": "Talk about a time you helped someone solve a problem. What happened, and how did it turn out?",
+    "celpip.web.celpip-set-2.3": "Describe a farmers' market on a weekend morning: what you can see, hear and smell, and what people are doing.",
+    "celpip.web.celpip-set-2.4": "Looking at that same market, what do you think it will be like in two hours' time, and why?",
+    "celpip.web.celpip-set-2.5": "Your community can build either a new library or a new sports centre. Choose one and persuade the council it is the better choice.",
+    "celpip.web.celpip-set-2.6": "You ordered a product online but it arrived damaged. Explain the situation to customer service and say what you would like done.",
+    "celpip.web.celpip-set-2.7": "Do you think children spend too much time on screens? Give your opinion with reasons.",
+    "celpip.web.celpip-set-2.8": "Describe an unusual kitchen gadget to a friend over the phone so they understand what it does.",
+    "celpip.web.celpip-set-3.1": "A friend wants to go back to studying while working full-time. Give them advice on how to manage it.",
+    "celpip.web.celpip-set-3.2": "Talk about a time you received good news. What was it, and how did you celebrate?",
+    "celpip.web.celpip-set-3.3": "Describe a children's playground on a sunny afternoon: what you can see and hear and what people are doing.",
+    "celpip.web.celpip-set-3.4": "Looking at that playground, what do you think will happen as the weather changes later, and why?",
+    "celpip.web.celpip-set-3.5": "Your workplace can introduce either flexible hours or an extra week of holiday. Choose one and persuade your boss it is better.",
+    "celpip.web.celpip-set-3.6": "A delivery you paid for never arrived. Explain the situation to the company and say what you expect them to do.",
+    "celpip.web.celpip-set-3.7": "Do you think public transport should be free? Give your opinion with reasons.",
+    "celpip.web.celpip-set-3.8": "Describe an unusual piece of furniture to someone who cannot see it, so they can picture it.",
+    "celpip.web.celpip-set-4.1": "A friend is nervous about giving a presentation at work. Give them advice on how to prepare and stay calm.",
+    "celpip.web.celpip-set-4.2": "Talk about a time you tried something for the first time. What was it, and how did it go?",
+    "celpip.web.celpip-set-4.3": "Describe a café on a rainy day: what you can see and hear, and what the people inside are doing.",
+    "celpip.web.celpip-set-4.4": "Looking at that café, what do you think will happen when the rain stops, and why?",
+    "celpip.web.celpip-set-4.5": "Your family can spend a holiday at the beach or in the mountains. Choose one and persuade them it is the better choice.",
+    "celpip.web.celpip-set-4.6": "A repair you paid for has made the problem worse. Explain the situation and say what you want done about it.",
+    "celpip.web.celpip-set-4.7": "Do you think social media does more good than harm? Give your opinion with reasons.",
+    "celpip.web.celpip-set-4.8": "Describe an unusual musical instrument to a friend who has never seen it, so they understand how it works.",
+    "celpip.web.celpip-set-5.1": "A friend wants to start exercising but keeps giving up. Give them advice on how to stick with it.",
+    "celpip.web.celpip-set-5.2": "Talk about a time you worked as part of a team. What was your role, and what did you achieve?",
+    "celpip.web.celpip-set-5.3": "Describe a library reading room: what you can see and hear, and what the people there are doing.",
+    "celpip.web.celpip-set-5.4": "Looking at that library, what do you think will happen around closing time, and why?",
+    "celpip.web.celpip-set-5.5": "Your office can go fully paperless or keep printing documents. Choose one and persuade your colleagues it is the better choice.",
+    "celpip.web.celpip-set-5.6": "You were charged twice for the same service. Explain the situation to the company and say what you would like done.",
+    "celpip.web.celpip-set-5.7": "Do you think everyone should learn a second language? Give your opinion with reasons.",
+    "celpip.web.celpip-set-5.8": "Describe an unusual tool to a friend over the phone so they understand what it is used for.",
+    "celpip.web.celpip-set-6.1": "Your cousin has just arrived in Canada and wants to find a first job quickly, but has no Canadian work experience. Give them advice on how to find work.",
+    "celpip.web.celpip-set-6.2": "Talk about a time you had to move to a new home. What was difficult about it, and how did you settle in?",
+    "celpip.web.celpip-set-6.3": "Describe a community skating rink on a cold winter evening: who is there, what they are doing, and what you can see and hear.",
+    "celpip.web.celpip-set-6.4": "Looking at that same skating rink, what do you think will happen over the next half hour, and why?",
+    "celpip.web.celpip-set-6.5": "Your neighbourhood association has money for one project. Option A: a community garden with 20 rented plots, a tool shed and a water tap, costing $15,000. Option B: new lighting along the walking path by the river, with 30 LED lamps and two security cameras, costing $18,000. Choose one and persuade the association it is the better use of the money.",
+    "celpip.web.celpip-set-6.6": "Your manager has asked you to work this Saturday to finish an urgent project. However, you promised your sister weeks ago that you would help her move apartments that day, and she has already booked a truck. Choose one: talk to your manager, or talk to your sister. Explain the situation and what you propose.",
+    "celpip.web.celpip-set-6.7": "Some people believe large stores should be allowed to open 24 hours a day, seven days a week. Others think shops should close at night and on public holidays. What is your opinion? Give reasons and examples.",
+    "celpip.web.celpip-set-6.8": "You are at a second-hand shop and see an unusual-looking lamp. You think a friend who collects odd home decorations might want it. Call your friend and describe the lamp in detail: its shape, size, colour, material and how it turns on.",
+    "celpip.web.celpip-set-7.1": "A coworker of yours keeps getting interrupted in meetings and feels her ideas are ignored. Give her advice on how to make her voice heard.",
+    "celpip.web.celpip-set-7.2": "Talk about a time you lost something important. What was it, what did you do, and did you get it back?",
+    "celpip.web.celpip-set-7.3": "Describe a hardware store on a busy spring weekend: the customers, the staff, the products and the activity at the checkout.",
+    "celpip.web.celpip-set-7.4": "Looking at that same hardware store, what do you think will happen in the next hour, and why?",
+    "celpip.web.celpip-set-7.5": "Your family is choosing a car. Option A: a used minivan, six years old, 110,000 km, seats seven, $19,500, uses a lot of fuel. Option B: a new compact hybrid, seats five, $31,000, very fuel-efficient, with a five-year warranty. Choose one and persuade your partner it is the better choice.",
+    "celpip.web.celpip-set-7.6": "Your close friend has asked you to be a reference for a job at your company. You know your friend is often late and unreliable, and your boss trusts your judgement. Choose one: talk to your friend, or talk to your boss. Explain the situation and what you will do.",
+    "celpip.web.celpip-set-7.7": "Some people say that schools should replace handwriting lessons with keyboard and computer skills. Do you agree or disagree? Explain your opinion with reasons.",
+    "celpip.web.celpip-set-7.8": "You have found an unusual-looking backpack at a lost-and-found counter and think it might belong to your roommate. Call your roommate and describe it carefully so they can tell you if it is theirs.",
+    "celpip.web.celpip-set-8.1": "A friend wants to adopt a dog but lives in a small apartment and works long hours. Give your friend advice about whether to adopt and how to prepare.",
+    "celpip.web.celpip-set-8.2": "Talk about a time a neighbour helped you, or you helped a neighbour. What happened, and how did it affect your relationship?",
+    "celpip.web.celpip-set-8.3": "Describe a walk-in medical clinic waiting room on a Monday morning: the patients, the reception staff, and what is happening around the room.",
+    "celpip.web.celpip-set-8.4": "Looking at that same clinic waiting room, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-8.5": "Your office is planning its year-end celebration. Option A: a catered dinner at a downtown restaurant on a Friday evening, $60 per person, partners invited. Option B: an afternoon of bowling and pizza during work hours, $25 per person, employees only. Choose one and persuade the organising committee it is the better choice.",
+    "celpip.web.celpip-set-8.6": "You share a car with your brother. He returned it last night with an empty tank and a new scratch on the door, and he says the scratch was already there. You need the car for a job interview tomorrow morning. Choose one: talk to your brother, or talk to your parents who bought the car. Explain the problem and what you want to happen.",
+    "celpip.web.celpip-set-8.7": "Some people think that tipping in restaurants should be replaced by higher menu prices that include fair wages. Others want to keep tipping. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-8.8": "You are at a garage sale and see an unusual children's toy. Your sister has a five-year-old son. Call your sister and describe the toy in detail so she can decide whether to buy it.",
+    "celpip.web.celpip-set-9.1": "Your neighbour is planning to renovate his kitchen himself to save money, but he has never done this kind of work before. Give him advice.",
+    "celpip.web.celpip-set-9.2": "Talk about a time you had to deal with bad weather that affected your plans. What happened, and how did you handle it?",
+    "celpip.web.celpip-set-9.3": "Describe a public beach on a hot long-weekend afternoon in summer: the people, the activities, and what you can see on the sand and in the water.",
+    "celpip.web.celpip-set-9.4": "Looking at that same beach, what do you think will happen over the next few hours, and why?",
+    "celpip.web.celpip-set-9.5": "Your apartment building is choosing a new laundry system. Option A: coin-operated machines in the basement, $3 per load, eight washers and eight dryers. Option B: a card system with an app that shows which machines are free, $3.50 per load, six washers and six dryers. Choose one and persuade the building manager it is better for residents.",
+    "celpip.web.celpip-set-9.6": "Your teenage daughter wants to take a part-time job at a fast-food restaurant on weeknights. Your spouse thinks it will hurt her grades, but your daughter says she needs the money for a school trip. Choose one: talk to your daughter, or talk to your spouse. Explain the situation and your solution.",
+    "celpip.web.celpip-set-9.7": "Some people believe that cities should ban cars from downtown areas completely. Do you agree or disagree? Give reasons and examples.",
+    "celpip.web.celpip-set-9.8": "You are helping clean out an elderly relative's garage and find an unusual old object you cannot identify. Call a friend who knows about antiques and describe it as precisely as you can.",
+    "celpip.web.celpip-set-10.1": "A friend is thinking about buying a house now, but prices are high and interest rates may change. Give your friend advice about what to do.",
+    "celpip.web.celpip-set-10.2": "Talk about a time you disagreed with a decision made at work or school. What was the decision, and what did you do?",
+    "celpip.web.celpip-set-10.3": "Describe a large grocery store the evening before a major holiday: the shoppers, the shelves, the checkouts and the staff.",
+    "celpip.web.celpip-set-10.4": "Looking at that same grocery store, what do you think will happen before it closes tonight, and why?",
+    "celpip.web.celpip-set-10.5": "Your town is choosing a summer event. Option A: a three-day music festival in the main park with local and national bands, free entry, but road closures and noise until 11 p.m. Option B: a one-day cultural food fair in the community centre parking lot with 40 vendors, $5 entry, finishing at 7 p.m. Choose one and persuade the town council it is the better choice.",
+    "celpip.web.celpip-set-10.6": "Your neighbour's tree hangs over your fence, and its leaves block your gutters every autumn. Your neighbour is elderly and lives alone. You could hire someone to trim the tree yourself, or ask your neighbour to pay for it. Choose one: talk to your neighbour, or talk to your landlord. Explain the situation and your proposal.",
+    "celpip.web.celpip-set-10.7": "Some people think that employers should be allowed to check job applicants' social media accounts. Others say this is an invasion of privacy. What is your opinion? Explain why.",
+    "celpip.web.celpip-set-10.8": "You saw an unusual bicycle at a sports shop and think your father, who rides every weekend, might like it for his birthday. Call your mother and describe the bicycle in detail so she can decide whether it would suit him.",
+    "celpip.web.celpip-set-11.1": "Your younger brother is finishing high school and cannot decide between going to university or learning a trade such as plumbing or electrical work. Give him advice.",
+    "celpip.web.celpip-set-11.2": "Talk about a time you volunteered or did unpaid work for your community. What did you do, and what did you learn?",
+    "celpip.web.celpip-set-11.3": "Describe a busy airport departures hall during the winter holidays: the travellers, the staff, the screens and the line-ups.",
+    "celpip.web.celpip-set-11.4": "Looking at that same departures hall, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-11.5": "Your workplace is replacing its staff room furniture. Option A: a large shared table with 12 chairs, a coffee machine and a television, $4,000. Option B: several small sofas and armchairs, a quiet corner with a bookshelf, and a fridge, $4,500. Choose one and persuade your manager it is the better choice.",
+    "celpip.web.celpip-set-11.6": "Your best friend is getting married on the same day as an important certification exam you have been preparing for all year. The exam is only offered twice a year. Choose one: talk to your friend, or talk to the exam centre. Explain the situation and what you would like to happen.",
+    "celpip.web.celpip-set-11.7": "Some people believe that young adults should live with their parents until they can afford to buy a home. Others think they should move out as early as possible. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-11.8": "While shopping online you saw an unusual-looking coat that you think would suit your partner for the Canadian winter. Call your partner and describe the coat in detail: its style, material, colour and any special features.",
+    "celpip.web.celpip-set-12.1": "A friend's landlord wants to increase the rent by 15 percent. Your friend likes the apartment but is worried about money. Give advice on what your friend should do.",
+    "celpip.web.celpip-set-12.2": "Talk about a time you made a mistake that taught you an important lesson. What happened, and what did you learn?",
+    "celpip.web.celpip-set-12.3": "Describe a community centre gym during an evening drop-in basketball session: the players, the spectators, and what else is happening in the room.",
+    "celpip.web.celpip-set-12.4": "Looking at that same gym, what do you think will happen before the session ends, and why?",
+    "celpip.web.celpip-set-12.5": "Your local school is raising money and must choose one fundraiser. Option A: a weekly bake sale for two months, run by parent volunteers, expected to raise $2,500. Option B: a single evening silent auction with donated prizes from local businesses, needing a rented hall for $800, expected to raise $6,000. Choose one and persuade the parent council it is the better choice.",
+    "celpip.web.celpip-set-12.6": "Your coworker has been taking credit for your ideas in team meetings. Your manager has just praised her in front of everyone for a plan that was mainly yours. Choose one: talk to your coworker, or talk to your manager. Explain the situation and what you want to happen.",
+    "celpip.web.celpip-set-12.7": "Some people think that public libraries are no longer necessary because information is available online. Do you agree or disagree? Explain your opinion.",
+    "celpip.web.celpip-set-12.8": "You are at a craft fair and see an unusual-looking clock made by a local artist. Your friend is decorating her new office. Call her and describe the clock in detail so she can decide whether she wants it.",
+    "celpip.web.celpip-set-13.1": "Your friend wants to quit their job to start a small catering business but has a young family to support. Give your friend advice.",
+    "celpip.web.celpip-set-13.2": "Talk about a time you had a problem with a service, such as a bank, phone company or government office. What happened, and how was it resolved?",
+    "celpip.web.celpip-set-13.3": "Describe a campground in a provincial park on a summer evening: the tents and trailers, the campers, and the activities taking place.",
+    "celpip.web.celpip-set-13.4": "Looking at that same campground, what do you think will happen later tonight, and why?",
+    "celpip.web.celpip-set-13.5": "You are choosing a phone plan for your family of four. Option A: a shared plan with 40 GB of data for $160 a month on a two-year contract, including two free phones. Option B: four separate prepaid plans with 15 GB each for $35 each a month, no contract, but you must buy your own phones. Choose one and persuade your family it is the better option.",
+    "celpip.web.celpip-set-13.6": "You are carpooling to work with a colleague every day. Recently he has been arriving 15 minutes late, and you have been late for work three times this month. He is going through a difficult divorce. Choose one: talk to your colleague, or talk to your supervisor. Explain the situation and what you propose.",
+    "celpip.web.celpip-set-13.7": "Some people believe that grocery stores should be required to donate unsold food instead of throwing it away. What is your opinion? Give reasons and examples.",
+    "celpip.web.celpip-set-13.8": "You have just seen an unusual-looking tent at an outdoor equipment store. Your friend is planning a camping trip next month. Call your friend and describe the tent in detail: its shape, size, how it is set up and any special features.",
+    "celpip.web.celpip-set-14.1": "A friend has been feeling lonely since moving to a new city in Canada. Give your friend advice on how to meet people and build a social life.",
+    "celpip.web.celpip-set-14.2": "Talk about a time you had to make a difficult choice between two good options. What were they, and what did you decide?",
+    "celpip.web.celpip-set-14.3": "Describe a pharmacy counter on a busy weekday afternoon: the customers, the pharmacists, and what you can see on the shelves and counters.",
+    "celpip.web.celpip-set-14.4": "Looking at that same pharmacy, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-14.5": "Your apartment building has a vacant ground-floor room. Option A: turn it into a small fitness room with two treadmills, a bike and free weights, costing each unit $10 extra per month. Option B: turn it into a secure parcel room with lockers so deliveries are not stolen, costing each unit $4 extra per month. Choose one and persuade the building committee it is the better choice.",
+    "celpip.web.celpip-set-14.6": "Your elderly mother wants to keep driving, but you have noticed she has had several small accidents recently. She says driving is her independence. Choose one: talk to your mother, or talk to her family doctor. Explain your concerns and what you suggest.",
+    "celpip.web.celpip-set-14.7": "Some people think that companies should give employees a four-day work week with the same pay. Others say it would hurt productivity. What is your opinion? Explain your reasons.",
+    "celpip.web.celpip-set-14.8": "At a friend's house you saw an unusual-looking coffee maker that you really liked. Call your partner, who is shopping at a department store, and describe it in detail so they can find the same model.",
+    "celpip.web.celpip-set-15.1": "Your neighbour's son is spending all his free time playing video games and his grades are dropping. Your neighbour asks you for advice. Give your advice.",
+    "celpip.web.celpip-set-15.2": "Talk about a time you were very proud of someone close to you. What did they do, and how did you show your pride?",
+    "celpip.web.celpip-set-15.3": "Describe a city bus stop on a snowy winter morning: the people waiting, the weather, the traffic and what is going on around the stop.",
+    "celpip.web.celpip-set-15.4": "Looking at that same bus stop, what do you think will happen in the next 20 minutes, and why?",
+    "celpip.web.celpip-set-15.5": "Your family wants to get more exercise together. Option A: a family membership at the local recreation centre with a pool and classes, $90 a month, 15 minutes' drive away. Option B: buy two bicycles and a child trailer for $1,200 once, and ride on local trails, weather permitting. Choose one and persuade your family it is the better choice.",
+    "celpip.web.celpip-set-15.6": "You lent $500 to a close friend six months ago. He promised to pay you back in two months, but has not mentioned it since. You just saw photos of him on an expensive vacation. Choose one: talk to your friend directly, or talk to a mutual friend for advice. Explain the situation and what you plan to do.",
+    "celpip.web.celpip-set-15.7": "Some people believe that every high school student should be required to complete 40 hours of community volunteer work to graduate. Do you agree or disagree? Give reasons.",
+    "celpip.web.celpip-set-15.8": "You are at a garden centre and see an unusual-looking bird feeder. Your father loves watching birds in his backyard. Call him and describe the bird feeder in detail so he can decide whether he wants it.",
+    "celpip.web.celpip-set-16.1": "A friend has received two job offers: one at a large corporation and one at a small start-up. Give your friend advice on how to decide.",
+    "celpip.web.celpip-set-16.2": "Talk about a time you were late for something important. What happened, and what were the consequences?",
+    "celpip.web.celpip-set-16.3": "Describe a car repair shop on a busy morning: the mechanics, the cars, the customers waiting and what is happening in the service area.",
+    "celpip.web.celpip-set-16.4": "Looking at that same repair shop, what do you think will happen before the end of the day, and why?",
+    "celpip.web.celpip-set-16.5": "Your company is choosing a location for its annual team-building day. Option A: a full-day ropes course and zip-line park two hours away by bus, $150 per person, physically demanding. Option B: a cooking class at a local culinary school downtown, $95 per person, where teams prepare a meal together. Choose one and persuade your manager it is the better choice.",
+    "celpip.web.celpip-set-16.6": "Your upstairs neighbour plays loud music late on weeknights. You have a newborn baby who keeps waking up. You have already left one polite note, but nothing changed. Choose one: talk to your neighbour face to face, or talk to the building manager. Explain the situation and what you would like to happen.",
+    "celpip.web.celpip-set-16.7": "Some people think that single-use plastic bags and containers should be completely banned in Canada. Others think this goes too far. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-16.8": "You are in a furniture store and see an unusual-looking crib that converts into other pieces of furniture. Your friend is expecting a baby. Call your friend and describe it in detail.",
+    "celpip.web.celpip-set-17.1": "Your friend is planning a wedding and is under pressure from family to have a large, expensive ceremony, but she and her fiancé would prefer something small. Give her advice.",
+    "celpip.web.celpip-set-17.2": "Talk about a time you used public services in your community, such as a recreation centre, library program or settlement agency. What was your experience?",
+    "celpip.web.celpip-set-17.3": "Describe a school parking lot at the end of the school day: the parents, the children, the buses, the cars and the staff.",
+    "celpip.web.celpip-set-17.4": "Looking at that same parking lot, what do you think will happen in the next 15 minutes, and why?",
+    "celpip.web.celpip-set-17.5": "Your workplace is choosing how employees get to a new office in a business park outside the city. Option A: a free company shuttle bus from the subway station every 30 minutes, costing the company $80,000 a year. Option B: a monthly transportation allowance of $100 for each employee to use however they want. Choose one and persuade your director it is the better option.",
+    "celpip.web.celpip-set-17.6": "You are the organiser of a weekly community soccer game. One regular player is very aggressive and has injured two people this season, but he is also the person who books and pays for the field. Choose one: talk to the aggressive player, or talk to the other players. Explain the situation and what you propose.",
+    "celpip.web.celpip-set-17.7": "Some people believe that cash will disappear completely and only electronic payment will be used in the future. Is this a good thing or a bad thing? Give your opinion with reasons.",
+    "celpip.web.celpip-set-17.8": "You are at a pet store and see an unusual-looking cat bed. Your roommate has two cats. Call your roommate and describe the cat bed in detail so they can decide whether to buy it.",
+    "celpip.web.celpip-set-18.1": "A coworker wants to ask for a raise but is afraid her manager will say no. Give her advice on how to prepare and what to say.",
+    "celpip.web.celpip-set-18.2": "Talk about a time you went on a trip that did not go as planned. What went wrong, and how did you deal with it?",
+    "celpip.web.celpip-set-18.3": "Describe a downtown street during a summer street festival: the vendors, the performers, the crowds and the decorations.",
+    "celpip.web.celpip-set-18.4": "Looking at that same street festival, what do you think will happen as evening falls, and why?",
+    "celpip.web.celpip-set-18.5": "Your sister is choosing a daycare for her two-year-old. Option A: a large licensed daycare centre near her office, $1,400 a month, open 7 a.m. to 6 p.m., with a waiting list of four months. Option B: a home daycare run by a retired teacher two blocks from her house, $1,050 a month, open 8 a.m. to 5 p.m., available immediately, with only four children. Choose one and persuade your sister it is the better option.",
+    "celpip.web.celpip-set-18.6": "You are a team leader. Two of your staff members have both asked for the same two weeks off in July. One booked a family trip abroad months ago without getting approval; the other asked first but has no fixed plans. Only one can be away. Choose one person to talk to, explain the situation and your decision.",
+    "celpip.web.celpip-set-18.7": "Some people say that it is better to rent a home than to buy one. Do you agree or disagree? Explain your opinion with reasons.",
+    "celpip.web.celpip-set-18.8": "You are helping a friend move and you find an unusual-looking kitchen appliance in a box. Your friend is not there. Call your friend and describe it so they can tell you whether to keep it or donate it.",
+    "celpip.web.celpip-set-19.1": "A friend is finding it hard to balance caring for a sick parent with a full-time job. Give your friend advice.",
+    "celpip.web.celpip-set-19.2": "Talk about a time you had to give someone bad news. What was it, and how did you do it?",
+    "celpip.web.celpip-set-19.3": "Describe the inside of a bank branch on a payday Friday: the customers, the tellers, the line-up and what is happening at the machines.",
+    "celpip.web.celpip-set-19.4": "Looking at that same bank branch, what do you think will happen in the next hour, and why?",
+    "celpip.web.celpip-set-19.5": "Your town has received funding to improve the main shopping street. Option A: widen the sidewalks and add benches, trees and bike racks, which removes 40 parking spaces. Option B: build a two-level parking garage at the end of the street with 150 spaces, charging $2 per hour. Choose one and persuade the town council it is the better choice.",
+    "celpip.web.celpip-set-19.6": "Your friend asked you to look after her house plants and mail while she was on vacation. You forgot for a week, and several of her expensive plants died. She returns tomorrow. Choose one: talk to your friend before she gets home, or replace the plants and then tell her. Explain the situation and what you will do.",
+    "celpip.web.celpip-set-19.7": "Some people think that parents should limit their children's after-school activities so they have more free time to play. Others believe organised activities are better. What is your opinion?",
+    "celpip.web.celpip-set-19.8": "You are at an electronics store and see an unusual-looking speaker. Your brother loves music and his birthday is next week. Call him and describe the speaker in detail so he can decide if he wants it.",
+    "celpip.web.celpip-set-20.1": "Your friend has been offered a well-paid job in northern Canada, in a remote town with long, dark winters. Give your friend advice about whether to take it.",
+    "celpip.web.celpip-set-20.2": "Talk about a time you learned something important from an older person. Who was it, and what did you learn?",
+    "celpip.web.celpip-set-20.3": "Describe a busy restaurant kitchen during the dinner rush: the cooks, the servers, the equipment and the noise.",
+    "celpip.web.celpip-set-20.4": "Looking at that same restaurant kitchen, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-20.5": "You and your partner are choosing where to live. Option A: a two-bedroom condo downtown, $2,600 a month, walking distance to both your jobs, no yard. Option B: a three-bedroom townhouse in the suburbs, $2,400 a month, with a small backyard, but each of you would commute 50 minutes each way. Choose one and persuade your partner it is the better choice.",
+    "celpip.web.celpip-set-20.6": "Your manager has asked you to keep it secret that the company is about to lay off several people. One of your close colleagues, who may be affected, is about to sign a mortgage on a new house. Choose one: talk to your colleague, or talk to your manager. Explain the situation and what you will do.",
+    "celpip.web.celpip-set-20.7": "Some people believe that governments should spend more money on public parks and green spaces than on new roads. Do you agree or disagree? Give reasons.",
+    "celpip.web.celpip-set-20.8": "You are at a hobby shop and see an unusual-looking board game. Your friends meet every Friday for a games night. Call one of them and describe the game in detail: its board, pieces and how you think it is played.",
+    "celpip.web.celpip-set-21.1": "Your friend just bought a new car and has already received two speeding tickets. Give your friend advice about their driving.",
+    "celpip.web.celpip-set-21.2": "Talk about a time you celebrated a holiday or tradition in a new or different way. What did you do, and how did you feel?",
+    "celpip.web.celpip-set-21.3": "Describe a hospital emergency waiting area late on a Saturday night: the patients, the staff, the security and what you can see and hear.",
+    "celpip.web.celpip-set-21.4": "Looking at that same emergency waiting area, what do you think will happen over the next few hours, and why?",
+    "celpip.web.celpip-set-21.5": "Your workplace wants to reward its top-performing employee each quarter. Option A: a $300 bonus added to their pay. Option B: an extra paid day off plus a reserved parking spot for three months. Choose one and persuade your human resources manager it is the better reward.",
+    "celpip.web.celpip-set-21.6": "Your neighbours are going on holiday and asked you to feed their cat. While inside, you notice water leaking from under their dishwasher onto the floor. You cannot reach them by phone. Choose one: call their emergency contact, or call a plumber yourself. Explain the situation and your decision.",
+    "celpip.web.celpip-set-21.7": "Some people say that working for one company for your whole career is better than changing jobs often. What is your opinion? Give reasons and examples.",
+    "celpip.web.celpip-set-21.8": "You are at a shoe store and see unusual-looking winter boots. Your mother walks to work every day in the snow. Call her and describe the boots in detail so she can decide whether to buy them.",
+    "celpip.web.celpip-set-22.1": "A friend wants to buy a puppy from an online seller he has never met, and the price seems very low. Give your friend advice.",
+    "celpip.web.celpip-set-22.2": "Talk about a time you had to work or study with someone you did not get along with. What happened, and how did you manage?",
+    "celpip.web.celpip-set-22.3": "Describe a children's birthday party at an indoor play centre: the children, the parents, the staff, the decorations and the food.",
+    "celpip.web.celpip-set-22.4": "Looking at that same birthday party, what do you think will happen before it ends, and why?",
+    "celpip.web.celpip-set-22.5": "Your family is planning a one-week summer vacation. Option A: drive to a lakeside cottage in Ontario, $1,400 for the week, with a canoe and fishing but no internet. Option B: fly to Vancouver and stay in a hotel downtown, $3,200 for flights and hotel, with city tours and restaurants. Choose one and persuade your family it is the better choice.",
+    "celpip.web.celpip-set-22.6": "You are a volunteer coach of a children's hockey team. A parent is shouting at their child and at the referee during every game, and other parents have complained to you. This parent also donates money for the team's equipment. Choose one: talk to the parent, or talk to the league organiser. Explain the situation and what you propose.",
+    "celpip.web.celpip-set-22.7": "Some people think that professional athletes and entertainers are paid too much money. Do you agree or disagree? Explain your opinion.",
+    "celpip.web.celpip-set-22.8": "You are in a gift shop and see an unusual-looking water bottle. Your friend often forgets to drink water at work. Call your friend and describe the water bottle in detail, including how it works.",
+    "celpip.web.celpip-set-23.1": "Your sister wants to go back to work after five years at home with her children but is worried her skills are out of date. Give her advice.",
+    "celpip.web.celpip-set-23.2": "Talk about a time you received excellent customer service. What happened, and why did it impress you?",
+    "celpip.web.celpip-set-23.3": "Describe a ferry terminal on a long-weekend Friday afternoon: the cars lined up, the passengers, the staff and the activity around the terminal.",
+    "celpip.web.celpip-set-23.4": "Looking at that same ferry terminal, what do you think will happen over the next two hours, and why?",
+    "celpip.web.celpip-set-23.5": "Your office manager is choosing a new coffee service. Option A: a single-cup pod machine, $35 per employee per year, quick and easy, but with lots of plastic waste. Option B: a bean-to-cup espresso machine, $55 per employee per year, takes longer, but uses local coffee beans and produces almost no waste. Choose one and persuade the office manager it is the better choice.",
+    "celpip.web.celpip-set-23.6": "Your friend has invited you to invest $5,000 in a new restaurant he is opening. You have the money saved, but you were planning to use it for a course to improve your career. He says he is counting on you. Choose one: talk to your friend, or talk to your partner about it. Explain the situation and your decision.",
+    "celpip.web.celpip-set-23.7": "Some people believe that online shopping is destroying local businesses and communities. Others say it gives consumers more choice. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-23.8": "You are at a hardware store and see an unusual-looking snow shovel. Your elderly neighbour has back problems and still clears his own driveway. Call him and describe the shovel so he can decide whether to buy it.",
+    "celpip.web.celpip-set-24.1": "Your friend has been offered a chance to study abroad for a year, but her boyfriend does not want her to go. Give her advice.",
+    "celpip.web.celpip-set-24.2": "Talk about a time you got lost or were in an unfamiliar place without directions. What happened, and how did you find your way?",
+    "celpip.web.celpip-set-24.3": "Describe a used car dealership on a Saturday afternoon: the cars on the lot, the salespeople, the customers and what they are doing.",
+    "celpip.web.celpip-set-24.4": "Looking at that same car dealership, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-24.5": "Your community centre wants to add a new program for seniors. Option A: twice-weekly computer and smartphone classes with a paid instructor, $6,000 a year, for 15 participants. Option B: a weekly social lunch with a guest speaker, run by volunteers, $4,000 a year for food, open to 40 participants. Choose one and persuade the centre director it is the better choice.",
+    "celpip.web.celpip-set-24.6": "You recently found out that your roommate has been inviting a friend to stay overnight several times a week without asking you. The friend uses the shower and kitchen but does not pay anything. Your roommate is otherwise very easy to live with. Choose one: talk to your roommate, or talk to your landlord. Explain the situation and what you want.",
+    "celpip.web.celpip-set-24.7": "Some people think that children should be paid an allowance for doing household chores. Others say chores should be done without pay. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-24.8": "You are at a sports store and see an unusual-looking pair of skis. Your cousin is planning to learn to ski this winter. Call your cousin and describe the skis in detail.",
+    "celpip.web.celpip-set-25.1": "A friend is thinking about using a payday loan to cover rent this month because his paycheque is late. Give him advice.",
+    "celpip.web.celpip-set-25.2": "Talk about a time you changed your mind about someone after getting to know them better. What happened?",
+    "celpip.web.celpip-set-25.3": "Describe a public swimming pool during a family swim on a Sunday afternoon: the swimmers, the lifeguards, the families and the noise.",
+    "celpip.web.celpip-set-25.4": "Looking at that same swimming pool, what do you think will happen in the next half hour, and why?",
+    "celpip.web.celpip-set-25.5": "Your workplace is going to offer a new employee benefit. Option A: a gym membership subsidy of $50 a month for every employee. Option B: a mental health program giving every employee up to eight free counselling sessions a year. Both cost the company about the same. Choose one and persuade your manager it is the better choice.",
+    "celpip.web.celpip-set-25.6": "Your neighbour asked you to sign a petition against a new homeless shelter planned for your street. You think the shelter is needed, but most of your neighbours oppose it, and you do not want to damage your relationships with them. Choose one: talk to your neighbour, or talk to the city councillor. Explain your position and what you suggest.",
+    "celpip.web.celpip-set-25.7": "Some people believe that the minimum age for getting a driver's licence should be raised to 18. Do you agree or disagree? Explain your opinion.",
+    "celpip.web.celpip-set-25.8": "You are at a craft market and see an unusual-looking chair made from recycled materials. Your friend loves unique furniture for her patio. Call her and describe the chair in detail.",
+    "celpip.web.celpip-set-26.1": "Your neighbour wants to install solar panels on her house but is unsure if it is worth the cost. Give her advice.",
+    "celpip.web.celpip-set-26.2": "Talk about a time you had to wait a very long time for something. What were you waiting for, and how did you feel?",
+    "celpip.web.celpip-set-26.3": "Describe an auto-service gas station during a long-weekend road trip morning: the cars, the drivers, the convenience store and what people are doing.",
+    "celpip.web.celpip-set-26.4": "Looking at that same gas station, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-26.5": "Your family is choosing a pet. Option A: a young rescue dog from the local shelter, adoption fee $350, needs two walks a day and training. Option B: two guinea pigs from a breeder, $120 plus a $200 cage, need daily feeding and weekly cleaning, but no walks. Choose one and persuade your family it is the better choice.",
+    "celpip.web.celpip-set-26.6": "Your manager has asked you to train a new employee. You soon discover that the new employee is the manager's nephew, and he is making serious mistakes that customers are noticing. Choose one: talk to the new employee, or talk to your manager. Explain the situation and what you propose.",
+    "celpip.web.celpip-set-26.7": "Some people say that everyone should learn basic first aid at school. Others think this is not the responsibility of schools. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-26.8": "You are at a toy store and see an unusual-looking robot kit. Your nephew is interested in science and technology. Call your sister and describe the kit in detail so she can decide whether to buy it for him.",
+    "celpip.web.celpip-set-27.1": "A friend keeps spending more money than she earns and now has credit card debt. Give her advice on how to take control of her finances.",
+    "celpip.web.celpip-set-27.2": "Talk about a time you organised an event, such as a party, meeting or trip. What did you do, and how did it go?",
+    "celpip.web.celpip-set-27.3": "Describe a post office on the busiest day before the winter holidays: the customers, the parcels, the clerks and the line-up.",
+    "celpip.web.celpip-set-27.4": "Looking at that same post office, what do you think will happen before closing time, and why?",
+    "celpip.web.celpip-set-27.5": "Your apartment building is choosing a new rule about outdoor space. Option A: allow barbecues on balconies, with a ban on charcoal and fines for complaints. Option B: ban balcony barbecues and install two shared gas barbecues in the courtyard that residents book online. Choose one and persuade the building's residents' committee it is the better choice.",
+    "celpip.web.celpip-set-27.6": "You are in charge of hiring a new assistant at your office. Your best friend's daughter has applied and is qualified, but another candidate with more experience also applied. Your friend has called you twice to ask about the decision. Choose one: talk to your friend, or talk to your manager. Explain the situation and your plan.",
+    "celpip.web.celpip-set-27.7": "Some people think that public transit should run all night in large Canadian cities. Others think it is too expensive. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-27.8": "You are at a market and see an unusual-looking umbrella. Your friend lives in Vancouver, where it rains a lot. Call your friend and describe the umbrella in detail, including any special features.",
+    "celpip.web.celpip-set-28.1": "Your colleague is feeling burned out because he is working evenings and weekends to meet deadlines. Give him advice.",
+    "celpip.web.celpip-set-28.2": "Talk about a time you had to adapt to a new culture or way of doing things. What was different, and how did you adjust?",
+    "celpip.web.celpip-set-28.3": "Describe a city park in autumn on a Sunday afternoon: the trees, the people, the animals, and the activities taking place.",
+    "celpip.web.celpip-set-28.4": "Looking at that same park, what do you think will happen as the sun begins to set, and why?",
+    "celpip.web.celpip-set-28.5": "You are buying a new mattress. Option A: a mattress from a local store, $1,200, which you can test in the store, delivered free with a 10-year warranty. Option B: a mattress-in-a-box from an online company, $750, with a 100-night free trial and free returns, but you cannot test it before buying. Choose one and persuade your partner it is the better option.",
+    "celpip.web.celpip-set-28.6": "Your neighbour has asked to park his second car in your driveway while his own driveway is being repaired. He says it will take one week, but it has now been a month and you need the space for a visiting relative. Choose one: talk to your neighbour, or ask your relative to park on the street. Explain the situation and what you propose.",
+    "celpip.web.celpip-set-28.7": "Some people think that students should wear school uniforms. Others believe students should be free to choose their own clothes. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-28.8": "You are in a kitchen supply store and see an unusual-looking cutting board. Your friend loves cooking. Call your friend and describe the cutting board in detail, including its shape and special features.",
+    "celpip.web.celpip-set-29.1": "A friend was offered a management position, but she would have to supervise her former teammates, including her closest friend at work. Give her advice.",
+    "celpip.web.celpip-set-29.2": "Talk about a time you had a health problem or injury that changed your routine. What happened, and how did you cope?",
+    "celpip.web.celpip-set-29.3": "Describe a busy shopping mall food court at lunchtime on a weekday: the restaurants, the customers, the tables and the cleaning staff.",
+    "celpip.web.celpip-set-29.4": "Looking at that same food court, what do you think will happen over the next hour, and why?",
+    "celpip.web.celpip-set-29.5": "Your town's recreation department can offer one new summer program for teenagers. Option A: a six-week paid job training program with local businesses, 20 places, $30,000. Option B: an outdoor adventure camp with canoeing, hiking and camping, 60 places, $30,000. Choose one and persuade the recreation director it is the better choice.",
+    "celpip.web.celpip-set-29.6": "You are travelling with a friend. You have both saved for this trip, but your friend wants to spend most of the money on expensive restaurants, while you want to see more places. You still have five days left. Choose one: talk to your friend, or change the plan without discussing it. Explain the situation and what you suggest.",
+    "celpip.web.celpip-set-29.7": "Some people believe that employees should be allowed to bring their pets to work. Do you agree or disagree? Give reasons.",
+    "celpip.web.celpip-set-29.8": "You are in a bookstore and see an unusual-looking book that is also a toy. Your friend's daughter is turning three. Call your friend and describe the book in detail.",
+    "celpip.web.celpip-set-30.1": "Your friend has failed his driving test twice and is losing confidence. Give him advice on how to pass next time.",
+    "celpip.web.celpip-set-30.2": "Talk about a time you were treated unfairly. What happened, and what did you do about it?",
+    "celpip.web.celpip-set-30.3": "Describe a large outdoor parking lot at a shopping centre on Boxing Day: the cars, the shoppers, the traffic and the weather.",
+    "celpip.web.celpip-set-30.4": "Looking at that same parking lot, what do you think will happen over the next few hours, and why?",
+    "celpip.web.celpip-set-30.5": "Your family wants to upgrade your home heating. Option A: a high-efficiency gas furnace, $5,500 installed, cheaper to run in the short term. Option B: an electric heat pump, $12,000 installed but with a $5,000 government rebate, which also cools the house in summer. Choose one and persuade your family it is the better choice.",
+    "celpip.web.celpip-set-30.6": "You and a coworker share a project. Your coworker has been leaving early every day because she says she has a family emergency, and you are doing most of the work. The deadline is in two days. Choose one: talk to your coworker, or talk to your supervisor. Explain the situation and what you propose.",
+    "celpip.web.celpip-set-30.7": "Some people say that people should be allowed to keep chickens in their backyards in cities. Others think this is a bad idea. What is your opinion? Give reasons.",
+    "celpip.web.celpip-set-30.8": "You see an unusual-looking garden tool at a gardening show. Your grandmother loves gardening but has trouble bending down. Call her and describe the tool in detail, explaining how it works."
   },
   "parts": [
     {
@@ -45,13 +276,413 @@
         {
           "id": "celpip.advice.001",
           "say_line": "celpip.advice.001",
-          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
-          "followups": []
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 20
+          },
+          "followups": [],
+          "set": "celpip-classic"
         },
         {
           "id": "celpip.advice.002",
           "say_line": "celpip.advice.002",
-          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 20
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.1",
+          "say_line": "celpip.web.celpip-set-1.1",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.1",
+          "say_line": "celpip.web.celpip-set-2.1",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.1",
+          "say_line": "celpip.web.celpip-set-3.1",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.1",
+          "say_line": "celpip.web.celpip-set-4.1",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.1",
+          "say_line": "celpip.web.celpip-set-5.1",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.1",
+          "say_line": "celpip.web.celpip-set-6.1",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.1",
+          "say_line": "celpip.web.celpip-set-7.1",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.1",
+          "say_line": "celpip.web.celpip-set-8.1",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.1",
+          "say_line": "celpip.web.celpip-set-9.1",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.1",
+          "say_line": "celpip.web.celpip-set-10.1",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.1",
+          "say_line": "celpip.web.celpip-set-11.1",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.1",
+          "say_line": "celpip.web.celpip-set-12.1",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.1",
+          "say_line": "celpip.web.celpip-set-13.1",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.1",
+          "say_line": "celpip.web.celpip-set-14.1",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.1",
+          "say_line": "celpip.web.celpip-set-15.1",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.1",
+          "say_line": "celpip.web.celpip-set-16.1",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.1",
+          "say_line": "celpip.web.celpip-set-17.1",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.1",
+          "say_line": "celpip.web.celpip-set-18.1",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.1",
+          "say_line": "celpip.web.celpip-set-19.1",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.1",
+          "say_line": "celpip.web.celpip-set-20.1",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.1",
+          "say_line": "celpip.web.celpip-set-21.1",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.1",
+          "say_line": "celpip.web.celpip-set-22.1",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.1",
+          "say_line": "celpip.web.celpip-set-23.1",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.1",
+          "say_line": "celpip.web.celpip-set-24.1",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.1",
+          "say_line": "celpip.web.celpip-set-25.1",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.1",
+          "say_line": "celpip.web.celpip-set-26.1",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.1",
+          "say_line": "celpip.web.celpip-set-27.1",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.1",
+          "say_line": "celpip.web.celpip-set-28.1",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.1",
+          "say_line": "celpip.web.celpip-set-29.1",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.1",
+          "say_line": "celpip.web.celpip-set-30.1",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
           "followups": []
         }
       ]
@@ -64,13 +695,413 @@
         {
           "id": "celpip.experience.001",
           "say_line": "celpip.experience.001",
-          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
-          "followups": []
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 15
+          },
+          "followups": [],
+          "set": "celpip-classic"
         },
         {
           "id": "celpip.experience.002",
           "say_line": "celpip.experience.002",
-          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 15
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.2",
+          "say_line": "celpip.web.celpip-set-1.2",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.2",
+          "say_line": "celpip.web.celpip-set-2.2",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.2",
+          "say_line": "celpip.web.celpip-set-3.2",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.2",
+          "say_line": "celpip.web.celpip-set-4.2",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.2",
+          "say_line": "celpip.web.celpip-set-5.2",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.2",
+          "say_line": "celpip.web.celpip-set-6.2",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.2",
+          "say_line": "celpip.web.celpip-set-7.2",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.2",
+          "say_line": "celpip.web.celpip-set-8.2",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.2",
+          "say_line": "celpip.web.celpip-set-9.2",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.2",
+          "say_line": "celpip.web.celpip-set-10.2",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.2",
+          "say_line": "celpip.web.celpip-set-11.2",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.2",
+          "say_line": "celpip.web.celpip-set-12.2",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.2",
+          "say_line": "celpip.web.celpip-set-13.2",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.2",
+          "say_line": "celpip.web.celpip-set-14.2",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.2",
+          "say_line": "celpip.web.celpip-set-15.2",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.2",
+          "say_line": "celpip.web.celpip-set-16.2",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.2",
+          "say_line": "celpip.web.celpip-set-17.2",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.2",
+          "say_line": "celpip.web.celpip-set-18.2",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.2",
+          "say_line": "celpip.web.celpip-set-19.2",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.2",
+          "say_line": "celpip.web.celpip-set-20.2",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.2",
+          "say_line": "celpip.web.celpip-set-21.2",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.2",
+          "say_line": "celpip.web.celpip-set-22.2",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.2",
+          "say_line": "celpip.web.celpip-set-23.2",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.2",
+          "say_line": "celpip.web.celpip-set-24.2",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.2",
+          "say_line": "celpip.web.celpip-set-25.2",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.2",
+          "say_line": "celpip.web.celpip-set-26.2",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.2",
+          "say_line": "celpip.web.celpip-set-27.2",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.2",
+          "say_line": "celpip.web.celpip-set-28.2",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.2",
+          "say_line": "celpip.web.celpip-set-29.2",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.2",
+          "say_line": "celpip.web.celpip-set-30.2",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
           "followups": []
         }
       ]
@@ -83,8 +1114,407 @@
         {
           "id": "celpip.scene.001",
           "say_line": "celpip.scene.001",
-          "stimulus": { "type": "image", "ref": "scene/park.png", "shown": true },
-          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "stimulus": {
+            "type": "image",
+            "ref": "scene/park.png",
+            "shown": true
+          },
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 15
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.3",
+          "say_line": "celpip.web.celpip-set-1.3",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.3",
+          "say_line": "celpip.web.celpip-set-2.3",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.3",
+          "say_line": "celpip.web.celpip-set-3.3",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.3",
+          "say_line": "celpip.web.celpip-set-4.3",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.3",
+          "say_line": "celpip.web.celpip-set-5.3",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.3",
+          "say_line": "celpip.web.celpip-set-6.3",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.3",
+          "say_line": "celpip.web.celpip-set-7.3",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.3",
+          "say_line": "celpip.web.celpip-set-8.3",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.3",
+          "say_line": "celpip.web.celpip-set-9.3",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.3",
+          "say_line": "celpip.web.celpip-set-10.3",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.3",
+          "say_line": "celpip.web.celpip-set-11.3",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.3",
+          "say_line": "celpip.web.celpip-set-12.3",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.3",
+          "say_line": "celpip.web.celpip-set-13.3",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.3",
+          "say_line": "celpip.web.celpip-set-14.3",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.3",
+          "say_line": "celpip.web.celpip-set-15.3",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.3",
+          "say_line": "celpip.web.celpip-set-16.3",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.3",
+          "say_line": "celpip.web.celpip-set-17.3",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.3",
+          "say_line": "celpip.web.celpip-set-18.3",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.3",
+          "say_line": "celpip.web.celpip-set-19.3",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.3",
+          "say_line": "celpip.web.celpip-set-20.3",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.3",
+          "say_line": "celpip.web.celpip-set-21.3",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.3",
+          "say_line": "celpip.web.celpip-set-22.3",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.3",
+          "say_line": "celpip.web.celpip-set-23.3",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.3",
+          "say_line": "celpip.web.celpip-set-24.3",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.3",
+          "say_line": "celpip.web.celpip-set-25.3",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.3",
+          "say_line": "celpip.web.celpip-set-26.3",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.3",
+          "say_line": "celpip.web.celpip-set-27.3",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.3",
+          "say_line": "celpip.web.celpip-set-28.3",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.3",
+          "say_line": "celpip.web.celpip-set-29.3",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.3",
+          "say_line": "celpip.web.celpip-set-30.3",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
           "followups": []
         }
       ]
@@ -97,8 +1527,407 @@
         {
           "id": "celpip.predictions.001",
           "say_line": "celpip.predictions.001",
-          "stimulus": { "type": "image", "ref": "scene/park.png", "shown": true },
-          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "stimulus": {
+            "type": "image",
+            "ref": "scene/park.png",
+            "shown": true
+          },
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 15
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.4",
+          "say_line": "celpip.web.celpip-set-1.4",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.4",
+          "say_line": "celpip.web.celpip-set-2.4",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.4",
+          "say_line": "celpip.web.celpip-set-3.4",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.4",
+          "say_line": "celpip.web.celpip-set-4.4",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.4",
+          "say_line": "celpip.web.celpip-set-5.4",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.4",
+          "say_line": "celpip.web.celpip-set-6.4",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.4",
+          "say_line": "celpip.web.celpip-set-7.4",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.4",
+          "say_line": "celpip.web.celpip-set-8.4",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.4",
+          "say_line": "celpip.web.celpip-set-9.4",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.4",
+          "say_line": "celpip.web.celpip-set-10.4",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.4",
+          "say_line": "celpip.web.celpip-set-11.4",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.4",
+          "say_line": "celpip.web.celpip-set-12.4",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.4",
+          "say_line": "celpip.web.celpip-set-13.4",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.4",
+          "say_line": "celpip.web.celpip-set-14.4",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.4",
+          "say_line": "celpip.web.celpip-set-15.4",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.4",
+          "say_line": "celpip.web.celpip-set-16.4",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.4",
+          "say_line": "celpip.web.celpip-set-17.4",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.4",
+          "say_line": "celpip.web.celpip-set-18.4",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.4",
+          "say_line": "celpip.web.celpip-set-19.4",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.4",
+          "say_line": "celpip.web.celpip-set-20.4",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.4",
+          "say_line": "celpip.web.celpip-set-21.4",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.4",
+          "say_line": "celpip.web.celpip-set-22.4",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.4",
+          "say_line": "celpip.web.celpip-set-23.4",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.4",
+          "say_line": "celpip.web.celpip-set-24.4",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.4",
+          "say_line": "celpip.web.celpip-set-25.4",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.4",
+          "say_line": "celpip.web.celpip-set-26.4",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.4",
+          "say_line": "celpip.web.celpip-set-27.4",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.4",
+          "say_line": "celpip.web.celpip-set-28.4",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.4",
+          "say_line": "celpip.web.celpip-set-29.4",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.4",
+          "say_line": "celpip.web.celpip-set-30.4",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
           "followups": []
         }
       ]
@@ -111,7 +1940,402 @@
         {
           "id": "celpip.persuade.001",
           "say_line": "celpip.persuade.001",
-          "capture": { "max_seconds": 90, "end_on_silence_ms": 3500, "min_seconds": 20 },
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 20
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.5",
+          "say_line": "celpip.web.celpip-set-1.5",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.5",
+          "say_line": "celpip.web.celpip-set-2.5",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.5",
+          "say_line": "celpip.web.celpip-set-3.5",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.5",
+          "say_line": "celpip.web.celpip-set-4.5",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.5",
+          "say_line": "celpip.web.celpip-set-5.5",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.5",
+          "say_line": "celpip.web.celpip-set-6.5",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.5",
+          "say_line": "celpip.web.celpip-set-7.5",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.5",
+          "say_line": "celpip.web.celpip-set-8.5",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.5",
+          "say_line": "celpip.web.celpip-set-9.5",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.5",
+          "say_line": "celpip.web.celpip-set-10.5",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.5",
+          "say_line": "celpip.web.celpip-set-11.5",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.5",
+          "say_line": "celpip.web.celpip-set-12.5",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.5",
+          "say_line": "celpip.web.celpip-set-13.5",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.5",
+          "say_line": "celpip.web.celpip-set-14.5",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.5",
+          "say_line": "celpip.web.celpip-set-15.5",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.5",
+          "say_line": "celpip.web.celpip-set-16.5",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.5",
+          "say_line": "celpip.web.celpip-set-17.5",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.5",
+          "say_line": "celpip.web.celpip-set-18.5",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.5",
+          "say_line": "celpip.web.celpip-set-19.5",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.5",
+          "say_line": "celpip.web.celpip-set-20.5",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.5",
+          "say_line": "celpip.web.celpip-set-21.5",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.5",
+          "say_line": "celpip.web.celpip-set-22.5",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.5",
+          "say_line": "celpip.web.celpip-set-23.5",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.5",
+          "say_line": "celpip.web.celpip-set-24.5",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.5",
+          "say_line": "celpip.web.celpip-set-25.5",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.5",
+          "say_line": "celpip.web.celpip-set-26.5",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.5",
+          "say_line": "celpip.web.celpip-set-27.5",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.5",
+          "say_line": "celpip.web.celpip-set-28.5",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.5",
+          "say_line": "celpip.web.celpip-set-29.5",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.5",
+          "say_line": "celpip.web.celpip-set-30.5",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
           "followups": []
         }
       ]
@@ -124,7 +2348,402 @@
         {
           "id": "celpip.difficult.001",
           "say_line": "celpip.difficult.001",
-          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 15
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.6",
+          "say_line": "celpip.web.celpip-set-1.6",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.6",
+          "say_line": "celpip.web.celpip-set-2.6",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.6",
+          "say_line": "celpip.web.celpip-set-3.6",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.6",
+          "say_line": "celpip.web.celpip-set-4.6",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.6",
+          "say_line": "celpip.web.celpip-set-5.6",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.6",
+          "say_line": "celpip.web.celpip-set-6.6",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.6",
+          "say_line": "celpip.web.celpip-set-7.6",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.6",
+          "say_line": "celpip.web.celpip-set-8.6",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.6",
+          "say_line": "celpip.web.celpip-set-9.6",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.6",
+          "say_line": "celpip.web.celpip-set-10.6",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.6",
+          "say_line": "celpip.web.celpip-set-11.6",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.6",
+          "say_line": "celpip.web.celpip-set-12.6",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.6",
+          "say_line": "celpip.web.celpip-set-13.6",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.6",
+          "say_line": "celpip.web.celpip-set-14.6",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.6",
+          "say_line": "celpip.web.celpip-set-15.6",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.6",
+          "say_line": "celpip.web.celpip-set-16.6",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.6",
+          "say_line": "celpip.web.celpip-set-17.6",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.6",
+          "say_line": "celpip.web.celpip-set-18.6",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.6",
+          "say_line": "celpip.web.celpip-set-19.6",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.6",
+          "say_line": "celpip.web.celpip-set-20.6",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.6",
+          "say_line": "celpip.web.celpip-set-21.6",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.6",
+          "say_line": "celpip.web.celpip-set-22.6",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.6",
+          "say_line": "celpip.web.celpip-set-23.6",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.6",
+          "say_line": "celpip.web.celpip-set-24.6",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.6",
+          "say_line": "celpip.web.celpip-set-25.6",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.6",
+          "say_line": "celpip.web.celpip-set-26.6",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.6",
+          "say_line": "celpip.web.celpip-set-27.6",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.6",
+          "say_line": "celpip.web.celpip-set-28.6",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.6",
+          "say_line": "celpip.web.celpip-set-29.6",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.6",
+          "say_line": "celpip.web.celpip-set-30.6",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 60
+          },
           "followups": []
         }
       ]
@@ -137,7 +2756,402 @@
         {
           "id": "celpip.opinions.001",
           "say_line": "celpip.opinions.001",
-          "capture": { "max_seconds": 90, "end_on_silence_ms": 4000, "min_seconds": 20 },
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.7",
+          "say_line": "celpip.web.celpip-set-1.7",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.7",
+          "say_line": "celpip.web.celpip-set-2.7",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.7",
+          "say_line": "celpip.web.celpip-set-3.7",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.7",
+          "say_line": "celpip.web.celpip-set-4.7",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.7",
+          "say_line": "celpip.web.celpip-set-5.7",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.7",
+          "say_line": "celpip.web.celpip-set-6.7",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.7",
+          "say_line": "celpip.web.celpip-set-7.7",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.7",
+          "say_line": "celpip.web.celpip-set-8.7",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.7",
+          "say_line": "celpip.web.celpip-set-9.7",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.7",
+          "say_line": "celpip.web.celpip-set-10.7",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.7",
+          "say_line": "celpip.web.celpip-set-11.7",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.7",
+          "say_line": "celpip.web.celpip-set-12.7",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.7",
+          "say_line": "celpip.web.celpip-set-13.7",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.7",
+          "say_line": "celpip.web.celpip-set-14.7",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.7",
+          "say_line": "celpip.web.celpip-set-15.7",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.7",
+          "say_line": "celpip.web.celpip-set-16.7",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.7",
+          "say_line": "celpip.web.celpip-set-17.7",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.7",
+          "say_line": "celpip.web.celpip-set-18.7",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.7",
+          "say_line": "celpip.web.celpip-set-19.7",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.7",
+          "say_line": "celpip.web.celpip-set-20.7",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.7",
+          "say_line": "celpip.web.celpip-set-21.7",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.7",
+          "say_line": "celpip.web.celpip-set-22.7",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.7",
+          "say_line": "celpip.web.celpip-set-23.7",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.7",
+          "say_line": "celpip.web.celpip-set-24.7",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.7",
+          "say_line": "celpip.web.celpip-set-25.7",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.7",
+          "say_line": "celpip.web.celpip-set-26.7",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.7",
+          "say_line": "celpip.web.celpip-set-27.7",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.7",
+          "say_line": "celpip.web.celpip-set-28.7",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.7",
+          "say_line": "celpip.web.celpip-set-29.7",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.7",
+          "say_line": "celpip.web.celpip-set-30.7",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 90,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 20,
+            "prep_seconds": 30
+          },
           "followups": []
         }
       ]
@@ -150,15 +3164,417 @@
         {
           "id": "celpip.unusual.001",
           "say_line": "celpip.unusual.001",
-          "stimulus": { "type": "image", "ref": "unusual/contraption.png", "shown": true },
-          "capture": { "max_seconds": 60, "end_on_silence_ms": 3500, "min_seconds": 15 },
+          "stimulus": {
+            "type": "image",
+            "ref": "unusual/contraption.png",
+            "shown": true
+          },
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 3500,
+            "min_seconds": 15
+          },
+          "followups": [],
+          "set": "celpip-classic"
+        },
+        {
+          "id": "celpip.web.celpip-set-1.8",
+          "say_line": "celpip.web.celpip-set-1.8",
+          "set": "celpip-set-1",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-2.8",
+          "say_line": "celpip.web.celpip-set-2.8",
+          "set": "celpip-set-2",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-3.8",
+          "say_line": "celpip.web.celpip-set-3.8",
+          "set": "celpip-set-3",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-4.8",
+          "say_line": "celpip.web.celpip-set-4.8",
+          "set": "celpip-set-4",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-5.8",
+          "say_line": "celpip.web.celpip-set-5.8",
+          "set": "celpip-set-5",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-6.8",
+          "say_line": "celpip.web.celpip-set-6.8",
+          "set": "celpip-set-6",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-7.8",
+          "say_line": "celpip.web.celpip-set-7.8",
+          "set": "celpip-set-7",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-8.8",
+          "say_line": "celpip.web.celpip-set-8.8",
+          "set": "celpip-set-8",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-9.8",
+          "say_line": "celpip.web.celpip-set-9.8",
+          "set": "celpip-set-9",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-10.8",
+          "say_line": "celpip.web.celpip-set-10.8",
+          "set": "celpip-set-10",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-11.8",
+          "say_line": "celpip.web.celpip-set-11.8",
+          "set": "celpip-set-11",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-12.8",
+          "say_line": "celpip.web.celpip-set-12.8",
+          "set": "celpip-set-12",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-13.8",
+          "say_line": "celpip.web.celpip-set-13.8",
+          "set": "celpip-set-13",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-14.8",
+          "say_line": "celpip.web.celpip-set-14.8",
+          "set": "celpip-set-14",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-15.8",
+          "say_line": "celpip.web.celpip-set-15.8",
+          "set": "celpip-set-15",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-16.8",
+          "say_line": "celpip.web.celpip-set-16.8",
+          "set": "celpip-set-16",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-17.8",
+          "say_line": "celpip.web.celpip-set-17.8",
+          "set": "celpip-set-17",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-18.8",
+          "say_line": "celpip.web.celpip-set-18.8",
+          "set": "celpip-set-18",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-19.8",
+          "say_line": "celpip.web.celpip-set-19.8",
+          "set": "celpip-set-19",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-20.8",
+          "say_line": "celpip.web.celpip-set-20.8",
+          "set": "celpip-set-20",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-21.8",
+          "say_line": "celpip.web.celpip-set-21.8",
+          "set": "celpip-set-21",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-22.8",
+          "say_line": "celpip.web.celpip-set-22.8",
+          "set": "celpip-set-22",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-23.8",
+          "say_line": "celpip.web.celpip-set-23.8",
+          "set": "celpip-set-23",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-24.8",
+          "say_line": "celpip.web.celpip-set-24.8",
+          "set": "celpip-set-24",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-25.8",
+          "say_line": "celpip.web.celpip-set-25.8",
+          "set": "celpip-set-25",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-26.8",
+          "say_line": "celpip.web.celpip-set-26.8",
+          "set": "celpip-set-26",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-27.8",
+          "say_line": "celpip.web.celpip-set-27.8",
+          "set": "celpip-set-27",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-28.8",
+          "say_line": "celpip.web.celpip-set-28.8",
+          "set": "celpip-set-28",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-29.8",
+          "say_line": "celpip.web.celpip-set-29.8",
+          "set": "celpip-set-29",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
+          "followups": []
+        },
+        {
+          "id": "celpip.web.celpip-set-30.8",
+          "say_line": "celpip.web.celpip-set-30.8",
+          "set": "celpip-set-30",
+          "web": true,
+          "capture": {
+            "max_seconds": 60,
+            "end_on_silence_ms": 4000,
+            "min_seconds": 15,
+            "prep_seconds": 30
+          },
           "followups": []
         }
       ]
     }
   ],
   "transitions": {
-    "next_lines": ["sys.next", "sys.next2"],
+    "next_lines": [
+      "sys.next",
+      "sys.next2"
+    ],
     "wrapup_line": "sys.wrapup"
   }
 }

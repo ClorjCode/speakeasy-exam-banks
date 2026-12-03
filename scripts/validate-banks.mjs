@@ -46,7 +46,7 @@ for (const file of files) {
       uid(p.id, "prompt");
       hasLine(p.say_line, `prompt ${p.id}.say_line`);
       const c = p.capture || {};
-      if (!(c.max_seconds >= 1 && c.max_seconds <= 120)) err(f, `prompt ${p.id} capture.max_seconds out of range`);
+      if (!(c.max_seconds >= 1 && c.max_seconds <= 180)) err(f, `prompt ${p.id} capture.max_seconds out of range (1–180)`);
       if (typeof c.end_on_silence_ms !== "number") err(f, `prompt ${p.id} missing capture.end_on_silence_ms`);
       if (p.stimulus?.ref && p.stimulus.type !== "text" && existsSync(ASSETS) && !existsSync(join(ASSETS, p.stimulus.ref)))
         warn(f, `prompt ${p.id} stimulus asset missing: assets/${p.stimulus.ref}`);
