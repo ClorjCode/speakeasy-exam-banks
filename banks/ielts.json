@@ -4,7 +4,7 @@
   "voice": "VOICE_A",
   "title": "IELTS — Speaking",
   "lines": {
-    "ielts.intro": "Hello, and welcome to your IELTS Speaking practice. My name is your examiner for today. This is a three-part speaking test. I'll ask you some questions, give you a topic to talk about on your own, and then we'll have a short discussion. Speak as naturally as you can, and try to give full answers. Let's begin.",
+    "ielts.intro": "Hello, and welcome to your IELTS Speaking practice. My name's Emma, and I'll be your examiner today. This is a three-part speaking test. I'll ask you some questions, give you a topic to talk about on your own, and then we'll have a short discussion. Speak as naturally as you can, and try to give full answers. Let's begin.",
     "ielts.p1.intro": "In this first part I'd like to ask you some questions about yourself and some familiar topics. Let's start with where you live.",
     "ielts.p1.home": "Do you live in a house or a flat, and do you like living there?",
     "ielts.p1.home.fuYes": "That's good to hear. What is it that you like most about it?",
