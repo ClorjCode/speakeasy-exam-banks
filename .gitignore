@@ -1,2 +1,5 @@
 node_modules/
 .DS_Store
+
+# local secrets for build-web-voice-cache.mjs (never commit)
+.env
