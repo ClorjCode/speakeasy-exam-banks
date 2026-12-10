@@ -44,7 +44,7 @@ Grep for `CONTENT-MAP` in code to find each pin's tag.
 |---|---|---|
 | Lessons (teach → test → drill) | 📱 MOBILE | Bundled: `SpeakEasyReady/lib/lessons/<exam>.js` (+ `_shared.js`), registry `lib/lessons.js` |
 | Lessons | 🌐 WEB | Bundled: Base44 `src/lib/lessons/`, registry `src/lib/lessons.js` |
-| **Lesson access (same rule app + web)** | per section | **1st lesson FREE · 2nd FREE→DISCORD (join to unlock) · rest PRO** — `lessonAccess()` in `lib/lessons.js` |
+| **Lesson access (same rule app + web)** | per section | **1st lesson FREE · 2nd FREE→DISCORD (join to unlock) · rest PRO** — `lessonAccess()`: app `lib/lessons.js`, web `src/components/speakeasy/GatedLessonList.jsx` |
 | Listening-lesson mini audio | 📱 + 🌐 | `ielts-exam-banks` (voiced minis), via `bankConfig.js` pin |
 
 ## Other folders in this repo
