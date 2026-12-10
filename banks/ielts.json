@@ -11,16 +11,16 @@
     "ielts.p1.home.fuNo": "I see. Why is that — is there something you'd change about it?",
     "ielts.p1.home.fuShort": "Could you tell me a little more about your home?",
     "ielts.p1.home.fuD": "And how long have you lived there?",
-    "ielts.p1.work": "Now let's talk about your daily life. Do you work, or are you a student?",
-    "ielts.p1.work.fuWork": "What do you enjoy most about your job?",
-    "ielts.p1.work.fuStudy": "What are you studying, and why did you choose it?",
-    "ielts.p1.work.fuShort": "Could you tell me a little more about how you spend your day?",
-    "ielts.p1.work.fuD": "And is that something you'd like to carry on with in the future?",
-    "ielts.p1.free": "Let's move on to free time. What do you usually do to relax when you're not busy?",
-    "ielts.p1.free.fuFamily": "Do you usually do that on your own, or with family and friends?",
-    "ielts.p1.free.fuShort": "Can you give me an example of what a typical day off looks like for you?",
-    "ielts.p1.free.fuAsk": "Let's keep the focus on you for now — tell me a bit more about how you like to unwind.",
-    "ielts.p1.free.fuD": "Has the way you spend your free time changed much over the years?",
+    "ielts.p1.films": "Now let's talk about films. Do you enjoy watching films, and what kind do you usually go for?",
+    "ielts.p1.films.fuFamily": "Do you and your family usually agree on what to watch?",
+    "ielts.p1.films.fuNo": "That's fine. So what do you prefer to watch instead — series, sport, or videos online?",
+    "ielts.p1.films.fuShort": "Could you tell me about a film you've enjoyed recently?",
+    "ielts.p1.films.fuD": "Do you prefer watching films at the cinema or at home? Why?",
+    "ielts.p1.internet": "Let's move on to the internet. What do you mainly use the internet for these days?",
+    "ielts.p1.internet.fuStudy": "Do you find the internet more useful for learning than books? Why?",
+    "ielts.p1.internet.fuShort": "Could you give me an example of something you looked up recently?",
+    "ielts.p1.internet.fuAsk": "Let's keep the focus on you for now — tell me a bit more about how you use it.",
+    "ielts.p1.internet.fuD": "Do you think people spend too much time online these days? Why?",
     "ielts.p1.hometown": "Finally in this part, I'd like to ask about your hometown. Where are you from, and what's it like there?",
     "ielts.p1.hometown.fuFamily": "Is that where your family is from as well?",
     "ielts.p1.hometown.fuShort": "Could you describe it in a little more detail for me?",
@@ -52,16 +52,16 @@
     "sys.next2": "Good. Let's continue.",
     "sys.wrapup": "Thank you, that's the end of the speaking test. I'm generating your feedback now — this will just take a moment.",
     "ielts.web.ielts-set-skill.1": "Let's talk about where you live. Do you live in a house or an apartment, and what do you like about the area?",
-    "ielts.web.ielts-set-skill.2": "What do you usually do to relax, and has that changed in recent years?",
+    "ielts.web.ielts-set-skill.2": "Would you rather live in a city or in the countryside? Why?",
     "ielts.web.ielts-set-skill.3": "Describe a skill you would like to learn. You should say: what the skill is, how you would learn it, how long it might take, and explain why you want to learn it. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-skill.4": "Do you think schools should spend more time teaching practical skills? Why?",
     "ielts.web.ielts-set-skill.5": "How has technology changed the way people learn new skills compared with the past?",
-    "ielts.web.ielts-set-place.1": "Let's talk about your work or studies. What do you do, and what do you enjoy most about it?",
+    "ielts.web.ielts-set-place.1": "Let's talk about the arts. Do you enjoy going to concerts, galleries or the theatre?",
     "ielts.web.ielts-set-place.2": "What kind of music do you like, and has your taste changed since you were younger?",
     "ielts.web.ielts-set-place.3": "Describe a place in your town that you often visit. You should say: where it is, what you do there, who you go with, and explain why you like it. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-place.4": "What makes somewhere a good place to live?",
     "ielts.web.ielts-set-place.5": "Do you think people today feel less connected to their local community? Why?",
-    "ielts.web.ielts-set-person.1": "Let's talk about your free time. How do you usually spend your weekends?",
+    "ielts.web.ielts-set-person.1": "Let's talk about friends. How do you usually keep in touch with your friends?",
     "ielts.web.ielts-set-person.2": "Do you prefer spending time with a few close friends or in large groups? Why?",
     "ielts.web.ielts-set-person.3": "Describe a person who has influenced you. You should say: who the person is, how you know them, what they are like, and explain how they have influenced you. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-person.4": "What qualities make someone a good role model?",
@@ -106,7 +106,7 @@
     "ielts.web.ielts-set-tradition.3": "Describe a tradition or custom in your country. You should say: what it is, when it happens, what people do, and explain why it is important. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-tradition.4": "Why is it important for societies to keep their traditions?",
     "ielts.web.ielts-set-tradition.5": "Do you think globalisation threatens local traditions? Why or why not?",
-    "ielts.web.ielts-set-change.1": "Let's talk about your daily routine. Has your routine changed much in the last few years?",
+    "ielts.web.ielts-set-change.1": "Let's talk about your neighbourhood. Has the area where you live changed much in the last few years?",
     "ielts.web.ielts-set-change.2": "Do you generally enjoy change, or do you prefer things to stay the same?",
     "ielts.web.ielts-set-change.3": "Describe an important change you made in your life. You should say: what the change was, why you made it, how you felt at the time, and explain the effect it had. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-change.4": "Why do some people find change difficult?",
@@ -121,7 +121,7 @@
     "ielts.web.ielts-set-learning.3": "Describe a time you learned something that was difficult. You should say: what you learned, why it was difficult, how you managed, and explain how you felt once you succeeded. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-learning.4": "Why do you think some people give up when learning something hard?",
     "ielts.web.ielts-set-learning.5": "How might schools better prepare students for lifelong learning?",
-    "ielts.web.ielts-set-work-future.1": "Let's talk about work. What kind of job would you most like to have in the future?",
+    "ielts.web.ielts-set-work-future.1": "Let's talk about the future. What kind of job would you most like to have one day?",
     "ielts.web.ielts-set-work-future.2": "Do you think it is better to work for yourself or for a company? Why?",
     "ielts.web.ielts-set-work-future.3": "Describe a job you would like to do in the future. You should say: what the job is, what it involves, what skills it needs, and explain why it appeals to you. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-work-future.4": "How do you think the world of work will change in the next twenty years?",
@@ -132,7 +132,7 @@
     "ielts.web.ielts-set-good-at-job.4": "Is talent or hard work more important for success in a career? Why?",
     "ielts.web.ielts-set-good-at-job.5": "Some jobs are essential to society but poorly paid. Why do you think this happens, and should it change?",
     "ielts.web.ielts-set-building.1": "Let's talk about mornings. Are you a morning person, or do you prefer the evenings?",
-    "ielts.web.ielts-set-building.2": "What is the first thing you do after you wake up, and why?",
+    "ielts.web.ielts-set-building.2": "Do you think it's better to get up early in the morning? Why or why not?",
     "ielts.web.ielts-set-building.3": "Describe a building you find interesting. You should say: where it is, what it looks like, what it is used for, and explain why you find it interesting. You have one minute to prepare, then speak for one to two minutes.",
     "ielts.web.ielts-set-building.4": "Should governments spend public money on preserving old buildings, or is it better to replace them with modern ones?",
     "ielts.web.ielts-set-building.5": "How does the design of a city affect the way people who live there feel and behave?",
@@ -260,8 +260,8 @@
           "set": "ielts-classic"
         },
         {
-          "id": "ielts.p1.work",
-          "say_line": "ielts.p1.work",
+          "id": "ielts.p1.films",
+          "say_line": "ielts.p1.films",
           "capture": {
             "max_seconds": 30,
             "end_on_silence_ms": 2500,
@@ -269,42 +269,38 @@
           },
           "followups": [
             {
-              "id": "ielts.p1.work.fuWork",
-              "say_line": "ielts.p1.work.fuWork",
+              "id": "ielts.p1.films.fuFamily",
+              "say_line": "ielts.p1.films.fuFamily",
               "when": {
-                "intent": "mentioned_work",
+                "intent": "mentioned_family",
                 "keywords": [
-                  "work",
-                  "job",
-                  "company",
-                  "office"
+                  "family",
+                  "friends",
+                  "partner",
+                  "kids",
+                  "children",
+                  "wife",
+                  "husband"
                 ]
               }
             },
             {
-              "id": "ielts.p1.work.fuStudy",
-              "say_line": "ielts.p1.work.fuStudy",
+              "id": "ielts.p1.films.fuNo",
+              "say_line": "ielts.p1.films.fuNo",
               "when": {
-                "intent": "mentioned_study",
-                "keywords": [
-                  "study",
-                  "student",
-                  "university",
-                  "college",
-                  "school"
-                ]
+                "intent": "said_no"
               }
             },
             {
-              "id": "ielts.p1.work.fuShort",
-              "say_line": "ielts.p1.work.fuShort",
+              "id": "ielts.p1.films.fuShort",
+              "say_line": "ielts.p1.films.fuShort",
               "when": {
                 "intent": "too_short"
               }
             },
             {
-              "id": "ielts.p1.work.fuD",
-              "say_line": "ielts.p1.work.fuD",
+              "id": "ielts.p1.films.fuD",
+              "say_line": "ielts.p1.films.fuD",
               "when": {
                 "intent": "default"
               }
@@ -313,8 +309,8 @@
           "set": "ielts-classic"
         },
         {
-          "id": "ielts.p1.free",
-          "say_line": "ielts.p1.free",
+          "id": "ielts.p1.internet",
+          "say_line": "ielts.p1.internet",
           "capture": {
             "max_seconds": 30,
             "end_on_silence_ms": 2500,
@@ -322,37 +318,38 @@
           },
           "followups": [
             {
-              "id": "ielts.p1.free.fuFamily",
-              "say_line": "ielts.p1.free.fuFamily",
+              "id": "ielts.p1.internet.fuStudy",
+              "say_line": "ielts.p1.internet.fuStudy",
               "when": {
-                "intent": "mentioned_family",
+                "intent": "mentioned_study",
                 "keywords": [
-                  "family",
-                  "friends",
-                  "wife",
-                  "husband",
-                  "kids",
-                  "children"
+                  "study",
+                  "course",
+                  "learn",
+                  "research",
+                  "university",
+                  "college",
+                  "school"
                 ]
               }
             },
             {
-              "id": "ielts.p1.free.fuShort",
-              "say_line": "ielts.p1.free.fuShort",
+              "id": "ielts.p1.internet.fuShort",
+              "say_line": "ielts.p1.internet.fuShort",
               "when": {
                 "intent": "too_short"
               }
             },
             {
-              "id": "ielts.p1.free.fuAsk",
-              "say_line": "ielts.p1.free.fuAsk",
+              "id": "ielts.p1.internet.fuAsk",
+              "say_line": "ielts.p1.internet.fuAsk",
               "when": {
                 "intent": "asked_question"
               }
             },
             {
-              "id": "ielts.p1.free.fuD",
-              "say_line": "ielts.p1.free.fuD",
+              "id": "ielts.p1.internet.fuD",
+              "say_line": "ielts.p1.internet.fuD",
               "when": {
                 "intent": "default"
               }

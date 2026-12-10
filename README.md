@@ -6,8 +6,14 @@ pattern as the other SpeakEasy content repos). Lets most mocks and lesson drills
 with **no per-session examiner-LLM and no per-session ElevenLabs** — only STT + LiveKit
 + the final scoring LLM. See `../SpeakEasyReady/specs/fixed-questions-spec.md`.
 
+> **Where is everything?** See **[`CONTENT-MAP.md`](CONTENT-MAP.md)** — every bank, sample, mock and
+> lesson labelled 📱 Mobile / 🌐 Web and Free / Pro, with the file that pins each one.
+
 ## Layout
-- `banks/<exam>.json` — the examiner's scripted side of each exam. Schema: `SCHEMA.md`.
+- `banks/<exam>.json` — **📱 MOBILE · PRO full speaking mock** (scripted, LiveKit worker). Schema: `SCHEMA.md`.
+- `web-mocks/<exam>.json` — **🌐 WEB · PRO speaking mocks** (source; bundled into Base44 `src/lib/scenarios/more/`).
+- `web-speaking/ielts.json` — **🌐 WEB voice cache** lines (pre-rendered examiner audio, free + Pro).
+- *(The 📱 free speaking sample has no bank — it's the live examiner in `oasc-voice/speakeasy_voice.py`.)*
 - `audio/<sha>.mp3` — one render per unique line, keyed by content sha.
 - `manifest.json` — `"<exam>/<line_id>" -> { sha, chars, voice }` (generated).
 - `scripts/validate-banks.mjs` — schema check (run in CI before publishing).

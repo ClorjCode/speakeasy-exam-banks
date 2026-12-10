@@ -5,6 +5,11 @@ pre-2026 tasks are left untagged so they are never played). Timings are the
 official prep/answer windows (same as the website's src/lib/taskTiming.js).
 
 usage: python3 scripts/build-set-banks.py <websets.json>
+
+!! WARNING (2026-12-10): banks/ielts.json's Part-1 prompts were hand-edited so the
+!! 📱 PRO mock never reuses the 📱 FREE sample's reserved topics (work/study, daily
+!! routine, free time). Re-running this for IELTS re-imports the web wording and
+!! brings that overlap back. See CONTENT-MAP.md before running it for ielts.
 """
 import json, re, sys
 
