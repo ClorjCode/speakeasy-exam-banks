@@ -5,7 +5,7 @@
   "title": "IELTS — Speaking",
   "lines": {
     "ielts.intro": "Hello, and welcome to your IELTS Speaking practice. My name's Emma, and I'll be your examiner today. This is a three-part speaking test. I'll ask you some questions, give you a topic to talk about on your own, and finally, we'll discuss some broader questions together. Speak as naturally as you can, and try to give full answers. Let's begin.",
-    "ielts.p1.intro": "In this first part I'd like to ask you some questions about yourself and some familiar topics. Let's start with where you live.",
+    "ielts.p1.intro": "In this first part, I'd like to ask you some questions about yourself and some familiar topics.",
     "ielts.p1.home": "Do you live in a house or a flat, and do you like living there?",
     "ielts.p1.home.fuYes": "That's good to hear. What is it that you like most about it?",
     "ielts.p1.home.fuNo": "I see. Why is that — is there something you'd change about it?",
@@ -29,7 +29,7 @@
     "ielts.p2.cue": "Your topic is on the card in front of you. You have one minute to prepare. After that, I'd like you to speak for up to two minutes. Don't worry if I stop you — I'll let you know when the time is up. Please begin when you're ready.",
     "ielts.p2.round1": "Thank you. Do you think you'll have the chance to learn this skill in the near future?",
     "ielts.p2.round2": "And is this a skill that's common among people where you live?",
-    "ielts.p3.intro": "Thank you. We've been talking about a skill you'd like to learn, and now I'd like to discuss one or two more general questions related to this. Let's think about learning and skills more broadly.",
+    "ielts.p3.intro": "Now I'd like to discuss one or two more general questions related to the topic you've just talked about.",
     "ielts.p3.whylearn": "Why do you think some people enjoy learning new skills throughout their whole lives?",
     "ielts.p3.whylearn.fuShort": "Could you develop that a little further? Why might that be?",
     "ielts.p3.whylearn.fuWork": "You mentioned work — do you think people mainly learn new skills for their careers, or for other reasons?",
