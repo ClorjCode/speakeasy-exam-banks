@@ -38,6 +38,16 @@ Grep for `CONTENT-MAP` in code to find each pin's tag.
 | Listening tests + audio | 📱 + 🌐 · 1 free mini-mock, full tests PRO | **`ielts-exam-banks`** → `listening/tests.json`, `listening/audio/` | same `bankConfig.js` pin |
 | Writing tasks | 📱 + 🌐 | Bundled in code (app `lib/lessons/ielts-writing.js`, web `src/lib/writing/`) | — |
 
+## Reading · Listening · Writing (OET)
+
+| What | Surface · Tier | Where the content lives | Pinned / read by |
+|---|---|---|---|
+| OET Reading tests (Parts A, B, C; 42 Qs) | 📱 + 🌐 · free = Part A only, full tests PRO | **`ielts-exam-banks`** → `oet/reading/tests.json` | same `bankConfig.js` → `BANKS_SHA` pin |
+| OET Listening tests + audio (Parts A, B, C; 42 Qs) | 📱 + 🌐 · free = one Part A consultation, full tests PRO | **`ielts-exam-banks`** → `oet/listening/tests.json`, `oet/listening/audio/` (render: `scripts/render-oet-listening-audio.mjs`) | same pin |
+| OET Writing letters (case notes, 5 professions) | 📱 + 🌐 · 1 free letter, rest PRO | Bundled, byte-identical: app `lib/writing/oetWritingTasks.js`, web `src/lib/writing/oetWritingTasks.js` | — |
+| OET Writing / Reading / Listening lessons | 📱 + 🌐 | Bundled, byte-identical: `lib/lessons/oet-writing.js`, `lib/lessons/oet-reading-listening.js` (R/L lessons are tested on a part of bank test 1) | — |
+| OET score | 📱 + 🌐 | `scoring.js` `oetScoreFromRaw`: raw/42 → 0–500 (30/42 ≈ 350, Grade B), grades A–E; indicative only | — |
+
 ## Lessons (all exams)
 
 | What | Surface · Tier | Where |
