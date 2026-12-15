@@ -48,6 +48,18 @@ Grep for `CONTENT-MAP` in code to find each pin's tag.
 | OET Writing / Reading / Listening lessons | 📱 + 🌐 | Bundled, byte-identical: `lib/lessons/oet-writing.js`, `lib/lessons/oet-reading-listening.js` (R/L lessons are tested on a part of bank test 1) | — |
 | OET score | 📱 + 🌐 | `scoring.js` `oetScoreFromRaw`: raw/42 → 0–500 (30/42 ≈ 350, Grade B), grades A–E; indicative only | — |
 
+## Reading · Listening · Writing (PTE Academic)
+
+Built 2026-12-15. Format + scoring reference: `specs/pte-format.md` (Pearson Score Guide). Schema: `ielts-exam-banks/pte/SCHEMA.md`.
+
+| Content | Surface · Free/Pro | Where it lives | Pin |
+|---|---|---|---|
+| PTE Reading tests (3 × 17 items: RWFIB, MCMA, Reorder, FIB drag, MCSA) | 📱 + 🌐 · free = one item of each type from test 1, full tests PRO | **`ielts-exam-banks`** → `pte/reading/tests.json` | `bankConfig.js` → `BANKS_SHA` (741c762+) |
+| PTE Listening tests + audio (3 × 14 items: L-MCMA, L-FIB, HCS, L-MCSA, SMW, HIW, WFD) | 📱 + 🌐 · free = one of each type, full PRO | **`ielts-exam-banks`** → `pte/listening/tests.json`, `pte/audio/` (render: `scripts/render-pte-audio.mjs`; male = Charlie AU, female = British until AU voice ids given) | same pin |
+| PTE Writing tasks (8 SWT, 10 Essay, 6 SST with lecture audio) | 📱 + 🌐 · 1 free SWT, rest PRO | **`ielts-exam-banks`** → `pte/writing/tasks.json` | same pin |
+| PTE W/R/L lessons (12) | 📱 + 🌐 | Bundled, byte-identical: `lib/lessons/pte-skills.js` (drills = `typesFor` → items of that type from test 1) | — |
+| PTE scoring | 📱 + 🌐 | R/L: byte-identical `lib/exam/pteScoring.js` (Pearson item rules; 10 + 80 × points/max ESTIMATE). Writing: web `rubrics.js` `pte-swt`/`pte-essay`/`pte-sst` + `server-fns` (Form decided by word count, not AI) | — |
+
 ## Lessons (all exams)
 
 | What | Surface · Tier | Where |
